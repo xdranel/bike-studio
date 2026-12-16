@@ -1,3 +1,4 @@
+import React from "react";
 import SectionNavbar from "./components/SectionNavbar";
 import './page.css'
 import Image from "next/image";
@@ -572,93 +573,133 @@ const CommunityCyclingPath = () => (
   </svg>
 );
 
+interface PriceListCardTheme {
+  titleColor: string,
+  subtitleColor: string,
+  priceTextColor: string,
+  descriptionTextColor: string
+  backgroundColor: string,
+  accentColor: string
+}
+
+interface PriceListCardContent {
+  cardTitle: string,
+  cardSubtitle: string,
+  price: string,
+  description: string
+}
+
 function PriceList() {
+
+  const basicCardTheme: PriceListCardTheme = {
+    titleColor: '#000000',
+    subtitleColor: '#474747',
+    priceTextColor: '#0F2543',
+    descriptionTextColor: '#193D6F',
+    backgroundColor: '#FFFFFF',
+    accentColor: '#9AB2FF'
+  };
+
+  const PremiumCardTheme: PriceListCardTheme = {
+    titleColor: '#FFFFFF',
+    subtitleColor: '#F4FAF7',
+    priceTextColor: '#FFFFFF',
+    descriptionTextColor: '#FFFFFF',
+    backgroundColor: '#496995',
+    accentColor: '#D1DCFF'
+  };
+
+  const cardContent: PriceListCardContent[] = [
+    {
+      cardTitle: 'Servis standar',
+      cardSubtitle: 'SINGLE SPEED',
+      price: 'Rp150.000',
+      description: 'Pemeriksaan dan pembersihan komponen kecuali wheelset, regrease komponen yang perlu dilumasi, serta cek tekanan angin.'
+    },
+    {
+      cardTitle: 'Servis total',
+      cardSubtitle: 'SINGLE SPEED',
+      price: 'Rp200.000',
+      description: 'Pemeriksaan dan pembersihan termasuk wheelset, regrease komponen yang perlu dilumasi, truing wheelset, serta cek tekanan angin.'
+    },
+    {
+      cardTitle: 'Servis standar',
+      cardSubtitle: 'MULTISPEED',
+      price: 'Rp200.000',
+      description: 'Pemeriksaan dan pembersihan komponen kecuali wheelset, regrease komponen yang perlu dilumasi, serta cek tekanan angin.'
+    },
+    {
+      cardTitle: 'Servis total',
+      cardSubtitle: 'MULTISPEED',
+      price: 'Rp250.000',
+      description: 'Pemeriksaan dan pembersihan termasuk wheelset, regrease komponen yang perlu dilumasi, truing wheelset, serta cek tekanan angin.'
+    }
+  ];
+
+  const premiumIndex: number = 3;
 
   return (
     <div className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end overflow-clip'>
-      <div className='w-[73.863vw] absolute top-[-1.05vw] left-[-6.624px]'>
+      <div className='w-[73.863vw] absolute top-[-1.05vw] left-[-6.624px] -z-10'>
         <PriceListCyclingPath />
       </div>
 
-      <p className='text-[2.777vw] font-manrope text-[#446692] font-extrabold tracking-[-0.6px] leading-[1.45em] mb-[2.499vw]'>
+      <p className='text-[2.777vw] max-sm:text-[calc(2.777vw*2)] font-manrope text-[#446692] font-extrabold tracking-[-0.6px] leading-[1.45em] mb-[2.499vw] max-sm:mb-[calc(2.499vw*3)]'>
         Paket servis
       </p>
 
-      <div className='w-full flex flex-row max-sm:flex-col xl:gap-x-[1.666vw] max-xl:gap-x-5.25 max-sm:gap-y-[10.5px]'>
+      <div className='price-list-container mb-[2.499vw] max-sm:mb-[calc(2.499vw*3)]'>
 
-        <div className='xl:flex-1 max-xl:w-[275.555px] max-sm:w-full sm:aspect-square flex flex-col px-[1.666vw] max-sm:px-[4.998vw] pt-[1.666vw] max-sm:pt-[4.998vw] pb-[1.458vw] max-sm:pb-[4.374vw] rounded-[1.249vw] max-sm:rounded-lg ring-1 ring-[#F0D9DF]'>
-          <div className='w-[2.361vw] max-sm:w-7.5 h-[0.277vw] max-sm:h-[3.5px] rounded-md bg-[#9AB2FF] mb-[1.111vw]'></div>
-          <p className='text-[1.111vw] max-sm:text-[2.222vw] font-manrope font-extrabold text-[#474747] tracking-[1px] leading-[1.45em]'>
-            SINGLE SPEED
-          </p>
-          <p className='text-[1.666vw] max-sm:text-[3.332vw] font-manrope font-extrabold leading-[1.45em] mt-[-0.1388vw] mb-[1.944vw]'>
-            Servis standar
-          </p>
-          <p className='text-[1.805vw] max-sm:text-[3.610vw] font-manrope text-[#0F2543] mb-[1.805vw]'>
-            <span className='font-medium'>Mulai </span>
-            <span className='font-extrabold'>Rp150.000</span>
-          </p>
-          <p className='text-[1.041vw] max-sm:text-[3.123vw] text-wrap font-manrope text-[#66535A] leading-[1.45em]'>
-            Pemeriksaan dan pembersihan komponen kecuali wheelset, 
-            regrease komponen yang perlu dilumasi, serta cek tekanan angin.
-          </p>
-        </div>
-
-        <div className='xl:flex-1 max-xl:w-[275.555px] max-sm:w-full sm:aspect-square flex flex-col px-[1.666vw] max-sm:px-[4.998vw] pt-[1.666vw] max-sm:pt-[4.998vw] pb-[1.458vw] max-sm:pb-[4.374vw] rounded-[1.249vw] max-sm:rounded-lg ring-1 ring-[#F0D9DF]'>
-          <div className='w-[2.361vw] max-sm:w-7.5 h-[0.277vw] max-sm:h-[3.5px] rounded-md bg-[#9AB2FF] mb-[1.111vw]'></div>
-          <p className='text-[1.111vw] max-sm:text-[2.222vw] font-manrope font-extrabold text-[#474747] tracking-[1px] leading-[1.45em]'>
-            SINGLE SPEED
-          </p>
-          <p className='text-[1.666vw] max-sm:text-[3.332vw] font-manrope font-extrabold leading-[1.45em] mt-[-0.1388vw] mb-[1.944vw]'>
-            Servis standar
-          </p>
-          <p className='text-[1.805vw] max-sm:text-[3.610vw] font-manrope text-[#0F2543] mb-[1.805vw]'>
-            <span className='font-medium'>Mulai </span>
-            <span className='font-extrabold'>Rp150.000</span>
-          </p>
-          <p className='text-[1.041vw] max-sm:text-[3.123vw] text-wrap font-manrope text-[#66535A] leading-[1.45em]'>
-            Pemeriksaan dan pembersihan komponen kecuali wheelset, 
-            regrease komponen yang perlu dilumasi, serta cek tekanan angin.
-          </p>
-        </div>
-
-        <div className='xl:flex-1 max-xl:w-[275.555px] max-sm:w-full sm:aspect-square flex flex-col px-[1.666vw] max-sm:px-[4.998vw] pt-[1.666vw] max-sm:pt-[4.998vw] pb-[1.458vw] max-sm:pb-[4.374vw] rounded-[1.249vw] max-sm:rounded-lg ring-1 ring-[#F0D9DF]'>
-          <div className='w-[2.361vw] max-sm:w-7.5 h-[0.277vw] max-sm:h-[3.5px] rounded-md bg-[#9AB2FF] mb-[1.111vw]'></div>
-          <p className='text-[1.111vw] max-sm:text-[2.222vw] font-manrope font-extrabold text-[#474747] tracking-[1px] leading-[1.45em]'>
-            SINGLE SPEED
-          </p>
-          <p className='text-[1.666vw] max-sm:text-[3.332vw] font-manrope font-extrabold leading-[1.45em] mt-[-0.1388vw] mb-[1.944vw]'>
-            Servis standar
-          </p>
-          <p className='text-[1.805vw] max-sm:text-[3.610vw] font-manrope text-[#0F2543] mb-[1.805vw]'>
-            <span className='font-medium'>Mulai </span>
-            <span className='font-extrabold'>Rp150.000</span>
-          </p>
-          <p className='text-[1.041vw] max-sm:text-[3.123vw] text-wrap font-manrope text-[#66535A] leading-[1.45em]'>
-            Pemeriksaan dan pembersihan komponen kecuali wheelset, 
-            regrease komponen yang perlu dilumasi, serta cek tekanan angin.
-          </p>
-        </div>
-
-        <div className='xl:flex-1 max-xl:w-[275.555px] max-sm:w-full sm:aspect-square flex flex-col px-[1.666vw] max-sm:px-[4.998vw] pt-[1.666vw] max-sm:pt-[4.998vw] pb-[1.458vw] max-sm:pb-[4.374vw] rounded-[1.249vw] max-sm:rounded-lg ring-1 ring-[#F0D9DF]'>
-          <div className='w-[2.361vw] max-sm:w-7.5 h-[0.277vw] max-sm:h-[3.5px] rounded-md bg-[#9AB2FF] mb-[1.111vw]'></div>
-          <p className='text-[1.111vw] max-sm:text-[2.222vw] font-manrope font-extrabold text-[#474747] tracking-[1px] leading-[1.45em]'>
-            SINGLE SPEED
-          </p>
-          <p className='text-[1.666vw] max-sm:text-[3.332vw] font-manrope font-extrabold leading-[1.45em] mt-[-0.1388vw] mb-[1.944vw]'>
-            Servis standar
-          </p>
-          <p className='text-[1.805vw] max-sm:text-[3.610vw] font-manrope text-[#0F2543] mb-[1.805vw]'>
-            <span className='font-medium'>Mulai </span>
-            <span className='font-extrabold'>Rp150.000</span>
-          </p>
-          <p className='text-[1.041vw] max-sm:text-[3.123vw] text-wrap font-manrope text-[#66535A] leading-[1.45em]'>
-            Pemeriksaan dan pembersihan komponen kecuali wheelset, 
-            regrease komponen yang perlu dilumasi, serta cek tekanan angin.
-          </p>
-        </div>
+        {cardContent.map((elm, index) => (
+          <div 
+          key={index}
+          style={{
+            padding: 0
+          } as React.CSSProperties}
+          className={'price-card ' + (index === premiumIndex ? 'drop-shadow-[7px_9px_4px_rgba(0,0,0,0.25)]' : 'ring-1 ring-black')}
+          >
+            <PriceListCard priceListCardTheme={index === premiumIndex ? PremiumCardTheme : basicCardTheme} priceListCardContent={elm} />
+          </div>
+        ))}
 
       </div>
+
+      <a href="#" className='block text-[1.388vw] max-sm:text-[calc(1.388vw*3)] max-sm:text-[1.388vw*3] font-manrope font-extrabold text-white leading-[1.45em] bg-[#496995] rounded-[0.694vw] max-sm:rounded-[calc(0.694vw*3)] p-[1.041vw] max-sm:p-[calc(1.041vw*3)]'>
+        Kunjungi workshop
+      </a>
+    </div>
+  )
+}
+
+function PriceListCard({priceListCardTheme, priceListCardContent}: {priceListCardTheme: PriceListCardTheme, priceListCardContent: PriceListCardContent}) {
+  const cardTheme = {
+    "--color-card-title": priceListCardTheme.titleColor,
+    "--color-card-subtitle": priceListCardTheme.subtitleColor,
+    "--color-price": priceListCardTheme.priceTextColor,
+    "--color-description": priceListCardTheme.descriptionTextColor,
+    "--color-background": priceListCardTheme.backgroundColor,
+    "--color-accent": priceListCardTheme.accentColor
+  } as React.CSSProperties;
+
+  return (
+    <div 
+    style={cardTheme}
+    className='price-card bg-(--color-background)'
+    >
+      <div className='accent-line bg-(--color-accent)'></div>
+      <p className='card-subtitle text-(--color-card-subtitle)'>
+        {priceListCardContent.cardSubtitle}
+      </p>
+      <p className='card-title text-(--color-card-title)'>
+        {priceListCardContent.cardTitle}
+      </p>
+      <p className='card-price text-(--color-price)'>
+        <span className='font-medium'>Mulai </span>
+        <span className='font-extrabold'>{priceListCardContent.price}</span>
+      </p>
+      <p className='card-description text-(--color-description)'>
+        {priceListCardContent.description}
+      </p>
     </div>
   )
 }
@@ -703,7 +744,7 @@ function Location() {
 
   return (
     <div className='w-full aspect-1440/772 relative flex flex-row justify-between items-center pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
-      <div className='w-full absolute top-0 left-[9.5px]'>
+      <div className='w-full absolute top-0 left-[5px]'>
         <LocationCyclingPath />
       </div>
       
