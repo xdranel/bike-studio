@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-page: #F4FAF7;
+  --color-accent-1-text: #F4FAF7;
+  --color-primary-text: #17232B;
+  --color-accent-2-text: #1B437A;
+  --color-accent-2-subtle-text: #A5C9CD;
+  --color-accent-3-text: #761113;
+  --color-accent-brand: #761113;
+  --color-primary-brand: #1B437A;
+  --font-inter: var(--font-inter), sans-serif;
+  --font-manrope: var(--font-manrope), sans-serif;
+  --font-bebas-neue: var(--font-bebas-neue), sans-serif;
+}
+
+:root {
+  @apply font-inter;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-page);
+}
