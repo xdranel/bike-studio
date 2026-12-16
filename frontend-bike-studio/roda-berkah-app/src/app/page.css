@@ -1,0 +1,15 @@
+@reference './globals.css';
+
+.footer-container {
+  @apply w-full aspect-1440/165 flex flex-row items-center px-[8.33vw] pt-[3.888vw] pb-[4.444vw];
+
+  @media (width < theme(--breakpoint-sm)) {
+    @apply gap-x-[3.333vw];
+  }
+
+  & > * {
+    @media (width < theme(--breakpoint-sm)) {
+        @apply mr-0 flex-1;
+    }
+  }
+}
