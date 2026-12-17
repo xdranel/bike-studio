@@ -838,96 +838,96 @@ const LocationCyclingPath = () => (
 function BikeStudio() {
 
   return (
-    <div className='w-full flex flex-col items-center relative aspect-1440/1262'>
+    <div className='w-full flex flex-col items-center relative aspect-1440/1262 pb-[7.439vw] max-sm:pb-[calc(7.439vw*2)] overflow-clip'>
 
       <div className='absolute top-[calc(3%)] left-[calc(4.444%)]'>
-        <p className='text-[2.368vw] font-manrope font-extrabold text-primary-brand'>
+        <p className='text-[2.368vw] max-sm:text-[calc(2.368vw*1.5)] font-manrope font-extrabold text-primary-brand'>
           EVERY DETAIL MATTERS.
         </p>
-        <p className='text-[2.368vw] font-manrope font-extrabold text-[#496995] mt-[-0.345vw]'>
+        <p className='text-[2.368vw] max-sm:text-[calc(2.368vw*1.5)] font-manrope font-extrabold text-[#496995] mt-[calc(-10px+0.347vw)]'>
           KENALI SEPEDAMU.
         </p>
       </div>
       
-      <div className='absolute w-[25.624vw] top-[calc(4.03%)] right-[calc(6.041%)]'>
-        <p className='text-[1.388vw] text-wrap font-manrope text-primary-brand'>
+      <div className='absolute w-[25.624vw] max-sm:w-[calc(25.624vw*1.5)] top-[calc(4.03%)] right-[calc(6.041%)]'>
+        <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*1.75)] text-wrap font-manrope text-primary-brand'>
           Kecil bagi mata. Penting bagi perjalanan. Jelajahi bagian sepeda dan pahami perannya, 
           satu per satu.
         </p>
       </div>
 
-      <div className='w-[83.33vw] aspect-1200/620 relative mt-[21.045vw] mb-[4.166vw]'>
+      <div className='@container-size w-[83.33vw] max-sm:w-[calc(83.33vw*1.25)] aspect-1200/620 relative mt-[21.045vw] max-sm:mt-[calc(21.045vw*1.25)] mb-[4.166vw] max-sm:mb-[calc(4.166vw*2)]'>
 
-        <Image src='/assets/sepeda.png' width={1200} height={900} className='absolute w-[52.777vw] aspect-[760/506.66] top-[calc(8.87%)] left-[calc(18.333%)]' alt=''/>
+        <Image src='/assets/sepeda.png' width={1200} height={900} className='absolute w-[63.333cqw] aspect-[760/506.66] top-[calc(8.87%)] left-[calc(18.333%)]' alt=''/>
       
         <div className='absolute flex flex-col items-center -top-[calc(5.998%)] left-[calc(19.583%)]'>
-          <p className='text-[1.388vw] font-manrope font-extrabold text-primary-text'>
+          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
             Sadel
           </p>
 
-          <div className='relative rounded-[1.388vw] ring-1 ring-[#003B7E] bg-[#E0EEED]'>
-            <Image src='/assets/saddle-crop.png' width={200} height={200} className='w-[9.027vw] aspect-130/95' alt=""/>
-            <div className='absolute w-[2.517vw] left-[calc(96.153%)] top-[calc(91.778%)]'>
+          <div className='relative rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED]'>
+            <Image src='/assets/saddle-crop.png' width={200} height={200} className='w-[10.833cqw] aspect-130/95' alt=""/>
+            <div className='absolute w-[3.02cqw] left-[calc(96.153%)] top-[calc(91.778%)]'>
               <Arrow_1 />
             </div>
           </div>
         </div>
       
         <div className='absolute flex flex-col items-center -top-[calc(3.256%)] right-[calc(7.749%)]'>
-          <p className='text-[1.388vw] font-manrope font-extrabold text-primary-text'>
+          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
             Kendali
           </p>
 
-          <div className='relative rounded-[1.388vw] ring-1 ring-[#003B7E] bg-[#E0EEED]'>
-            <Image src='/assets/handle-crop.png' width={200} height={200} className='w-[10.416vw] aspect-150/105' alt=""/>
-            <div className='absolute w-[4.743vw] right-[calc(99.83%)] top-[calc(85.714%)]'>
+          <div className='relative rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED]'>
+            <Image src='/assets/handle-crop.png' width={200} height={200} className='w-[12.499cqw] aspect-150/105' alt=""/>
+            <div className='absolute w-[5.692cqw] right-[calc(99.83%)] top-[calc(85.714%)]'>
               <Arrow_3 />
             </div>
           </div>
         </div>
 
         <div className='absolute flex flex-col items-center bottom-[calc(4.869%)] left-[calc(6.666%)]'>
-          <p className='text-[1.388vw] font-manrope font-extrabold text-primary-text'>
+          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
             Penggerak
           </p>
 
           <div className='relative'>
-            <div className='rounded-[1.388vw] ring-1 ring-[#003B7E] bg-[#E0EEED] overflow-clip'>
-              <Image src='/assets/penggerak-crop.png' width={200} height={200} className='w-[10.416vw] aspect-150/105' alt=""/>
+            <div className='rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED] overflow-clip'>
+              <Image src='/assets/penggerak-crop.png' width={200} height={200} className='w-[12.499cqw] aspect-150/105' alt=""/>
             </div>
-            <div className='absolute w-[9.139vw] left-[calc(97.33%)] bottom-[calc(91.428%)]'>
+            <div className='absolute w-[10.967cqw] left-[calc(97.33%)] bottom-[calc(91.428%)]'>
               <Arrow_2 />
             </div>
           </div>
         </div>
 
         <div className='absolute flex flex-col items-center bottom-[calc(13.74%)] right-[calc(6.249%)]'>
-          <p className='text-[1.388vw] font-manrope font-extrabold text-primary-text'>
+          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
             Roda
           </p>
 
           <div className='relative flex flex-row items-center'>
-            <div className='w-[2.206vw]'>
+            <div className='w-[2.648cqw]'>
               <Arrow_4 />
             </div>
-            <div className='rounded-[1.388vw] ring-1 ring-[#003B7E] bg-[#E0EEED] overflow-clip'>
-              <Image src='/assets/wheel-crop.png' width={200} height={200} className='w-[9.027vw] aspect-130/129' alt=""/>
+            <div className='rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED] overflow-clip'>
+              <Image src='/assets/wheel-crop.png' width={200} height={200} className='w-[10.833cqw] aspect-130/129' alt=""/>
             </div>
           </div>
         </div>
 
       </div>
 
-      <div className='w-[53.194vw] flex flex-col items-center mb-[2.638vw]'>
-        <div className='w-[22.453vw] h-px bg-primary-brand mb-[0.959vw]'></div>
-        <p className='text-[1.388vw] text-wrap font-manrope font-bold text-primary-brand'>
+      <div className='w-[53.194vw] max-sm:w-[calc(53.194vw*1.5)] flex flex-col items-center mb-[2.638vw] max-sm:mb-[calc(2.638vw*2)]'>
+        <div className='w-[22.453vw] max-sm:w-[calc(22.453vw*1.5)] h-px bg-primary-brand mb-[0.959vw] max-sm:mb-[calc(0.959vw*2)]'></div>
+        <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap text-justify font-manrope font-bold text-primary-brand'>
           Kenali setiap elemen yang menyatukan tubuhmu dengan jalan—mulai dari posisi dan kendali 
           sebagai titik kontak, sistem penggerak yang meneruskan tenaga kayuhan dari pedal ke roda, 
           hingga roda dan ban yang menemani sepanjang perjalananmu.
         </p>
       </div>
 
-      <a className='py-[1.145vw] px-[2.638vw] bg-primary-brand text-[1.666vw] font-manrope font-extrabold text-accent-1-text rounded-[1.041vw]' href='#'>
+      <a className='py-[1.145vw] px-[2.638vw] max-sm:py-[calc(1.145vw*2)] max-sm:px-[calc(2.638vw*2)] bg-primary-brand text-[1.666vw] max-sm:text-[calc(1.666vw*2)] font-manrope font-extrabold text-accent-1-text rounded-[1.041vw] max-sm:rounded-[calc(1.041vw*2)]' href='#'>
         Bike Studio
       </a>
 
