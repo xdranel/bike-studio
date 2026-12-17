@@ -9,99 +9,99 @@
 
   & > * {
     @media (width < theme(--breakpoint-sm)) {
-        @apply mr-0 flex-1;
+      @apply mr-0 flex-1;
     }
   }
 }
 
 .price-list-container {
-    @apply w-full flex flex-row flex-wrap justify-center;
+  @apply w-full flex flex-row flex-wrap justify-center;
 
-    @media (width >= theme(--breakpoint-xl)) {
-        @apply gap-[1.3vw];
+  @media (width >= theme(--breakpoint-xl)) {
+    @apply gap-[1.3vw];
+  }
+
+  @media (width < theme(--breakpoint-xl)) {
+    @apply gap-4.25;
+  }
+
+  @media (width < theme(--breakpoint-sm)) {
+    @apply flex-col gap-y-[calc(1.3vw*3)];
+  }
+
+  .price-card {
+    @apply w-[21.527vw] flex flex-col rounded-[1.249vw] px-[1.666vw] pt-[1.666vw] pb-[1.458vw];
+
+    @media (width >= theme(--breakpoint-sm)) {
+      @apply aspect-square;
     }
 
     @media (width < theme(--breakpoint-xl)) {
-        @apply gap-4.25;
+      @apply w-[275.55px] rounded-2xl px-[21.33px] pt-[21.33px] pb-[18.66px];
     }
 
     @media (width < theme(--breakpoint-sm)) {
-        @apply flex-col gap-y-[calc(1.3vw*3)];
+      @apply w-full rounded-[calc(1.249vw*3)] px-[calc(1.666vw*3)] pt-[1.666vw*3] pb-[1.458vw*3];
     }
 
-    .price-card {
-        @apply w-[21.527vw] flex flex-col rounded-[1.249vw] px-[1.666vw] pt-[1.666vw] pb-[1.458vw];
+    & > .accent-line {
+      @apply w-[2.361vw] h-[0.277vw] rounded-[0.138vw] mb-[1.111vw];
 
-        @media (width >= theme(--breakpoint-sm)) {
-            @apply aspect-square;
-        }
+      @media (width < theme(--breakpoint-xl)) {
+        @apply w-[30.22px] h-[3.5px] rounded-xs mb-3.5;
+      }
 
-        @media (width < theme(--breakpoint-xl)) {
-            @apply w-[275.55px] rounded-2xl px-[21.33px] pt-[21.33px] pb-[18.66px];
-        }
-
-        @media (width < theme(--breakpoint-sm)) {
-            @apply w-full rounded-[calc(1.249vw*3)] px-[calc(1.666vw*3)] pt-[1.666vw*3] pb-[1.458vw*3];
-        }
-
-        & > .accent-line {
-            @apply w-[2.361vw] h-[0.277vw] rounded-[0.138vw] mb-[1.111vw];
-
-            @media (width < theme(--breakpoint-xl)) {
-                @apply w-[30.22px] h-[3.5px] rounded-xs mb-3.5;
-            }
-
-            @media (width < theme(--breakpoint-sm)) {
-                @apply w-[calc(2.361vw*3)] h-[calc(0.277vw*3)] rounded-[calc(0.138vw*3)] mb-[calc(1.111vw*3)];
-            }
-        }
-
-        & > .card-subtitle {
-            @apply text-[1.111vw] font-manrope font-extrabold tracking-[1px] leading-[1.45em];
-
-            @media (width < theme(--breakpoint-xl)) {
-                @apply text-[14px];
-            }
-
-            @media (width < theme(--breakpoint-sm)) {
-                @apply text-[calc(1.111vw*3)];
-            }
-        }
-
-        & > .card-title {
-            @apply text-[1.666vw] font-manrope font-extrabold leading-[1.45em] mt-[calc(-8px+0.277vw)] mb-[1.944vw];
-
-            @media (width < theme(--breakpoint-xl)) {
-                @apply text-[21px] mt-[-4.454px] mb-[24.883px];
-            }
-
-            @media (width < theme(--breakpoint-sm)) {
-                @apply text-[calc(1.666vw*3)] mt-[calc(-8px+0.277vw)] mb-[calc(1.944vw*3)];
-            }
-        }
-
-        & > .card-price {
-            @apply text-[1.805vw] font-manrope mb-[1.805vw];
-
-            @media (width < theme(--breakpoint-xl)) {
-                @apply text-[23px] mb-[23.104px];
-            }
-
-            @media (width < theme(--breakpoint-sm)) {
-                @apply text-[calc(1.805vw*3)] mb-[calc(1.805vw*3)];
-            }
-        }
-
-        & > .card-description {
-            @apply text-[1.041vw] text-wrap font-manrope leading-[1.45em];
-
-            @media (width < theme(--breakpoint-xl)) {
-                @apply text-[13px];
-            }
-
-            @media (width < theme(--breakpoint-sm)) {
-                @apply text-[calc(1.041vw*3)];
-            }
-        }
+      @media (width < theme(--breakpoint-sm)) {
+        @apply w-[calc(2.361vw*3)] h-[calc(0.277vw*3)] rounded-[calc(0.138vw*3)] mb-[calc(1.111vw*3)];
+      }
     }
+
+    & > .card-subtitle {
+      @apply text-[1.111vw] font-manrope font-extrabold tracking-[1px] leading-[1.45em];
+
+      @media (width < theme(--breakpoint-xl)) {
+        @apply text-[14px];
+      }
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply text-[calc(1.111vw*3)];
+      }
+    }
+
+    & > .card-title {
+      @apply text-[1.666vw] font-manrope font-extrabold leading-[1.45em] mt-[calc(-8px+0.277vw)] mb-[1.944vw];
+
+      @media (width < theme(--breakpoint-xl)) {
+        @apply text-[21px] mt-[-4.454px] mb-[24.883px];
+      }
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply text-[calc(1.666vw*3)] mt-[calc(-8px+0.277vw)] mb-[calc(1.944vw*3)];
+      }
+    }
+
+    & > .card-price {
+      @apply text-[1.805vw] font-manrope mb-[1.805vw];
+
+      @media (width < theme(--breakpoint-xl)) {
+        @apply text-[23px] mb-[23.104px];
+      }
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply text-[calc(1.805vw*3)] mb-[calc(1.805vw*3)];
+      }
+    }
+
+    & > .card-description {
+      @apply text-[1.041vw] text-wrap font-manrope leading-[1.45em];
+
+      @media (width < theme(--breakpoint-xl)) {
+        @apply text-[13px];
+      }
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply text-[calc(1.041vw*3)];
+      }
+    }
+  }
 }
