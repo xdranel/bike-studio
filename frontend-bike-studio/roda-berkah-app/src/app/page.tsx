@@ -743,33 +743,39 @@ const PriceListCyclingPath = () => (
 function Location() {
 
   return (
-    <div className='w-full aspect-1440/772 relative flex flex-row justify-between items-center pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
+    <div className='w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
       <div className='w-full absolute top-0 left-[5px]'>
         <LocationCyclingPath />
       </div>
       
-      <div className='w-[29.166vw]'>
+      <div className='w-[29.166vw] max-sm:w-full max-sm:mb-[calc(2.77vw*2)]'>
         
-        <p className='text-[4.444vw] font-manrope font-extrabold leading-[0.904em] mb-[2.77vw]'>
-          <span className='text-primary-brand'>MAMPIR KE</span><br/>
+        <p className='text-[4.444vw] max-sm:text-[calc(4.444vw*1.5)] max-sm:text-center text-wrap font-manrope font-extrabold leading-[0.904em] mb-[2.77vw] max-sm:mb-[calc(2.77vw*2)]'>
+          <span className='text-primary-brand'>MAMPIR KE </span>
           <span className='text-[#496995]'>DARMOKALI</span>
         </p>
         
-        <p className='text-[1.388vw] text-wrap font-manrope font-bold text-primary-text mb-[1.388vw]'>
+        <p className='max-sm:hidden text-[1.388vw] text-wrap font-manrope font-bold text-primary-text mb-[1.388vw]'>
           Jl. Darmokali No.53, RT.004/RW.04, Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241
         </p>
 
-        <p className='text-[1.388vw] font-manrope font-bold text-accent-brand'>
-          Monday until Saturday
-        </p>
+        <div className='max-sm:mb-[calc(1.388vw*3)]'>
+          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*3)] font-manrope font-bold text-accent-brand'>
+            Monday until Saturday
+          </p>
 
-        <p className='text-[2.777vw] font-manrope font-bold text-primary-text'>
-          10.00 - 19.00 WIB
+          <p className='text-[2.777vw] max-sm:text-[calc(2.777vw*2)] font-manrope font-bold text-primary-text'>
+            10.00 - 19.00 WIB
+          </p>
+        </div>
+
+        <p className='hidden max-sm:block text-[calc(1.388vw*2)] text-center text-wrap font-manrope font-bold text-primary-text'>
+          Jl. Darmokali No.53, RT.004/RW.04, Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241
         </p>
 
       </div>
 
-      <div className='@container relative w-[56.527vw] aspect-814/568 bg-[url(/assets/roda-berkah-map.png)] bg-cover px-[3.958vw] py-[1.666vw] rounded-[1.111vw]'>
+      <div className='@container relative w-[56.527vw] max-sm:w-[calc(56.527vw*1.5)] aspect-814/568 bg-[url(/assets/roda-berkah-map.png)] bg-cover px-[3.958vw] py-[1.666vw] rounded-[1.111vw] max-sm:rounded-[calc(1.111vw*3)]'>
         <div className='absolute w-[10.728cqw] top-[calc(42.957%)] left-[calc(47.051%)]'>
           <RodaBerkahLocationPin />
         </div>
