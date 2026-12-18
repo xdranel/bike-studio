@@ -1,0 +1,46 @@
+name: bike-studio
+
+services:
+  web:
+    build: ./frontend-bike-studio/roda-berkah-app
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+  api:
+    build: ./backend-bike-studio
+    environment:
+      APP_NAME: Bike Studio
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY:?Isi APP_KEY di .env}
+      APP_URL: ${APP_URL:-http://localhost:3000}
+      LOG_CHANNEL: stderr
+      DB_CONNECTION: sqlite
+      DB_DATABASE: /var/lib/bike-studio/database.sqlite
+      SESSION_DRIVER: database
+      CACHE_STORE: database
+      QUEUE_CONNECTION: database
+    volumes:
+      - sqlite:/var/lib/bike-studio
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(@file_get_contents('http://127.0.0.1:8000/api/health') === false ? 1 : 0);"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+    restart: unless-stopped
+
+  cloudflared:
+    profiles: [tunnel]
+    image: docker.io/cloudflare/cloudflared:2026.12.2
+    command: ["tunnel", "--no-autoupdate", "run"]
+    environment:
+      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN:-}
+    depends_on:
+      - web
+    restart: unless-stopped
+
+volumes:
+  sqlite:
