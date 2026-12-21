@@ -1,0 +1,91 @@
+@reference '../globals.css';
+
+@layer components {
+  .service-price-details-container {
+    @apply w-full bg-white p-[1.666vw];
+
+    @media (width < theme(--breakpoint-sm)) {
+      @apply p-[calc(1.666vw*3)];
+    }
+
+    & > .title-card-container {
+      @apply flex flex-row items-center mb-[0.833vw];
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply mb-[calc(0.833vw*3)];
+      }
+
+      & > .service-number {
+        @apply text-[1.111vw] text-white font-manrope font-semibold bg-[#496995] leading-[1.45em] rounded-[0.694vw] px-[0.624vw] pt-[0.416vw] pb-[0.486vw] mr-[0.972vw];
+
+        @media (width < theme(--breakpoint-sm)) {
+          @apply text-[calc(1.111vw*3)] rounded-[calc(0.694vw*3)] px-[calc(0.624vw*3)] pt-[calc(0.416vw*3)] pb-[calc(0.486vw*3)] mr-[calc(0.972vw*3)];
+        }
+      }
+
+      & > .card-title {
+        @apply text-[1.805vw] text-[#0F2543] text-wrap font-manrope font-extrabold leading-[1.45em];
+
+        @media (width < theme(--breakpoint-sm)) {
+          @apply text-[calc(1.805vw*3)];
+        }
+      }
+
+      & > .dropdown-btn {
+        @apply hidden w-[2.499vw] rounded-[0.694vw] ml-auto overflow-clip;
+
+        @media (width < theme(--breakpoint-sm)) {
+          @apply block w-[calc(2.499vw*3)] rounded-[calc(0.694vw*3)];
+        }
+      }
+    }
+
+    & > .component-description {
+      @apply text-[1.111vw] font-manrope font-semibold text-[#1E1E1E] leading-[1.45em] mb-[1.111vw];
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply text-[calc(1.111vw*3)] mb-[calc(1.111vw*3)];
+      }
+    }
+
+    & > .price-detail-list-container {
+      @apply flex flex-col mb-[1.388vw];
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply mb-[calc(1.388vw*3)];
+      }
+
+      & > .price-detail-container {
+        @apply flex flex-row items-center py-[0.972vw] border-b border-b-[#496995];
+
+        @media (width < theme(--breakpoint-sm)) {
+          @apply flex-col items-start;
+        }
+
+        & > p {
+          @apply text-[0.972vw] font-manrope leading-[1.45em];
+
+          @media (width < theme(--breakpoint-sm)) {
+            @apply text-[calc(0.972vw*3)];
+          }
+        }
+
+        & > .service-name {
+          @apply grow text-wrap font-semibold text-[#0F2543];
+        }
+
+        & > .service-price {
+          @apply font-extrabold text-[#0B1C33] text-end;
+        }
+      }
+    }
+
+    & > .service-notes {
+      @apply text-[0.833vw] text-wrap font-manrope text-[#193D6F] leading-[1.45em]; /* service notes height size is not set to fixed so that it grows to fit content */
+
+      @media (width < theme(--breakpoint-sm)) {
+        @apply text-[calc(0.833vw*3)];
+      }
+    }
+  }
+}

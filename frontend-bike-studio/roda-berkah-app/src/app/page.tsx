@@ -671,7 +671,7 @@ function PriceList() {
   )
 }
 
-function PriceListCard({priceListCardTheme, priceListCardContent}: {priceListCardTheme: PriceListCardTheme, priceListCardContent: PriceListCardContent}) {
+export function PriceListCard({priceListCardTheme, priceListCardContent}: {priceListCardTheme: PriceListCardTheme, priceListCardContent: PriceListCardContent}) {
   const cardTheme = {
     "--color-card-title": priceListCardTheme.titleColor,
     "--color-card-subtitle": priceListCardTheme.subtitleColor,
