@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  allowedDevOrigins: [
+    process.env.ALLOWED_DEV_ORIGIN || "localhost"
+  ],
   agentRules: false,
   async rewrites() {
     const backend = process.env.BACKEND_URL || "http://localhost:8000";
