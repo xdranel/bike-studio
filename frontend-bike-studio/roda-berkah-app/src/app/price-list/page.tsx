@@ -2,19 +2,28 @@
 import React, { useState } from "react";
 import "./priceList.css";
 import { PriceListCard } from "../page";
+import Footer from "../_components/Footer";
 
 export default function Page() {
   return (
-    <div className="w-full bg-linear-[to_bottom,#FFFFFF_0%,#D4E0E8_25%,#A9C1D1_50%,#4685B1_100%] px-[4.444vw] pt-[6.666vw] pb-[9.236vw]">
-      <div className="w-full mb-[3.541vw] max-sm:mb-[calc(3.541vw*1.5)]">
-        <Header />
+    <div className="w-full bg-linear-[to_bottom,#FFFFFF_0%,#D4E0E8_25%,#A9C1D1_50%,#4685B1_100%]">
+      
+      <div className='w-full px-[4.444vw] pt-[9.444vw] pb-[3.541vw]'>
+        <div className="w-full mb-[3.541vw] max-sm:mb-[calc(3.541vw*1.5)]">
+          <Header />
+        </div>
+
+        <div className="w-full mb-[2.569vw] max-sm:mb-[calc(2.569vw*1.5)]">
+          <PriceList />
+        </div>
+
+        <div className='w-full mb-[3.541vw] max-sm:mb-[calc(3.541vw*1.5)]'>
+          <ServicePriceDetails />
+        </div>
       </div>
 
-      <div className="w-full mb-[2.569vw] max-sm:mb-[calc(2.569vw*1.5)]">
-        <PriceList />
-      </div>
+      <Footer />
 
-      <ServicePriceDetails />
     </div>
   );
 }
@@ -323,11 +332,11 @@ function ServicePriceDetails() {
 
   return (
     <div className="w-full">
-      <p className="w-full text-[3.333vw] text-center font-manrope font-extrabold text-primary-brand tracking-[calc(-1.2px+0.041vw)] leading-[1.45em] mb-[1.874vw]">
+      <p className="w-full text-[3.333vw] max-sm:text-[calc(3.333vw*2)] text-center font-manrope font-extrabold text-primary-brand tracking-[calc(-1.2px+0.041vw)] leading-[1.45em] mb-[1.874vw] max-sm:mb-[calc(1.874vw*2)]">
         LAYANAN PER KOMPONEN
       </p>
 
-      <div className="max-sm:hidden w-full flex flex-row gap-x-[2.222vw]">
+      <div className="max-sm:hidden w-full flex flex-row gap-x-[2.222vw] mb-[1.666vw]">
         <div className='flex-1 flex flex-col gap-y-[1.944vw]'>
           {oddServicePriceDetails.map((elm, index) => (
             <div key={index} className='rounded-[1.249vw] ring-1 ring-black overflow-clip'>
@@ -345,12 +354,24 @@ function ServicePriceDetails() {
         </div>
       </div>
 
-      <div className='sm:hidden w-full flex flex-col gap-y-[calc(1.944vw*2)]'> {/**THS IS A BRUTEFORCE METHOD FOR MOBILE UI, NEED ALTERNATIVE METHOD WITHOUT CONTENT DUPLICATION */}
+      <div className='sm:hidden w-full flex flex-col gap-y-[calc(1.944vw*2)] mb-[calc(1.666vw*2)]'> {/**THS IS A BRUTEFORCE METHOD FOR MOBILE UI, NEED ALTERNATIVE METHOD WITHOUT CONTENT DUPLICATION */}
         {servicePriceDetails.map((elm, index) => (
           <div key={index} className='rounded-[calc(1.249vw*3)] ring-1 ring-black overflow-clip'>
             <BikeComponentServicePriceDetailsCard cardContent={elm}/>
           </div>
         ))}
+      </div>
+
+      <div className={'w-full flex flex-row justify-between items-end pt-[1.666vw] ' + 
+        'max-sm:pt-[calc(1.666vw*2)] shadow-[inset_0_1px_0_0_#FFFFFF]'}>
+        <p className={'w-[46.666vw] text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap ' + 
+          'font-manrope font-extrabold text-white leading-[1.45em]'}>
+          Harga bertanda “mulai” mengikuti pekerjaan yang diperlukan. Konfirmasi biaya akhir dan kebutuhan sparepart di workshop.
+        </p>
+
+        <a className='block text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-white bg-primary-brand leading-[1.45em] p-[1.041vw] max-sm:p-[calc(1.041vw*2)] rounded-[0.694vw] max-sm:rounded-[calc(0.694vw*2)]'>
+          Kunjungi workshop
+        </a>
       </div>
     </div>
   );
@@ -365,9 +386,15 @@ function BikeComponentServicePriceDetailsCard({cardContent}: {cardContent: BikeC
     setDetailsOpen(prev => !prev);
   };
 
+  const transitionDuration: number = 25;
+
+  const cssTransitionDuration = {
+    "--transition-duration": transitionDuration.toString() + 'ms',
+  } as React.CSSProperties;
+
   return (
-    <div className="service-price-details-container">
-      <div className="title-card-container">
+    <div className="service-price-details-container [interpolate-size:allow-keywords]" style={cssTransitionDuration}>
+      <div className="title-card-container"> {/**Title card bottom margin doesnt dissapear when width port is small and details are closed, making it have space in bottom */}
         <p className="service-number">{componentNumber}</p>
 
         <p className="card-title">{componentName}</p>
@@ -377,19 +404,34 @@ function BikeComponentServicePriceDetailsCard({cardContent}: {cardContent: BikeC
         </button>
       </div>
 
-      <p className={"component-description " + (detailsAreOpen ? 'max-sm:block' : 'max-sm:hidden')}>{componentDescription}</p>
+      <p className={"component-description overflow-hidden transition-[height] duration-(--transition-duration) ease-linear " + (detailsAreOpen ? 'max-sm:h-fit' : 'max-sm:h-0 max-sm:m-0')}>{componentDescription}</p>
 
-      <div className={"price-detail-list-container " + (detailsAreOpen ? 'max-sm:flex' : 'max-sm:hidden')}>
-        {serviceAndPrice.map(({ serviceName, price }, index) => (
-          <div key={index} className="price-detail-container">
-            <p className="service-name">{serviceName}</p>
+      <div className={"price-detail-list-container " + (detailsAreOpen ? '' : 'max-sm:m-0')}>
+        {serviceAndPrice.map(({ serviceName, price }, index) => {
+          const cssListTransitionDelay = {
+            "--transition-delay": (transitionDuration + (transitionDuration*(index))).toString() + 'ms',
+          } as React.CSSProperties;
 
-            <p className="service-price">{price}</p>
-          </div>
-        ))}
+          return (
+            <div 
+            key={index} 
+            style={cssListTransitionDelay}
+            className={"price-detail-container overflow-hidden transition-[height_opacity] delay-(--transition-delay) duration-(--transition-duration) ease-linear " + (detailsAreOpen ? 'max-sm:h-fit max-sm:opacity-100' : 'max-sm:h-0 max-sm:p-0 max-sm:border-0 max-sm:opacity-0')}>
+              <p className="service-name">{serviceName}</p>
+
+              <p className="service-price">{price}</p>
+            </div>
+            )
+        })}
       </div>
 
-      <p className={"service-notes " + (detailsAreOpen ? 'max-sm:block' : 'max-sm:hidden')}>{serviceNotes}</p>
+      <p 
+      style={{
+        "--transition-delay": (transitionDuration + (transitionDuration * serviceAndPrice.length)).toString() + 'ms',
+      } as React.CSSProperties}
+      className={"service-notes overflow-hidden transition-[height] delay-(--transition-delay) duration-(--transition-duration) ease-linear " + (detailsAreOpen ? 'max-sm:h-fit' : 'max-sm:h-0 max-sm:m-0')}>
+        {serviceNotes}
+      </p>
     </div>
   );
 }

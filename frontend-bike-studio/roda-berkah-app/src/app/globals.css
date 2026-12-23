@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-page: #F4FAF7;
+  --color-page: #FFFFFF;
   --color-accent-1-text: #F4FAF7;
   --color-primary-text: #17232B;
   --color-accent-2-text: #1B437A;
