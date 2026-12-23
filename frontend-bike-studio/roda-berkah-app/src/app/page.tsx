@@ -41,7 +41,7 @@ function Hero() {
         <Image src='/assets/sepeda.png' width={500} height={300} className='w-[60.833vw] aspect-876/584' alt=""/>
       </div>
 
-      <div className='absolute w-full z-10 top-0'>
+      <div className='absolute w-full z-10 top-0 max-sm:hidden'>
         <HeroCyclingPath />
       </div>
 
@@ -383,7 +383,7 @@ function AboutUs() {
 
   return (
     <div className='w-full aspect-1440/920 relative bg-linear-to-b from-[#ECF5F3] to-[#E8F3F1] py-[4.17vw] px-[6.94vw] -z-20'>
-      <div className='absolute w-full top-0 left-0 -z-10'>
+      <div className='absolute w-full top-0 left-0 -z-10 max-sm:hidden'>
         <AboutCyclingPath />
       </div>
 
@@ -475,7 +475,7 @@ const AboutCyclingPath = () => (
 function Community() {
   return (
     <div className='w-full aspect-[1440/1316.13] relative pt-[3.611vw] pb-[7.829vw] bg-linear-to-b from-[#E8F3F1] via-[#E8F3F1] via-84% to-[#F4FAF7] -z-20'>
-      <div className='w-full absolute top-0 -z-10'>
+      <div className='w-full absolute top-0 -z-10 max-sm:hidden'>
         <CommunityCyclingPath />
       </div>
 
@@ -640,8 +640,8 @@ function PriceList() {
   const premiumIndex: number = 3;
 
   return (
-    <div className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-[#F4FAF7] overflow-clip'>
-      <div className='w-[73.863vw] absolute top-[-1.05vw] left-[-6.624px] -z-10'>
+    <div className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-[#F4FAF7] -z-20 overflow-clip'>
+      <div className='w-[73.863vw] absolute top-[-1.05vw] left-[-6.624px] -z-10 max-sm:hidden'>
         <PriceListCyclingPath />
       </div>
 
@@ -745,7 +745,7 @@ function Location() {
 
   return (
     <div className='w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center bg-[#F4FAF7] pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
-      <div className='w-full absolute top-0 left-[5px]'>
+      <div className='w-full absolute top-0 left-[5px] max-sm:hidden'>
         <LocationCyclingPath />
       </div>
       
