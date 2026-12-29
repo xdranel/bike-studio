@@ -701,9 +701,15 @@ function PriceList({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   const premiumIndex: number = 3;
 
+  const [isDetailCollaseOpen, setDetailCollaseOpen] = useState(false);
+
+  const toggleOpenDetails = () => {
+    setDetailCollaseOpen((prev) => !prev);
+  };
+
   return (
-    <div ref={setRef} className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-[#F4FAF7] -z-20 overflow-clip'>
-      <div className='w-[73.863vw] absolute top-[-1.05vw] left-[-6.624px] -z-10 max-sm:hidden'>
+    <div ref={setRef} className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-accent-1-text overflow-clip'>
+      <div className='w-[73.863vw] absolute mask-[linear-gradient(to_bottom,black_75%,transparent_85%,transparent_100%)] top-[-1.05vw] left-[-6.624px] max-sm:hidden'>
         <PriceListCyclingPath />
       </div>
 
@@ -711,7 +717,7 @@ function PriceList({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
         Paket servis
       </p>
 
-      <div className='price-list-container mb-[2.499vw] max-sm:mb-[calc(2.499vw*3)]'>
+      <div className='price-list-container z-10 mb-[2.499vw] max-sm:mb-[calc(2.499vw*3)]'>
 
         {cardContent.map((elm, index) => (
           <div 
@@ -727,12 +733,37 @@ function PriceList({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
       </div>
 
-      <a href="#" className='block text-[1.388vw] max-sm:text-[calc(1.388vw*3)] max-sm:text-[1.388vw*3] font-manrope font-extrabold text-white leading-[1.45em] bg-[#496995] rounded-[0.694vw] max-sm:rounded-[calc(0.694vw*3)] p-[1.041vw] max-sm:p-[calc(1.041vw*3)]'>
-        Kunjungi workshop
-      </a>
+      <div className={'w-full mb-[2.638vw] z-10 ' + (isDetailCollaseOpen ? 'block' : 'hidden')}>
+        <ServicePriceDetails />
+      </div>
+
+      <button className='self-center flex flex-col items-center cursor-pointer z-10' onClick={toggleOpenDetails}> {/**The z-index is needed because the container is using overflow-clip */}
+        <p className='text-[1.666vw] max-sm:text-[calc(1.666vw*3)] font-manrope font-extrabold leading-[1.45em] text-[hsla(215,63%,16%,80%)] mb-[0.763vw]'>
+          {isDetailCollaseOpen ? 'Lihat Lebih Sedikit' : 'Lihat Selengkapnya'}
+        </p>
+
+        <div className={'w-[2.152vw] max-sm:w-[calc(2.152vw*3)] ' + (isDetailCollaseOpen ? 'rotate-180' : '')}>
+          <TriangleDown />
+        </div>
+      </button>
     </div>
   )
 }
+
+const TriangleDown = () => (
+  <svg
+    className='w-full aspect-square'
+    viewBox="0 0 31 31"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M3.39539 5.51074C3.02072 5.51074 2.65346 5.61406 2.33475 5.80911C2.01604 6.00416 1.75848 6.28324 1.59092 6.61509C1.42336 6.94693 1.35244 7.31842 1.38608 7.68793C1.41973 8.05744 1.55662 8.41038 1.78142 8.70719L13.8862 24.6894C14.0741 24.9375 14.3178 25.1389 14.5979 25.2776C14.8781 25.4163 15.187 25.4885 15.5002 25.4885C15.8134 25.4885 16.1223 25.4163 16.4024 25.2776C16.6825 25.1389 16.9262 24.9375 17.1141 24.6894L29.2189 8.70719C29.4437 8.41038 29.5806 8.05744 29.6142 7.68793C29.6479 7.31842 29.5769 6.94693 29.4094 6.61509C29.2418 6.28324 28.9843 6.00416 28.6656 5.80911C28.3468 5.61406 27.9796 5.51074 27.6049 5.51074H3.39539Z"
+      fill="#0F2543"
+      fillOpacity="0.8"
+    />
+  </svg>
+);
 
 export function PriceListCard({priceListCardTheme, priceListCardContent}: {priceListCardTheme: PriceListCardTheme, priceListCardContent: PriceListCardContent}) {
   const cardTheme = {
@@ -803,11 +834,322 @@ const PriceListCyclingPath = () => (
   </svg>
 );
 
+interface BikeComponentServicePriceDetailsContent {
+    componentNumber: string,
+    componentName: string,
+    componentDescription?: string,
+    serviceAndPrice: {serviceName: string, price: string}[],
+    serviceNotes?: string
+}
+
+function ServicePriceDetails() {
+  const servicePriceDetails: BikeComponentServicePriceDetailsContent[] = [
+    {
+      componentNumber: "01",
+      componentName: "Bar-set & fork",
+      componentDescription: "Headset, steerer tube, dan perlengkapan setang.",
+      serviceAndPrice: [
+        {
+          serviceName: "Headset",
+          price: "Mulai Rp50.000",
+        },
+        {
+          serviceName: "Potong steerer tube alloy",
+          price: "Rp35.000",
+        },
+        {
+          serviceName: "Potong steerer tube carbon",
+          price: "Rp50.000",
+        },
+        {
+          serviceName: "Pasang bartape single speed",
+          price: "Rp35.000",
+        },
+        {
+          serviceName: "Pasang bartape multispeed",
+          price: "Rp40.000",
+        },
+        {
+          serviceName: "Pasang handgrip",
+          price: "Rp10.000",
+        },
+        {
+          serviceName: "Pasang bar-set",
+          price: "Rp10.000",
+        },
+      ],
+      serviceNotes:
+        "Pasang bar-set tidak termasuk pemasangan bartape atau handgrip.",
+    },
+    {
+      componentNumber: "02",
+      componentName: "Drivetrain",
+      componentDescription: "Penggantian dan penyetelan komponen penggerak.",
+      serviceAndPrice: [
+        {
+          serviceName: "Ganti bottom bracket",
+          price: "Rp50.000",
+        },
+        {
+          serviceName: "Servis bottom bracket",
+          price: "Mulai Rp50.000",
+        },
+        {
+          serviceName: "Ganti crankset",
+          price: "Mulai Rp30.000",
+        },
+        {
+          serviceName: "Ganti pedal",
+          price: "Rp15.000",
+        },
+        {
+          serviceName: "Ganti rantai",
+          price: "Rp30.000",
+        },
+        {
+          serviceName: "Ganti cogset",
+          price: "Rp30.000",
+        },
+        {
+          serviceName: "Install & adjust RD",
+          price: "Mulai Rp30.000",
+        },
+        {
+          serviceName: "Adjust RD",
+          price: "Mulai Rp15.000",
+        },
+        {
+          serviceName: "Adjust FD",
+          price: "Mulai Rp15.000",
+        },
+        {
+          serviceName: "Ganti sprocket",
+          price: "Rp30.000",
+        },
+      ],
+      serviceNotes:
+        "RD: pemindah gigi belakang. FD: pemindah gigi depan.",
+    },
+    {
+      componentNumber: "03",
+      componentName: "Wheelset",
+      componentDescription: "Perawatan hub, ban, serta perakitan dan pelurusan roda.",
+      serviceAndPrice: [
+        {
+          serviceName: "Repair/regrease hub",
+          price: "Rp35.000 / hub",
+        },
+        {
+          serviceName: "Pasang ban luar & dalam",
+          price: "Rp10.000 / rims",
+        },
+        {
+          serviceName: "Rakit & truing wheelset alloy, sepasang",
+          price: "Rp150.000",
+        },
+        {
+          serviceName: "Rakit & truing wheelset carbon, sepasang",
+          price: "Rp200.000",
+        },
+        {
+          serviceName: "Rakit & truing ruji pipih, sepasang",
+          price: "Rp50.000",
+        },
+        {
+          serviceName: "Truing saja wheelset alloy, sepasang",
+          price: "Rp100.000",
+        },
+        {
+          serviceName: "Truing saja wheelset carbon, sepasang",
+          price: "Rp130.000",
+        },
+      ],
+      serviceNotes:
+        "Garansi rakit dan truing 1 kali. Satuan rims mengikuti poster.",
+    },
+    {
+      componentNumber: "04",
+      componentName: "Brake",
+      componentDescription: "Pemasangan, penyetelan, dan perawatan rem.",
+      serviceAndPrice: [
+        {
+          serviceName: "Brake bleeding",
+          price: "Mulai Rp45.000 / brake",
+        },
+        {
+          serviceName: "Pemasangan & setting rem disc brake",
+          price: "Mulai Rp100.000",
+        },
+        {
+          serviceName: "Pemasangan & setting rem non-disc brake",
+          price: "Mulai Rp80.000",
+        },
+        {
+          serviceName: "Penggantian rotor disc",
+          price: "Rp30.000",
+        },
+        {
+          serviceName: "Penggantian brake pad, depan dan belakang",
+          price: "Rp20.000",
+        },
+      ],
+      serviceNotes:
+        "Harga bleeding dihitung per rem.",
+    },
+    {
+      componentNumber: "05",
+      componentName: "Layanan lainnya",
+      componentDescription: "Perakitan, pembongkaran, pengemasan, dan pencucian.",
+      serviceAndPrice: [
+        {
+          serviceName: "Rakit sepeda single speed",
+          price: "Mulai Rp150.000",
+        },
+        {
+          serviceName: "Rakit sepeda multispeed",
+          price: "Mulai Rp250.000",
+        },
+        {
+          serviceName: "Bongkar sepeda",
+          price: "Mulai Rp75.000",
+        },
+        {
+          serviceName: "Packing sepeda, termasuk dus",
+          price: "Mulai Rp50.000",
+        },
+        {
+          serviceName: "Cuci sepeda by @KiiW_wash",
+          price: "Mulai Rp50.000",
+        },
+      ],
+      serviceNotes:
+        "Rakit sepeda termasuk pemasangan bartape; tidak termasuk rakit dan truing wheelset. " +
+        "Packing sudah termasuk dus.",
+    },
+  ];
+
+  const oddServicePriceDetails: BikeComponentServicePriceDetailsContent[] = servicePriceDetails.filter((priceDetails, index) => (index + 1) % 2 !== 0);
+  const evenServicePriceDetails: BikeComponentServicePriceDetailsContent[] = servicePriceDetails.filter((priceDetails, index) => (index + 1) % 2 === 0);
+
+  return (
+    <div className="w-full">
+      <p className="w-full text-[3.333vw] max-sm:text-[calc(3.333vw*2)] text-center font-manrope font-extrabold text-primary-brand tracking-[calc(-1.2px+0.041vw)] leading-[1.45em] mb-[1.874vw] max-sm:mb-[calc(1.874vw*2)]">
+        LAYANAN PER KOMPONEN
+      </p>
+
+      <div className="max-sm:hidden w-full flex flex-row gap-x-[2.222vw] mb-[1.666vw]">
+        <div className='flex-1 flex flex-col gap-y-[1.944vw]'>
+          {oddServicePriceDetails.map((elm, index) => (
+            <div key={index} className='rounded-[1.249vw] ring-1 ring-black overflow-clip'>
+                <BikeComponentServicePriceDetailsCard cardContent={elm}/>
+            </div>
+          ))}
+        </div>
+
+        <div className='flex-1 flex flex-col gap-y-[1.944vw]'>
+          {evenServicePriceDetails.map((elm, index) => (
+            <div key={index} className='rounded-[1.249vw] ring-1 ring-black overflow-clip'>
+                <BikeComponentServicePriceDetailsCard cardContent={elm}/>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className='sm:hidden w-full flex flex-col gap-y-[calc(1.944vw*2)] mb-[calc(1.666vw*2)]'> {/**THS IS A BRUTEFORCE METHOD FOR MOBILE UI, NEED ALTERNATIVE METHOD WITHOUT CONTENT DUPLICATION */}
+        {servicePriceDetails.map((elm, index) => (
+          <div key={index} className='rounded-[calc(1.249vw*3)] ring-1 ring-black overflow-clip'>
+            <BikeComponentServicePriceDetailsCard cardContent={elm}/>
+          </div>
+        ))}
+      </div>
+
+      <div className={'w-full flex flex-row max-sm:flex-col max-sm:gap-y-[calc(1.666vw*2)] justify-between ' + 
+        'items-end max-sm:items-center pt-[1.666vw] max-sm:pt-[calc(1.666vw*2)] shadow-[inset_0_1px_0_0_#0B1C33]'}>
+        <p className={'w-[46.666vw] max-sm:w-full text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap ' + 
+          'font-manrope font-extrabold text-[#0B1C33] leading-[1.45em]'}>
+          Harga bertanda “mulai” mengikuti pekerjaan yang diperlukan. Konfirmasi biaya akhir dan kebutuhan sparepart di workshop.
+        </p>
+
+        <a className='block text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap text-center font-manrope font-extrabold text-white bg-primary-brand leading-[1.45em] p-[1.041vw] max-sm:p-[calc(1.041vw*2)] rounded-[0.694vw] max-sm:rounded-[calc(0.694vw*2)]'>
+          Kunjungi workshop
+        </a>
+      </div>
+    </div>
+  );
+}
+
+function BikeComponentServicePriceDetailsCard({cardContent}: {cardContent: BikeComponentServicePriceDetailsContent}) {
+  const {componentNumber, componentName, componentDescription, serviceAndPrice, serviceNotes} = cardContent;
+
+  const [detailsAreOpen, setDetailsOpen] = useState(false);
+
+  const toggleDetails = () => {
+    setDetailsOpen((prev) => !prev);
+  };
+
+  const transitionDuration: number = 25;
+
+  const cssTransitionDuration = {
+    "--transition-duration": transitionDuration.toString() + 'ms',
+  } as React.CSSProperties;
+
+  return (
+    <div className="service-price-details-container [interpolate-size:allow-keywords]" style={cssTransitionDuration}>
+      <div className="title-card-container"> {/**Title card bottom margin doesnt dissapear when width port is small and details are closed, making it have space in bottom */}
+        <p className="service-number">{componentNumber}</p>
+
+        <p className="card-title">{componentName}</p>
+
+        <button className='dropdown-btn cursor-pointer' onClick={toggleDetails}>
+          <DownArrow />
+        </button>
+      </div>
+
+      <p className={"component-description overflow-hidden transition-[height] duration-(--transition-duration) ease-linear " + (detailsAreOpen ? 'h-fit' : 'h-0 m-0')}>{componentDescription}</p>
+
+      <div className={"price-detail-list-container " + (detailsAreOpen ? '' : 'm-0')}>
+        {serviceAndPrice.map(({ serviceName, price }, index) => {
+          const cssListTransitionDelay = {
+            "--transition-delay": (transitionDuration + (transitionDuration*(index))).toString() + 'ms',
+          } as React.CSSProperties;
+
+          return (
+            <div 
+            key={index} 
+            style={cssListTransitionDelay}
+            className={"price-detail-container overflow-hidden transition-[height_opacity] delay-(--transition-delay) duration-(--transition-duration) ease-linear " + (detailsAreOpen ? 'h-fit opacity-100' : 'h-0 p-0 border-0 opacity-0')}>
+              <p className="service-name">{serviceName}</p>
+
+              <p className="service-price">{price}</p>
+            </div>
+            )
+        })}
+      </div>
+
+      <p 
+      style={{
+        "--transition-delay": (transitionDuration + (transitionDuration * serviceAndPrice.length)).toString() + 'ms',
+      } as React.CSSProperties}
+      className={"service-notes overflow-hidden transition-[height] delay-(--transition-delay) duration-(--transition-duration) ease-linear " + (detailsAreOpen ? 'h-fit' : 'h-0 m-0')}>
+        {serviceNotes}
+      </p>
+    </div>
+  );
+}
+
+function DownArrow() {
+  return (
+    <svg xmlns="http://www.w3.org/2000/svg" className='w-full aspect-square' viewBox="0 0 640 640">
+      <path d="M297.4 470.6C309.9 483.1 330.2 483.1 342.7 470.6L534.7 278.6C547.2 266.1 547.2 245.8 534.7 233.3C522.2 220.8 501.9 220.8 489.4 233.3L320 402.7L150.6 233.4C138.1 220.9 117.8 220.9 105.3 233.4C92.8 245.9 92.8 266.2 105.3 278.7L297.3 470.7z" />
+    </svg>
+  );
+}
+
 function Location({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   return (
     <div ref={setRef} className='w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center bg-[#F4FAF7] pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
-      <div className='w-full absolute top-0 left-[5px] max-sm:hidden'>
+      <div className='w-full absolute mask-[linear-gradient(to_bottom,transparent_1%,black_8%,black_100%)] top-0 left-[5px] max-sm:hidden'>
         <LocationCyclingPath />
       </div>
       
