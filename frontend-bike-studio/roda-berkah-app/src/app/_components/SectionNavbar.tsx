@@ -1,7 +1,13 @@
-import Image from "next/image"
-import '../globals.css'
+import Image from "next/image";
+import '../globals.css';
+import React from "react";
 
-function SectionNavbar({currentSection, sectionList}: {currentSection: string | null, sectionList: string[]}) {
+interface SectionListWithRef {
+  sectionName: string,
+  sectionRef: React.RefObject<HTMLDivElement | null>
+}
+
+function SectionNavbar({currentSection, sectionListWithRef}: {currentSection: string | null, sectionListWithRef: SectionListWithRef[]}) {
 
   return (
     <div className='w-full aspect-1440/100 sticky top-0 px-[6.944vw] py-[2.292vw] flex flex-row justify-between items-center bg-page z-50'>
@@ -9,8 +15,8 @@ function SectionNavbar({currentSection, sectionList}: {currentSection: string | 
 
       <div className='flex flex-row justify-end items-center'>
         <div className='flex flex-row mr-[2.77vw] gap-x-[2.5vw] items-end'>
-          {sectionList.map((navName, index) => (
-            <SectionNav key={index} sectionName={navName} currentSection={currentSection}/>
+          {sectionListWithRef.map(({sectionName, sectionRef}, index) => (
+            <SectionNav key={index} sectionName={sectionName} currentSection={currentSection} sectionRef={sectionRef}/>
           ))}
         </div>
 
@@ -22,10 +28,10 @@ function SectionNavbar({currentSection, sectionList}: {currentSection: string | 
   )
 }
 
-function SectionNav({currentSection, sectionName}: {currentSection: string | null, sectionName: string}){
+function SectionNav({currentSection, sectionName, sectionRef}: {currentSection: string | null, sectionName: string, sectionRef: React.RefObject<HTMLDivElement | null>}){
 
   return (
-    <a className='flex flex-col items-center' href='#'>
+    <button className='flex flex-col items-center cursor-pointer' onClick={() => sectionRef.current?.scrollIntoView({ behavior: "smooth" })}>
       <p className={'block text-[1.388vw] max-sm:text-[2.082vw] font-medium ' +
                     (currentSection === sectionName ? 'text-accent-2-text' : 'text-primary-text')
       }>
@@ -37,7 +43,7 @@ function SectionNav({currentSection, sectionName}: {currentSection: string | nul
       ) : (
         <></>
       )}
-    </a>
+    </button>
   )
 }
 

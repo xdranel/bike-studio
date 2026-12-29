@@ -17,6 +17,25 @@ export default function Home() {
   const priceListRef = useRef<HTMLDivElement>(null);
   const locationRef = useRef<HTMLDivElement>(null);
 
+  const sectionListWithRef = [
+    {
+      sectionName: 'About Us',
+      sectionRef: aboutUsRef
+    },
+    {
+      sectionName: 'Community',
+      sectionRef: communityRef
+    },
+    {
+      sectionName: 'Price list',
+      sectionRef: priceListRef
+    },
+    {
+      sectionName: 'Location',
+      sectionRef: locationRef
+    }
+  ];
+
   const scrollHandler = () => {
     const aboutUsBoundRect = aboutUsRef.current?.getBoundingClientRect();
     const communityBoundRect = communityRef.current?.getBoundingClientRect();
@@ -52,7 +71,7 @@ export default function Home() {
 
   return (
     <div className='relative w-full'>
-      <SectionNavbar sectionList={sectionList} currentSection={currentSection}/>
+      <SectionNavbar sectionListWithRef={sectionListWithRef} currentSection={currentSection}/>
       <Hero />
       <AboutUs setRef={aboutUsRef} />
       <Community setRef={communityRef} />
