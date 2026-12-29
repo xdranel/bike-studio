@@ -1,20 +1,63 @@
-import React from "react";
+"use client";
+import React, { useEffect, useRef, useState } from "react";
 import SectionNavbar from "./_components/SectionNavbar";
 import './page.css'
 import Image from "next/image";
 import Footer from "./_components/Footer";
 
 export default function Home() {
-  const sectionList: string[] = ['About Us', 'Community', 'Location'];
+  const sectionList: string[] = ['About Us', 'Community', 'Price list', 'Location'];
+
+  type Section = 'About Us' | 'Community' | 'Price list' | 'Location' | null;
+
+  const [currentSection, setCurrentSection] = useState<Section>(null);
+
+  const aboutUsRef = useRef<HTMLDivElement>(null);
+  const communityRef = useRef<HTMLDivElement>(null);
+  const priceListRef = useRef<HTMLDivElement>(null);
+  const locationRef = useRef<HTMLDivElement>(null);
+
+  const scrollHandler = () => {
+    const aboutUsBoundRect = aboutUsRef.current?.getBoundingClientRect();
+    const communityBoundRect = communityRef.current?.getBoundingClientRect();
+    const priceListBoundRect = priceListRef.current?.getBoundingClientRect();
+    const locationBoundRect = locationRef.current?.getBoundingClientRect();
+
+    if (aboutUsBoundRect == null || communityBoundRect == null || priceListBoundRect == null || locationBoundRect == null) {
+      return;
+    }
+
+    const halfViewHeight = window.innerHeight * 0.5;
+
+    if (aboutUsBoundRect.top < halfViewHeight && aboutUsBoundRect.bottom > halfViewHeight) {
+      setCurrentSection('About Us');
+    } else if (communityBoundRect.top < halfViewHeight && communityBoundRect.bottom > halfViewHeight) {
+      setCurrentSection('Community');
+    } else if (locationBoundRect.top < halfViewHeight && locationBoundRect.bottom > halfViewHeight) {
+      setCurrentSection('Location');
+    } else if (priceListBoundRect.top < halfViewHeight && priceListBoundRect?.bottom > halfViewHeight) {
+      setCurrentSection('Price list');
+    } else {
+      setCurrentSection(null);
+    }
+  }
+
+  useEffect(() => {
+    window.addEventListener('scroll', scrollHandler)
+
+    return () => {
+      window.removeEventListener('scroll', scrollHandler)
+    }
+  })
 
   return (
     <div className='relative w-full'>
-      <SectionNavbar sectionList={sectionList} currentSection={''}/>
+      <SectionNavbar sectionList={sectionList} currentSection={currentSection}/>
       <Hero />
-      <AboutUs />
-      <Community />
-      <PriceList />
-      <Location />
+      <AboutUs setRef={aboutUsRef} />
+      <Community setRef={communityRef} />
+      <PriceList setRef={priceListRef} />
+      <Location setRef={locationRef}/>
       <BikeStudio />
       <Footer />
     </div>
@@ -37,7 +80,7 @@ function Hero() {
         </div>
       </div>
 
-      <div className='absolute z-50 bottom-0 flex flex-row w-full justify-center'>
+      <div className='absolute z-40 bottom-0 flex flex-row w-full justify-center'>
         <Image src='/assets/sepeda.png' width={500} height={300} className='w-[60.833vw] aspect-876/584' alt=""/>
       </div>
 
@@ -379,10 +422,10 @@ const HeroCyclingPath = () => (
   </svg>
 );
 
-function AboutUs() {
+function AboutUs({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   return (
-    <div className='w-full aspect-1440/920 relative bg-linear-to-b from-[#ECF5F3] to-[#E8F3F1] py-[4.17vw] px-[6.94vw] -z-20'>
+    <div ref={setRef} className='w-full aspect-1440/920 relative bg-linear-to-b from-[#ECF5F3] to-[#E8F3F1] py-[4.17vw] px-[6.94vw] -z-20'>
       <div className='absolute w-full top-0 left-0 -z-10 max-sm:hidden'>
         <AboutCyclingPath />
       </div>
@@ -472,9 +515,9 @@ const AboutCyclingPath = () => (
   </svg>
 );
 
-function Community() {
+function Community({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
   return (
-    <div className='w-full aspect-[1440/1316.13] relative pt-[3.611vw] pb-[7.829vw] bg-linear-to-b from-[#E8F3F1] via-[#E8F3F1] via-84% to-[#F4FAF7] -z-20'>
+    <div ref={setRef} className='w-full aspect-[1440/1316.13] relative pt-[3.611vw] pb-[7.829vw] bg-linear-to-b from-[#E8F3F1] via-[#E8F3F1] via-84% to-[#F4FAF7] -z-20'>
       <div className='w-full absolute top-0 -z-10 max-sm:hidden'>
         <CommunityCyclingPath />
       </div>
@@ -590,7 +633,7 @@ interface PriceListCardContent {
   description: string
 }
 
-function PriceList() {
+function PriceList({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   const basicCardTheme: PriceListCardTheme = {
     titleColor: '#000000',
@@ -640,7 +683,7 @@ function PriceList() {
   const premiumIndex: number = 3;
 
   return (
-    <div className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-[#F4FAF7] -z-20 overflow-clip'>
+    <div ref={setRef} className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-[#F4FAF7] -z-20 overflow-clip'>
       <div className='w-[73.863vw] absolute top-[-1.05vw] left-[-6.624px] -z-10 max-sm:hidden'>
         <PriceListCyclingPath />
       </div>
@@ -741,10 +784,10 @@ const PriceListCyclingPath = () => (
   </svg>
 );
 
-function Location() {
+function Location({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   return (
-    <div className='w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center bg-[#F4FAF7] pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
+    <div ref={setRef} className='w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center bg-[#F4FAF7] pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
       <div className='w-full absolute top-0 left-[5px] max-sm:hidden'>
         <LocationCyclingPath />
       </div>
