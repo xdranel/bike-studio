@@ -2,19 +2,19 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+Setelah clone, masuk ke folder `frontend-bike-studio/roda-berkah-app` dan jalankan:
 
-```bash
+```powershell
+npm ci
+Copy-Item .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Isi `GEMINI_API_KEY` di `.env.local` lewat editor lokal sebelum menjalankan server jika ingin memakai Gemini. Pakai `GEMINI_MODEL` dari template atau ganti dengan model yang tersedia untuk proyekmu. Salin template sekali saat setup. Jika key atau model berubah, edit `.env.local` dan jalankan ulang server. Bike Studio memakai aturan katalog sebagai cadangan jika Gemini tidak tersedia.
+
+Buka [Bike Studio lokal](http://localhost:3000/customize) dan coba `Aku butuh sepeda untuk kuliah`.
+
+Saat deploy, simpan `GEMINI_API_KEY` dan `GEMINI_MODEL` di pengaturan environment server. Untuk Docker Compose, isi variabel tersebut di `.env` pada root repo sebelum menjalankan layanan. Setelah mengganti key di Compose, jalankan `docker compose up -d --no-deps web` agar layanan web membaca nilai terbaru. File `.env.example` boleh masuk Git. Simpan key asli di environment lokal atau server.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 

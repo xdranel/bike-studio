@@ -1,15 +1,37 @@
 @reference '../globals.css';
 
 .footer-container {
-  @apply w-full aspect-1440/165 flex flex-row items-center bg-white px-[8.33vw] pt-[3.888vw] pb-[4.444vw];
+  @apply font-manrope text-primary-text;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  align-items: center;
+  gap: clamp(20px, 3.5vw, 64px);
+  padding: clamp(32px, 4vw, 72px) 8.33vw;
+  background: #e5eff6;
+  border-top: 1px solid #cbdce9;
+  font-size: clamp(15px, 1.4vw, 27px);
+  line-height: 1.45;
+}
 
-  @media (width < theme(--breakpoint-sm)) {
-    @apply gap-x-[3.333vw];
+.footer-logo {
+  width: min(100%, 360px);
+  margin-left: -5%;
+}
+
+.footer-heading {
+  @apply text-primary-brand font-extrabold;
+  margin-bottom: 4px;
+}
+
+.footer-container a:hover { text-decoration: underline; }
+
+@media (max-width: 640px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 28px 20px 36px;
   }
 
-  & > * {
-    @media (width < theme(--breakpoint-sm)) {
-      @apply mr-0 flex-1;
-    }
-  }
+  .footer-logo { width: min(100%, 246px); }
+  .footer-container a { display: inline-flex; align-items: center; min-height: 44px; }
 }

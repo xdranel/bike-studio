@@ -1,39 +1,39 @@
 import React from "react";
 import "./Footer.css";
+import { instagramUrl } from "../contact";
 
 export default function Footer() {
 
   return (
-    <div className='footer-container'>
-      <div className='flex justify-center items-center mr-[20.236vw]'> {/** Container hack to keep logo size grow when width switch to flex-1 */}
-        <div className='w-[14.665vw] max-sm:w-[29.33vw]'>
-          <RodaBerkahLogo2 />
-        </div>
+    <footer className="footer-container">
+      <div className="footer-logo" role="img" aria-label="Roda Berkah">
+        <RodaBerkahLogo2 />
       </div>
 
-      <div className='w-[22.549vw] mr-[3.333vw]'>
-        <p className='text-[1.666vw] max-sm:text-[calc(1.666vw*1.25)] max-sm:text-wrap text-nowrap font-manrope font-extrabold text-primary-brand tracking-[0.84px] mb-[0.555vw]'>
+      <div>
+        <p className="footer-heading">
           BENGKEL & TOKO SEPEDA
         </p>
-        <p className='text-[1.666vw] max-sm:text-[calc(1.666vw*1.25)] max-sm:text-wrap text-nowrap font-manrope text-primary-text'>
+        <p>
           Darmokali 53, Surabaya
         </p>
       </div>
       
-      <div className='w-[22.549vw] mr-[3.333vw]'>
-        <p className='text-[1.666vw] max-sm:text-[calc(1.666vw*1.25)] max-sm:text-wrap text-nowrap font-manrope font-extrabold text-primary-brand tracking-[0.84px] mb-[0.555vw]'>
+      <div>
+        <p className="footer-heading">
           IKUTI CERITANYA
         </p>
-        <p className='text-[1.666vw] max-sm:text-[calc(1.666vw*1.25)] max-sm:text-wrap text-nowrap font-manrope text-primary-text'>
+        <a href={instagramUrl} target="_blank" rel="noopener noreferrer">
           Instagram @roda.berkah
-        </p>
+        </a>
       </div>
-    </div>
+    </footer>
   )
 }
 
 const RodaBerkahLogo2 = () => (
   <svg
+    aria-hidden="true"
     className='w-full aspect-212/44'
     viewBox="0 0 212 44"
     fill="none"

@@ -1,0 +1,1047 @@
+{
+  "profile_id": "classic_26_huffy_nel_lusso_reference",
+  "bike_type": "classic_26",
+  "style": "cruiser step-through",
+  "label": "26 Classic",
+  "canvas": [
+    1480,
+    990
+  ],
+  "whole": {
+    "red": "/demo-bikes/classic_26/full%20sepeda%20red.webp",
+    "black": "/demo-bikes/classic_26/full%20sepeda%20black.webp",
+    "mint": "/demo-bikes/classic_26/full%20sepeda%20mint.webp",
+    "gray": "/demo-bikes/classic_26/full%20sepeda%20gray.webp",
+    "silver": "/demo-bikes/classic_26/full%20sepeda%20silver.webp",
+    "blue": "/demo-bikes/classic_26/full%20sepeda%20blue.webp",
+    "olive": "/demo-bikes/classic_26/full%20sepeda%20olive.webp",
+    "cream": "/demo-bikes/classic_26/full%20sepeda%20cream.webp",
+    "yellow": "/demo-bikes/classic_26/full%20sepeda%20yellow.webp",
+    "orange": "/demo-bikes/classic_26/full%20sepeda%20orange.webp",
+    "lime": "/demo-bikes/classic_26/full%20sepeda%20lime.webp",
+    "emerald": "/demo-bikes/classic_26/full%20sepeda%20emerald.webp",
+    "teal": "/demo-bikes/classic_26/full%20sepeda%20teal.webp",
+    "cobalt": "/demo-bikes/classic_26/full%20sepeda%20cobalt.webp",
+    "violet": "/demo-bikes/classic_26/full%20sepeda%20violet.webp",
+    "magenta": "/demo-bikes/classic_26/full%20sepeda%20magenta.webp",
+    "pink": "/demo-bikes/classic_26/full%20sepeda%20pink.webp",
+    "brown": "/demo-bikes/classic_26/full%20sepeda%20brown.webp"
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "label": "Rangka step-through",
+      "group": "structure",
+      "category": "frame",
+      "description": "Rangka step-through menyatukan roda belakang, fork, seatpost, dan penggerak. Lengkung yang rendah memberi ruang saat naik dan turun dari sepeda. Bengkel memeriksa sambungan pipa, dropout, dan dudukan komponen jika sepeda berderit atau pernah terbentur.",
+      "anchor": [
+        501.859375,
+        428.515625,
+        341,
+        185
+      ],
+      "exploded": [
+        590.0201377731689,
+        401,
+        341,
+        185
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/frame%20red.webp",
+        "black": "/demo-bikes/classic_26/frame%20black.webp",
+        "mint": "/demo-bikes/classic_26/frame%20mint.webp",
+        "gray": "/demo-bikes/classic_26/frame%20gray.webp",
+        "silver": "/demo-bikes/classic_26/frame%20silver.webp",
+        "blue": "/demo-bikes/classic_26/frame%20blue.webp",
+        "olive": "/demo-bikes/classic_26/frame%20olive.webp",
+        "cream": "/demo-bikes/classic_26/frame%20cream.webp",
+        "yellow": "/demo-bikes/classic_26/frame%20yellow.webp",
+        "orange": "/demo-bikes/classic_26/frame%20orange.webp",
+        "lime": "/demo-bikes/classic_26/frame%20lime.webp",
+        "emerald": "/demo-bikes/classic_26/frame%20emerald.webp",
+        "teal": "/demo-bikes/classic_26/frame%20teal.webp",
+        "cobalt": "/demo-bikes/classic_26/frame%20cobalt.webp",
+        "violet": "/demo-bikes/classic_26/frame%20violet.webp",
+        "magenta": "/demo-bikes/classic_26/frame%20magenta.webp",
+        "pink": "/demo-bikes/classic_26/frame%20pink.webp",
+        "brown": "/demo-bikes/classic_26/frame%20brown.webp"
+      }
+    },
+    {
+      "id": "classic_26_02",
+      "label": "Fork kaku",
+      "group": "cockpit",
+      "category": "fork",
+      "description": "Fork kaku menahan as roda depan dan berputar bersama setang. Bagian atasnya berkaitan dengan headset dan stem, sedangkan bagian bawahnya memiliki dudukan roda serta pengikat spakbor. Jika kemudi menarik ke satu sisi setelah benturan, bengkel mengecek kelurusan fork dan kedudukan as.",
+      "anchor": [
+        1040.7578125,
+        447.3125,
+        35,
+        137
+      ],
+      "exploded": [
+        954.5,
+        529,
+        35,
+        137
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/fork%20red.webp",
+        "black": "/demo-bikes/classic_26/fork%20black.webp",
+        "mint": "/demo-bikes/classic_26/fork%20mint.webp",
+        "gray": "/demo-bikes/classic_26/fork%20gray.webp",
+        "silver": "/demo-bikes/classic_26/fork%20silver.webp",
+        "blue": "/demo-bikes/classic_26/fork%20blue.webp",
+        "olive": "/demo-bikes/classic_26/fork%20olive.webp",
+        "cream": "/demo-bikes/classic_26/fork%20cream.webp",
+        "yellow": "/demo-bikes/classic_26/fork%20yellow.webp",
+        "orange": "/demo-bikes/classic_26/fork%20orange.webp",
+        "lime": "/demo-bikes/classic_26/fork%20lime.webp",
+        "emerald": "/demo-bikes/classic_26/fork%20emerald.webp",
+        "teal": "/demo-bikes/classic_26/fork%20teal.webp",
+        "cobalt": "/demo-bikes/classic_26/fork%20cobalt.webp",
+        "violet": "/demo-bikes/classic_26/fork%20violet.webp",
+        "magenta": "/demo-bikes/classic_26/fork%20magenta.webp",
+        "pink": "/demo-bikes/classic_26/fork%20pink.webp",
+        "brown": "/demo-bikes/classic_26/fork%20brown.webp"
+      }
+    },
+    {
+      "id": "classic_26_03",
+      "label": "Headset",
+      "group": "cockpit",
+      "category": "headset",
+      "description": "Headset berisi pasangan bantalan yang membantu fork berputar di dalam head tube. Bagian atas dan bawahnya harus berada pada satu sumbu agar kemudi bergerak mulus. Jika setang terasa seret atau oblak, bengkel mengecek penyetelan, bantalan, dan permukaan tumpuannya.",
+      "anchor": [
+        964.5078125,
+        282.546875,
+        21,
+        26
+      ],
+      "exploded": [
+        1058,
+        480.5,
+        21,
+        26
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/headset.webp",
+        "black": "/demo-bikes/classic_26/headset.webp",
+        "mint": "/demo-bikes/classic_26/headset.webp",
+        "gray": "/demo-bikes/classic_26/headset.webp",
+        "silver": "/demo-bikes/classic_26/headset.webp",
+        "blue": "/demo-bikes/classic_26/headset.webp",
+        "olive": "/demo-bikes/classic_26/headset.webp",
+        "cream": "/demo-bikes/classic_26/headset.webp",
+        "yellow": "/demo-bikes/classic_26/headset.webp",
+        "orange": "/demo-bikes/classic_26/headset.webp",
+        "lime": "/demo-bikes/classic_26/headset.webp",
+        "emerald": "/demo-bikes/classic_26/headset.webp",
+        "teal": "/demo-bikes/classic_26/headset.webp",
+        "cobalt": "/demo-bikes/classic_26/headset.webp",
+        "violet": "/demo-bikes/classic_26/headset.webp",
+        "magenta": "/demo-bikes/classic_26/headset.webp",
+        "pink": "/demo-bikes/classic_26/headset.webp",
+        "brown": "/demo-bikes/classic_26/headset.webp"
+      }
+    },
+    {
+      "id": "classic_26_04",
+      "label": "Stem quill",
+      "group": "cockpit",
+      "category": "stem",
+      "description": "Stem quill menghubungkan setang dengan bagian dalam steerer. Baut pengembang mengunci batangnya, sedangkan klem di ujung atas menahan setang. Jika setang berpindah saat ditekan, bengkel memeriksa penguncian dan diameter kedua bidang jepit.",
+      "anchor": [
+        971.3125,
+        222.71875,
+        23,
+        52
+      ],
+      "exploded": [
+        1058,
+        594,
+        23,
+        52
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/stem.webp",
+        "black": "/demo-bikes/classic_26/stem.webp",
+        "mint": "/demo-bikes/classic_26/stem.webp",
+        "gray": "/demo-bikes/classic_26/stem.webp",
+        "silver": "/demo-bikes/classic_26/stem.webp",
+        "blue": "/demo-bikes/classic_26/stem.webp",
+        "olive": "/demo-bikes/classic_26/stem.webp",
+        "cream": "/demo-bikes/classic_26/stem.webp",
+        "yellow": "/demo-bikes/classic_26/stem.webp",
+        "orange": "/demo-bikes/classic_26/stem.webp",
+        "lime": "/demo-bikes/classic_26/stem.webp",
+        "emerald": "/demo-bikes/classic_26/stem.webp",
+        "teal": "/demo-bikes/classic_26/stem.webp",
+        "cobalt": "/demo-bikes/classic_26/stem.webp",
+        "violet": "/demo-bikes/classic_26/stem.webp",
+        "magenta": "/demo-bikes/classic_26/stem.webp",
+        "pink": "/demo-bikes/classic_26/stem.webp",
+        "brown": "/demo-bikes/classic_26/stem.webp"
+      }
+    },
+    {
+      "id": "classic_26_05",
+      "label": "Setang dan grip",
+      "group": "cockpit",
+      "category": "handlebar",
+      "description": "Setang melengkung ke belakang agar tangan dapat menggenggam lebih dekat ke tubuh. Grip dipasang di kedua ujung dan membantu tangan bertahan pada posisinya. Jika grip berputar atau setang terasa tidak simetris, bengkel memeriksa grip, kelurusan setang, dan klem stem.",
+      "anchor": [
+        848.9296875,
+        152.9765625,
+        103,
+        51
+      ],
+      "exploded": [
+        826,
+        264,
+        103,
+        51
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/handlebar.webp",
+        "black": "/demo-bikes/classic_26/handlebar.webp",
+        "mint": "/demo-bikes/classic_26/handlebar.webp",
+        "gray": "/demo-bikes/classic_26/handlebar.webp",
+        "silver": "/demo-bikes/classic_26/handlebar.webp",
+        "blue": "/demo-bikes/classic_26/handlebar.webp",
+        "olive": "/demo-bikes/classic_26/handlebar.webp",
+        "cream": "/demo-bikes/classic_26/handlebar.webp",
+        "yellow": "/demo-bikes/classic_26/handlebar.webp",
+        "orange": "/demo-bikes/classic_26/handlebar.webp",
+        "lime": "/demo-bikes/classic_26/handlebar.webp",
+        "emerald": "/demo-bikes/classic_26/handlebar.webp",
+        "teal": "/demo-bikes/classic_26/handlebar.webp",
+        "cobalt": "/demo-bikes/classic_26/handlebar.webp",
+        "violet": "/demo-bikes/classic_26/handlebar.webp",
+        "magenta": "/demo-bikes/classic_26/handlebar.webp",
+        "pink": "/demo-bikes/classic_26/handlebar.webp",
+        "brown": "/demo-bikes/classic_26/handlebar.webp"
+      }
+    },
+    {
+      "id": "classic_26_06",
+      "label": "Sadel pegas",
+      "group": "contact",
+      "category": "saddle",
+      "description": "Sadel lebar menopang pengendara, sedangkan pegas di bagian bawah meredam gerakan kecil saat melewati jalan. Dudukan sadel menyalurkan beban ke kepala seatpost. Jika sadel miring atau berbunyi, bengkel memeriksa pegas, dudukan bawah, dan kekencangan sambungannya.",
+      "anchor": [
+        465.5,
+        247.8671875,
+        105,
+        52
+      ],
+      "exploded": [
+        604.755431890816,
+        189,
+        105,
+        52
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/saddle.webp",
+        "black": "/demo-bikes/classic_26/saddle.webp",
+        "mint": "/demo-bikes/classic_26/saddle.webp",
+        "gray": "/demo-bikes/classic_26/saddle.webp",
+        "silver": "/demo-bikes/classic_26/saddle.webp",
+        "blue": "/demo-bikes/classic_26/saddle.webp",
+        "olive": "/demo-bikes/classic_26/saddle.webp",
+        "cream": "/demo-bikes/classic_26/saddle.webp",
+        "yellow": "/demo-bikes/classic_26/saddle.webp",
+        "orange": "/demo-bikes/classic_26/saddle.webp",
+        "lime": "/demo-bikes/classic_26/saddle.webp",
+        "emerald": "/demo-bikes/classic_26/saddle.webp",
+        "teal": "/demo-bikes/classic_26/saddle.webp",
+        "cobalt": "/demo-bikes/classic_26/saddle.webp",
+        "violet": "/demo-bikes/classic_26/saddle.webp",
+        "magenta": "/demo-bikes/classic_26/saddle.webp",
+        "pink": "/demo-bikes/classic_26/saddle.webp",
+        "brown": "/demo-bikes/classic_26/saddle.webp"
+      }
+    },
+    {
+      "id": "classic_26_07",
+      "label": "Seatpost",
+      "group": "contact",
+      "category": "seatpost",
+      "description": "Seatpost menghubungkan sadel dengan seat tube dan memungkinkan tinggi sadel diatur. Garis batas masuk menunjukkan seberapa jauh tiang harus tertanam di dalam rangka. Jika sadel turun sendiri, bengkel memeriksa diameter tiang, klem, dan kondisi permukaan kedua bagian.",
+      "anchor": [
+        530.9682904411765,
+        304.0078125,
+        38.23529411764706,
+        75
+      ],
+      "exploded": [
+        671.5201377731689,
+        309,
+        38.23529411764706,
+        75
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/seatpost.webp",
+        "black": "/demo-bikes/classic_26/seatpost.webp",
+        "mint": "/demo-bikes/classic_26/seatpost.webp",
+        "gray": "/demo-bikes/classic_26/seatpost.webp",
+        "silver": "/demo-bikes/classic_26/seatpost.webp",
+        "blue": "/demo-bikes/classic_26/seatpost.webp",
+        "olive": "/demo-bikes/classic_26/seatpost.webp",
+        "cream": "/demo-bikes/classic_26/seatpost.webp",
+        "yellow": "/demo-bikes/classic_26/seatpost.webp",
+        "orange": "/demo-bikes/classic_26/seatpost.webp",
+        "lime": "/demo-bikes/classic_26/seatpost.webp",
+        "emerald": "/demo-bikes/classic_26/seatpost.webp",
+        "teal": "/demo-bikes/classic_26/seatpost.webp",
+        "cobalt": "/demo-bikes/classic_26/seatpost.webp",
+        "violet": "/demo-bikes/classic_26/seatpost.webp",
+        "magenta": "/demo-bikes/classic_26/seatpost.webp",
+        "pink": "/demo-bikes/classic_26/seatpost.webp",
+        "brown": "/demo-bikes/classic_26/seatpost.webp"
+      }
+    },
+    {
+      "id": "classic_26_08",
+      "label": "Klem seatpost",
+      "group": "contact",
+      "category": "seat_clamp",
+      "description": "Klem seatpost menjepit mulut seat tube agar sadel tetap pada tinggi yang dipilih. Pengikat tuas membantu membuka dan menutup jepitan saat tinggi sadel diubah. Jika tuas tertutup tetapi tiang mudah bergeser, bengkel mengecek pengaturan gaya jepit dan diameter luar seat tube.",
+      "anchor": [
+        560.1328125,
+        380.234375,
+        25,
+        11
+      ],
+      "exploded": [
+        525.5201377731689,
+        482.5,
+        25,
+        11
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "black": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "mint": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "gray": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "silver": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "blue": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "olive": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "cream": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "yellow": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "orange": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "lime": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "emerald": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "teal": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "cobalt": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "violet": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "magenta": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "pink": "/demo-bikes/classic_26/seat%20clamp.webp",
+        "brown": "/demo-bikes/classic_26/seat%20clamp.webp"
+      }
+    },
+    {
+      "id": "classic_26_09",
+      "label": "Roda depan",
+      "group": "wheels",
+      "category": "front_wheel",
+      "description": "Roda depan tersusun dari pelek, jari-jari, dan hub yang berputar pada as di fork. Jika putarannya goyang, bengkel mengecek bentuk pelek, tegangan jari-jari, dan kondisi bantalan hub. Pengganti harus cocok dengan ukuran ban, jarak dudukan fork, serta pengikat as.",
+      "anchor": [
+        1020.03125,
+        545.4609375,
+        210,
+        213
+      ],
+      "exploded": [
+        1155,
+        459,
+        210,
+        213
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/front%20wheel.webp",
+        "black": "/demo-bikes/classic_26/front%20wheel.webp",
+        "mint": "/demo-bikes/classic_26/front%20wheel.webp",
+        "gray": "/demo-bikes/classic_26/front%20wheel.webp",
+        "silver": "/demo-bikes/classic_26/front%20wheel.webp",
+        "blue": "/demo-bikes/classic_26/front%20wheel.webp",
+        "olive": "/demo-bikes/classic_26/front%20wheel.webp",
+        "cream": "/demo-bikes/classic_26/front%20wheel.webp",
+        "yellow": "/demo-bikes/classic_26/front%20wheel.webp",
+        "orange": "/demo-bikes/classic_26/front%20wheel.webp",
+        "lime": "/demo-bikes/classic_26/front%20wheel.webp",
+        "emerald": "/demo-bikes/classic_26/front%20wheel.webp",
+        "teal": "/demo-bikes/classic_26/front%20wheel.webp",
+        "cobalt": "/demo-bikes/classic_26/front%20wheel.webp",
+        "violet": "/demo-bikes/classic_26/front%20wheel.webp",
+        "magenta": "/demo-bikes/classic_26/front%20wheel.webp",
+        "pink": "/demo-bikes/classic_26/front%20wheel.webp",
+        "brown": "/demo-bikes/classic_26/front%20wheel.webp"
+      }
+    },
+    {
+      "id": "classic_26_10",
+      "label": "Roda belakang",
+      "group": "wheels",
+      "category": "rear_wheel",
+      "description": "Roda belakang meneruskan tarikan rantai ke jalan melalui hub dan ban. Di profil ini hub juga memuat rem coaster, dengan lengan reaksi di sisi sebaliknya dari sproket. Jika roda oblak atau pengereman berubah, bengkel memeriksa dudukan as, hub, dan sambungan lengan reaksi.",
+      "anchor": [
+        249.46875,
+        545.4609375,
+        211,
+        213
+      ],
+      "exploded": [
+        115,
+        459,
+        211,
+        213
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "black": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "mint": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "gray": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "silver": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "blue": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "olive": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "cream": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "yellow": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "orange": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "lime": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "emerald": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "teal": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "cobalt": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "violet": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "magenta": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "pink": "/demo-bikes/classic_26/rear%20wheel.webp",
+        "brown": "/demo-bikes/classic_26/rear%20wheel.webp"
+      }
+    },
+    {
+      "id": "classic_26_11",
+      "label": "Ban depan",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban krem membentuk bidang kontak dengan jalan dan terpasang pada pelek depan serta belakang. Jika tekanan cepat turun, bengkel memeriksa tapak, dinding ban, katup, dan ban dalam. Untuk penggantian, baca kode ISO pada ban yang terpasang dan cek ruang bebas di bawah spakbor.",
+      "anchor": [
+        1010.53125,
+        536.9609375,
+        229,
+        230
+      ],
+      "exploded": [
+        1146,
+        706,
+        229,
+        230
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/tire.webp",
+        "black": "/demo-bikes/classic_26/tire.webp",
+        "mint": "/demo-bikes/classic_26/tire.webp",
+        "gray": "/demo-bikes/classic_26/tire.webp",
+        "silver": "/demo-bikes/classic_26/tire.webp",
+        "blue": "/demo-bikes/classic_26/tire.webp",
+        "olive": "/demo-bikes/classic_26/tire.webp",
+        "cream": "/demo-bikes/classic_26/tire.webp",
+        "yellow": "/demo-bikes/classic_26/tire.webp",
+        "orange": "/demo-bikes/classic_26/tire.webp",
+        "lime": "/demo-bikes/classic_26/tire.webp",
+        "emerald": "/demo-bikes/classic_26/tire.webp",
+        "teal": "/demo-bikes/classic_26/tire.webp",
+        "cobalt": "/demo-bikes/classic_26/tire.webp",
+        "violet": "/demo-bikes/classic_26/tire.webp",
+        "magenta": "/demo-bikes/classic_26/tire.webp",
+        "pink": "/demo-bikes/classic_26/tire.webp",
+        "brown": "/demo-bikes/classic_26/tire.webp"
+      }
+    },
+    {
+      "id": "classic_26_12",
+      "label": "Ban belakang",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban krem membentuk bidang kontak dengan jalan dan terpasang pada pelek depan serta belakang. Jika tekanan cepat turun, bengkel memeriksa tapak, dinding ban, katup, dan ban dalam. Untuk penggantian, baca kode ISO pada ban yang terpasang dan cek ruang bebas di bawah spakbor.",
+      "anchor": [
+        240.46875,
+        536.9609375,
+        229,
+        230
+      ],
+      "exploded": [
+        106,
+        706,
+        229,
+        230
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/tire.webp",
+        "black": "/demo-bikes/classic_26/tire.webp",
+        "mint": "/demo-bikes/classic_26/tire.webp",
+        "gray": "/demo-bikes/classic_26/tire.webp",
+        "silver": "/demo-bikes/classic_26/tire.webp",
+        "blue": "/demo-bikes/classic_26/tire.webp",
+        "olive": "/demo-bikes/classic_26/tire.webp",
+        "cream": "/demo-bikes/classic_26/tire.webp",
+        "yellow": "/demo-bikes/classic_26/tire.webp",
+        "orange": "/demo-bikes/classic_26/tire.webp",
+        "lime": "/demo-bikes/classic_26/tire.webp",
+        "emerald": "/demo-bikes/classic_26/tire.webp",
+        "teal": "/demo-bikes/classic_26/tire.webp",
+        "cobalt": "/demo-bikes/classic_26/tire.webp",
+        "violet": "/demo-bikes/classic_26/tire.webp",
+        "magenta": "/demo-bikes/classic_26/tire.webp",
+        "pink": "/demo-bikes/classic_26/tire.webp",
+        "brown": "/demo-bikes/classic_26/tire.webp"
+      }
+    },
+    {
+      "id": "classic_26_13",
+      "label": "Crank dan chainring",
+      "group": "transmission",
+      "category": "crankset",
+      "description": "Lengan crank mengubah dorongan kaki menjadi putaran, dan chainring tunggal menarik rantai. Bunyi saat mengayuh bisa muncul dari sambungan pedal, bantalan, atau dudukan chainring. Bengkel perlu memastikan konstruksi crank dan jumlah gigi asli sebelum memilih pengganti.",
+      "anchor": [
+        623.2890625,
+        652.4453125,
+        86,
+        58
+      ],
+      "exploded": [
+        740,
+        656,
+        86,
+        58
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/crankset.webp",
+        "black": "/demo-bikes/classic_26/crankset.webp",
+        "mint": "/demo-bikes/classic_26/crankset.webp",
+        "gray": "/demo-bikes/classic_26/crankset.webp",
+        "silver": "/demo-bikes/classic_26/crankset.webp",
+        "blue": "/demo-bikes/classic_26/crankset.webp",
+        "olive": "/demo-bikes/classic_26/crankset.webp",
+        "cream": "/demo-bikes/classic_26/crankset.webp",
+        "yellow": "/demo-bikes/classic_26/crankset.webp",
+        "orange": "/demo-bikes/classic_26/crankset.webp",
+        "lime": "/demo-bikes/classic_26/crankset.webp",
+        "emerald": "/demo-bikes/classic_26/crankset.webp",
+        "teal": "/demo-bikes/classic_26/crankset.webp",
+        "cobalt": "/demo-bikes/classic_26/crankset.webp",
+        "violet": "/demo-bikes/classic_26/crankset.webp",
+        "magenta": "/demo-bikes/classic_26/crankset.webp",
+        "pink": "/demo-bikes/classic_26/crankset.webp",
+        "brown": "/demo-bikes/classic_26/crankset.webp"
+      }
+    },
+    {
+      "id": "classic_26_14",
+      "label": "Bottom bracket",
+      "group": "transmission",
+      "category": "bottom_bracket",
+      "description": "Bottom bracket berada di shell rangka dan menyangga putaran crank. Bila pedal terasa oblak ke samping atau kayuhan terasa kasar, bengkel memeriksa bantalan serta dudukannya. Pengganti dipilih setelah tipe crank dan ukuran shell diukur.",
+      "anchor": [
+        654.65625,
+        672.3125,
+        25,
+        20
+      ],
+      "exploded": [
+        884,
+        851.7427025741503,
+        25,
+        20
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "black": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "mint": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "gray": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "silver": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "blue": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "olive": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "cream": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "yellow": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "orange": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "lime": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "emerald": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "teal": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "cobalt": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "violet": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "magenta": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "pink": "/demo-bikes/classic_26/bottom%20bracket.webp",
+        "brown": "/demo-bikes/classic_26/bottom%20bracket.webp"
+      }
+    },
+    {
+      "id": "classic_26_15",
+      "label": "Rantai",
+      "group": "transmission",
+      "category": "chain",
+      "description": "Rantai menghubungkan chainring tunggal dengan satu sproket belakang. Rantai yang terlalu longgar atau aus dapat melompat saat pedal dibebani. Bengkel memeriksa keausan, ketegangan, dan kelurusan jalur rantai sebelum menentukan lebar atau panjang pengganti.",
+      "anchor": [
+        415.9921875,
+        682.921875,
+        178,
+        30
+      ],
+      "exploded": [
+        671.5201377731689,
+        791,
+        178,
+        30
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/chain.webp",
+        "black": "/demo-bikes/classic_26/chain.webp",
+        "mint": "/demo-bikes/classic_26/chain.webp",
+        "gray": "/demo-bikes/classic_26/chain.webp",
+        "silver": "/demo-bikes/classic_26/chain.webp",
+        "blue": "/demo-bikes/classic_26/chain.webp",
+        "olive": "/demo-bikes/classic_26/chain.webp",
+        "cream": "/demo-bikes/classic_26/chain.webp",
+        "yellow": "/demo-bikes/classic_26/chain.webp",
+        "orange": "/demo-bikes/classic_26/chain.webp",
+        "lime": "/demo-bikes/classic_26/chain.webp",
+        "emerald": "/demo-bikes/classic_26/chain.webp",
+        "teal": "/demo-bikes/classic_26/chain.webp",
+        "cobalt": "/demo-bikes/classic_26/chain.webp",
+        "violet": "/demo-bikes/classic_26/chain.webp",
+        "magenta": "/demo-bikes/classic_26/chain.webp",
+        "pink": "/demo-bikes/classic_26/chain.webp",
+        "brown": "/demo-bikes/classic_26/chain.webp"
+      }
+    },
+    {
+      "id": "classic_26_16",
+      "label": "Sproket belakang",
+      "group": "transmission",
+      "category": "rear_sprocket",
+      "description": "Sproket belakang menerima tarikan rantai dan memutar driver hub. Sepeda acuan memakai satu sproket untuk membentuk satu rasio dengan chainring depan. Jika rantai sering melompat, bengkel memeriksa kondisi gigi, pengunci, dan kejajaran sproket dengan chainring.",
+      "anchor": [
+        336.734375,
+        636.828125,
+        33,
+        32
+      ],
+      "exploded": [
+        383.5,
+        630,
+        33,
+        32
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "black": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "mint": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "gray": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "silver": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "blue": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "olive": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "cream": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "yellow": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "orange": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "lime": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "emerald": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "teal": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "cobalt": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "violet": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "magenta": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "pink": "/demo-bikes/classic_26/rear%20sprocket.webp",
+        "brown": "/demo-bikes/classic_26/rear%20sprocket.webp"
+      }
+    },
+    {
+      "id": "classic_26_17",
+      "label": "Pedal platform",
+      "group": "transmission",
+      "category": "pedal",
+      "description": "Pedal platform memberi pijakan pada ujung lengan crank. Porosnya memungkinkan bidang injak berputar saat kaki mengayuh, dan ulirnya mengikuti sisi pemasangan. Jika terasa seret atau oblak, bengkel memeriksa bantalan, poros, dan ulir sebelum mengganti pedal kiri atau kanan.",
+      "anchor": [
+        783.0703125,
+        696.7578125,
+        37,
+        11
+      ],
+      "exploded": [
+        954.5,
+        761.1497699714417,
+        37,
+        11
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/pedal.webp",
+        "black": "/demo-bikes/classic_26/pedal.webp",
+        "mint": "/demo-bikes/classic_26/pedal.webp",
+        "gray": "/demo-bikes/classic_26/pedal.webp",
+        "silver": "/demo-bikes/classic_26/pedal.webp",
+        "blue": "/demo-bikes/classic_26/pedal.webp",
+        "olive": "/demo-bikes/classic_26/pedal.webp",
+        "cream": "/demo-bikes/classic_26/pedal.webp",
+        "yellow": "/demo-bikes/classic_26/pedal.webp",
+        "orange": "/demo-bikes/classic_26/pedal.webp",
+        "lime": "/demo-bikes/classic_26/pedal.webp",
+        "emerald": "/demo-bikes/classic_26/pedal.webp",
+        "teal": "/demo-bikes/classic_26/pedal.webp",
+        "cobalt": "/demo-bikes/classic_26/pedal.webp",
+        "violet": "/demo-bikes/classic_26/pedal.webp",
+        "magenta": "/demo-bikes/classic_26/pedal.webp",
+        "pink": "/demo-bikes/classic_26/pedal.webp",
+        "brown": "/demo-bikes/classic_26/pedal.webp"
+      }
+    },
+    {
+      "id": "classic_26_18",
+      "label": "Hub coaster dan lengan",
+      "group": "brakes",
+      "category": "coaster_hub",
+      "description": "Hub coaster di roda belakang menggabungkan pusat putaran roda dan mekanisme rem. Tekanan pedal ke belakang mengaktifkan rem, sedangkan lengan reaksi menahan putaran rumah hub pada chainstay. Jika respons rem berubah, bengkel memeriksa kerja hub dan pengikat lengan sebelum memilih suku cadang internal.",
+      "anchor": [
+        333.96875,
+        644.4609375,
+        42,
+        15
+      ],
+      "exploded": [
+        432,
+        746.1497699714417,
+        42,
+        15
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "black": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "mint": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "gray": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "silver": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "blue": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "olive": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "cream": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "yellow": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "orange": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "lime": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "emerald": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "teal": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "cobalt": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "violet": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "magenta": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "pink": "/demo-bikes/classic_26/coaster%20hub.webp",
+        "brown": "/demo-bikes/classic_26/coaster%20hub.webp"
+      }
+    },
+    {
+      "id": "classic_26_19",
+      "label": "Pelindung rantai",
+      "group": "accessories",
+      "category": "chain_guard",
+      "description": "Pelindung rantai menutup sebagian jalur atas rantai dan chainring di sisi penggerak. Bentuknya memberi jarak antara pakaian pengendara dan bagian penggerak yang berputar. Jika pelindung bergetar atau bergesekan, bengkel memeriksa baut, kelurusan pelat, dan jaraknya dari rantai.",
+      "anchor": [
+        461.5546875,
+        629.359375,
+        184,
+        40
+      ],
+      "exploded": [
+        490.5201377731689,
+        646,
+        184,
+        40
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/chain%20guard%20red.webp",
+        "black": "/demo-bikes/classic_26/chain%20guard%20black.webp",
+        "mint": "/demo-bikes/classic_26/chain%20guard%20mint.webp",
+        "gray": "/demo-bikes/classic_26/chain%20guard%20gray.webp",
+        "silver": "/demo-bikes/classic_26/chain%20guard%20silver.webp",
+        "blue": "/demo-bikes/classic_26/chain%20guard%20blue.webp",
+        "olive": "/demo-bikes/classic_26/chain%20guard%20olive.webp",
+        "cream": "/demo-bikes/classic_26/chain%20guard%20cream.webp",
+        "yellow": "/demo-bikes/classic_26/chain%20guard%20yellow.webp",
+        "orange": "/demo-bikes/classic_26/chain%20guard%20orange.webp",
+        "lime": "/demo-bikes/classic_26/chain%20guard%20lime.webp",
+        "emerald": "/demo-bikes/classic_26/chain%20guard%20emerald.webp",
+        "teal": "/demo-bikes/classic_26/chain%20guard%20teal.webp",
+        "cobalt": "/demo-bikes/classic_26/chain%20guard%20cobalt.webp",
+        "violet": "/demo-bikes/classic_26/chain%20guard%20violet.webp",
+        "magenta": "/demo-bikes/classic_26/chain%20guard%20magenta.webp",
+        "pink": "/demo-bikes/classic_26/chain%20guard%20pink.webp",
+        "brown": "/demo-bikes/classic_26/chain%20guard%20brown.webp"
+      }
+    },
+    {
+      "id": "classic_26_20",
+      "label": "Spakbor depan",
+      "group": "accessories",
+      "category": "front_fender",
+      "description": "Spakbor depan mengikuti lengkung roda dan menahan cipratan dari ban. Dudukan utamanya berada di area fork dengan penyangga yang membantu menjaga busurnya. Jika spakbor menyentuh ban saat roda berputar, bengkel memeriksa posisi penyangga dan ruang bebasnya.",
+      "anchor": [
+        954.5859375,
+        379.296875,
+        190,
+        110
+      ],
+      "exploded": [
+        1165,
+        315,
+        190,
+        110
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/front%20fender%20red.webp",
+        "black": "/demo-bikes/classic_26/front%20fender%20black.webp",
+        "mint": "/demo-bikes/classic_26/front%20fender%20mint.webp",
+        "gray": "/demo-bikes/classic_26/front%20fender%20gray.webp",
+        "silver": "/demo-bikes/classic_26/front%20fender%20silver.webp",
+        "blue": "/demo-bikes/classic_26/front%20fender%20blue.webp",
+        "olive": "/demo-bikes/classic_26/front%20fender%20olive.webp",
+        "cream": "/demo-bikes/classic_26/front%20fender%20cream.webp",
+        "yellow": "/demo-bikes/classic_26/front%20fender%20yellow.webp",
+        "orange": "/demo-bikes/classic_26/front%20fender%20orange.webp",
+        "lime": "/demo-bikes/classic_26/front%20fender%20lime.webp",
+        "emerald": "/demo-bikes/classic_26/front%20fender%20emerald.webp",
+        "teal": "/demo-bikes/classic_26/front%20fender%20teal.webp",
+        "cobalt": "/demo-bikes/classic_26/front%20fender%20cobalt.webp",
+        "violet": "/demo-bikes/classic_26/front%20fender%20violet.webp",
+        "magenta": "/demo-bikes/classic_26/front%20fender%20magenta.webp",
+        "pink": "/demo-bikes/classic_26/front%20fender%20pink.webp",
+        "brown": "/demo-bikes/classic_26/front%20fender%20brown.webp"
+      }
+    },
+    {
+      "id": "classic_26_21",
+      "label": "Spakbor belakang",
+      "group": "accessories",
+      "category": "rear_fender",
+      "description": "Spakbor belakang menahan cipratan agar tidak naik ke punggung pengendara. Lengkungnya mengikuti ban dan posisinya berdekatan dengan rak serta reflektor. Jika posisi ban berubah setelah penyetelan rantai, bengkel juga mengecek kembali jarak bebas spakbor.",
+      "anchor": [
+        229.796875,
+        373.8515625,
+        233,
+        81
+      ],
+      "exploded": [
+        104,
+        326,
+        233,
+        81
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/rear%20fender%20red.webp",
+        "black": "/demo-bikes/classic_26/rear%20fender%20black.webp",
+        "mint": "/demo-bikes/classic_26/rear%20fender%20mint.webp",
+        "gray": "/demo-bikes/classic_26/rear%20fender%20gray.webp",
+        "silver": "/demo-bikes/classic_26/rear%20fender%20silver.webp",
+        "blue": "/demo-bikes/classic_26/rear%20fender%20blue.webp",
+        "olive": "/demo-bikes/classic_26/rear%20fender%20olive.webp",
+        "cream": "/demo-bikes/classic_26/rear%20fender%20cream.webp",
+        "yellow": "/demo-bikes/classic_26/rear%20fender%20yellow.webp",
+        "orange": "/demo-bikes/classic_26/rear%20fender%20orange.webp",
+        "lime": "/demo-bikes/classic_26/rear%20fender%20lime.webp",
+        "emerald": "/demo-bikes/classic_26/rear%20fender%20emerald.webp",
+        "teal": "/demo-bikes/classic_26/rear%20fender%20teal.webp",
+        "cobalt": "/demo-bikes/classic_26/rear%20fender%20cobalt.webp",
+        "violet": "/demo-bikes/classic_26/rear%20fender%20violet.webp",
+        "magenta": "/demo-bikes/classic_26/rear%20fender%20magenta.webp",
+        "pink": "/demo-bikes/classic_26/rear%20fender%20pink.webp",
+        "brown": "/demo-bikes/classic_26/rear%20fender%20brown.webp"
+      }
+    },
+    {
+      "id": "classic_26_22",
+      "label": "Rak belakang",
+      "group": "accessories",
+      "category": "rear_rack",
+      "description": "Rak belakang menyediakan permukaan untuk menempatkan barang di atas roda belakang. Bentuk penyangganya mengikuti area rangka di atas spakbor. Bengkel memeriksa kelurusan dan sambungan rak bila rak goyang, lalu mencocokkan batas beban dengan rujukan pabrikan.",
+      "anchor": [
+        311.6171875,
+        333.125,
+        137,
+        74
+      ],
+      "exploded": [
+        379,
+        346.5,
+        137,
+        74
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/rear%20rack%20red.webp",
+        "black": "/demo-bikes/classic_26/rear%20rack%20black.webp",
+        "mint": "/demo-bikes/classic_26/rear%20rack%20mint.webp",
+        "gray": "/demo-bikes/classic_26/rear%20rack%20gray.webp",
+        "silver": "/demo-bikes/classic_26/rear%20rack%20silver.webp",
+        "blue": "/demo-bikes/classic_26/rear%20rack%20blue.webp",
+        "olive": "/demo-bikes/classic_26/rear%20rack%20olive.webp",
+        "cream": "/demo-bikes/classic_26/rear%20rack%20cream.webp",
+        "yellow": "/demo-bikes/classic_26/rear%20rack%20yellow.webp",
+        "orange": "/demo-bikes/classic_26/rear%20rack%20orange.webp",
+        "lime": "/demo-bikes/classic_26/rear%20rack%20lime.webp",
+        "emerald": "/demo-bikes/classic_26/rear%20rack%20emerald.webp",
+        "teal": "/demo-bikes/classic_26/rear%20rack%20teal.webp",
+        "cobalt": "/demo-bikes/classic_26/rear%20rack%20cobalt.webp",
+        "violet": "/demo-bikes/classic_26/rear%20rack%20violet.webp",
+        "magenta": "/demo-bikes/classic_26/rear%20rack%20magenta.webp",
+        "pink": "/demo-bikes/classic_26/rear%20rack%20pink.webp",
+        "brown": "/demo-bikes/classic_26/rear%20rack%20brown.webp"
+      }
+    },
+    {
+      "id": "classic_26_23",
+      "label": "Keranjang depan",
+      "group": "accessories",
+      "category": "basket",
+      "description": "Keranjang depan berada di atas roda depan dan memberi tempat untuk barang kecil. Penyangga menjaga jarak keranjang dari ban dan memberi ruang agar setang dapat bergerak. Jika keranjang goyang, bengkel memeriksa braket dan jarak aman dari roda saat setang dibelokkan.",
+      "anchor": [
+        1057.8203125,
+        269.1875,
+        98,
+        77
+      ],
+      "exploded": [
+        1019.5,
+        241,
+        98,
+        77
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/basket.webp",
+        "black": "/demo-bikes/classic_26/basket.webp",
+        "mint": "/demo-bikes/classic_26/basket.webp",
+        "gray": "/demo-bikes/classic_26/basket.webp",
+        "silver": "/demo-bikes/classic_26/basket.webp",
+        "blue": "/demo-bikes/classic_26/basket.webp",
+        "olive": "/demo-bikes/classic_26/basket.webp",
+        "cream": "/demo-bikes/classic_26/basket.webp",
+        "yellow": "/demo-bikes/classic_26/basket.webp",
+        "orange": "/demo-bikes/classic_26/basket.webp",
+        "lime": "/demo-bikes/classic_26/basket.webp",
+        "emerald": "/demo-bikes/classic_26/basket.webp",
+        "teal": "/demo-bikes/classic_26/basket.webp",
+        "cobalt": "/demo-bikes/classic_26/basket.webp",
+        "violet": "/demo-bikes/classic_26/basket.webp",
+        "magenta": "/demo-bikes/classic_26/basket.webp",
+        "pink": "/demo-bikes/classic_26/basket.webp",
+        "brown": "/demo-bikes/classic_26/basket.webp"
+      }
+    },
+    {
+      "id": "classic_26_24",
+      "label": "Standar samping",
+      "group": "accessories",
+      "category": "kickstand",
+      "description": "Standar samping menopang sepeda saat diparkir. Porosnya berada di sekitar area crank dan memungkinkan kaki standar dilipat saat berkendara. Jika sepeda terlalu miring atau standar tidak bertahan terlipat, bengkel mengecek pegas, pengikat, dan tinggi efektif standar.",
+      "anchor": [
+        601.8359375,
+        785.2109375,
+        63,
+        11
+      ],
+      "exploded": [
+        538.0201377731689,
+        815.5,
+        63,
+        11
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/kickstand.webp",
+        "black": "/demo-bikes/classic_26/kickstand.webp",
+        "mint": "/demo-bikes/classic_26/kickstand.webp",
+        "gray": "/demo-bikes/classic_26/kickstand.webp",
+        "silver": "/demo-bikes/classic_26/kickstand.webp",
+        "blue": "/demo-bikes/classic_26/kickstand.webp",
+        "olive": "/demo-bikes/classic_26/kickstand.webp",
+        "cream": "/demo-bikes/classic_26/kickstand.webp",
+        "yellow": "/demo-bikes/classic_26/kickstand.webp",
+        "orange": "/demo-bikes/classic_26/kickstand.webp",
+        "lime": "/demo-bikes/classic_26/kickstand.webp",
+        "emerald": "/demo-bikes/classic_26/kickstand.webp",
+        "teal": "/demo-bikes/classic_26/kickstand.webp",
+        "cobalt": "/demo-bikes/classic_26/kickstand.webp",
+        "violet": "/demo-bikes/classic_26/kickstand.webp",
+        "magenta": "/demo-bikes/classic_26/kickstand.webp",
+        "pink": "/demo-bikes/classic_26/kickstand.webp",
+        "brown": "/demo-bikes/classic_26/kickstand.webp"
+      }
+    },
+    {
+      "id": "classic_26_25",
+      "label": "Dudukan minuman",
+      "group": "accessories",
+      "category": "cup_holder",
+      "description": "Dudukan minuman menahan wadah di dekat area kokpit agar mudah dijangkau. Posisi pemasangannya perlu memberi ruang bagi setang dan keranjang saat sepeda dibelokkan. Bila dudukannya goyang, bengkel mengecek braket serta menyesuaikan ukuran wadah dengan rongganya.",
+      "anchor": [
+        910.546875,
+        247.9609375,
+        37,
+        31
+      ],
+      "exploded": [
+        1039.5,
+        376,
+        37,
+        31
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/cup%20holder.webp",
+        "black": "/demo-bikes/classic_26/cup%20holder.webp",
+        "mint": "/demo-bikes/classic_26/cup%20holder.webp",
+        "gray": "/demo-bikes/classic_26/cup%20holder.webp",
+        "silver": "/demo-bikes/classic_26/cup%20holder.webp",
+        "blue": "/demo-bikes/classic_26/cup%20holder.webp",
+        "olive": "/demo-bikes/classic_26/cup%20holder.webp",
+        "cream": "/demo-bikes/classic_26/cup%20holder.webp",
+        "yellow": "/demo-bikes/classic_26/cup%20holder.webp",
+        "orange": "/demo-bikes/classic_26/cup%20holder.webp",
+        "lime": "/demo-bikes/classic_26/cup%20holder.webp",
+        "emerald": "/demo-bikes/classic_26/cup%20holder.webp",
+        "teal": "/demo-bikes/classic_26/cup%20holder.webp",
+        "cobalt": "/demo-bikes/classic_26/cup%20holder.webp",
+        "violet": "/demo-bikes/classic_26/cup%20holder.webp",
+        "magenta": "/demo-bikes/classic_26/cup%20holder.webp",
+        "pink": "/demo-bikes/classic_26/cup%20holder.webp",
+        "brown": "/demo-bikes/classic_26/cup%20holder.webp"
+      }
+    },
+    {
+      "id": "classic_26_26",
+      "label": "Reflektor belakang",
+      "group": "accessories",
+      "category": "reflector",
+      "description": "Reflektor belakang memantulkan cahaya dari kendaraan atau lampu yang mengarah ke sepeda. Permukaannya menghadap ke belakang dan perlu bebas dari barang yang dibawa di rak. Jika lepas atau kusam, bengkel mengecek dudukan dan kesesuaian baut sebelum memasang pengganti.",
+      "anchor": [
+        167.765625,
+        420.6953125,
+        31,
+        22
+      ],
+      "exploded": [
+        416.5,
+        529,
+        31,
+        22
+      ],
+      "images": {
+        "red": "/demo-bikes/classic_26/reflector.webp",
+        "black": "/demo-bikes/classic_26/reflector.webp",
+        "mint": "/demo-bikes/classic_26/reflector.webp",
+        "gray": "/demo-bikes/classic_26/reflector.webp",
+        "silver": "/demo-bikes/classic_26/reflector.webp",
+        "blue": "/demo-bikes/classic_26/reflector.webp",
+        "olive": "/demo-bikes/classic_26/reflector.webp",
+        "cream": "/demo-bikes/classic_26/reflector.webp",
+        "yellow": "/demo-bikes/classic_26/reflector.webp",
+        "orange": "/demo-bikes/classic_26/reflector.webp",
+        "lime": "/demo-bikes/classic_26/reflector.webp",
+        "emerald": "/demo-bikes/classic_26/reflector.webp",
+        "teal": "/demo-bikes/classic_26/reflector.webp",
+        "cobalt": "/demo-bikes/classic_26/reflector.webp",
+        "violet": "/demo-bikes/classic_26/reflector.webp",
+        "magenta": "/demo-bikes/classic_26/reflector.webp",
+        "pink": "/demo-bikes/classic_26/reflector.webp",
+        "brown": "/demo-bikes/classic_26/reflector.webp"
+      }
+    }
+  ],
+  "details": []
+}

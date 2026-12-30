@@ -1,0 +1,852 @@
+{
+  "profile_id": "road_bike_orbea_avant_h30_2020_k103_reference",
+  "bike_type": "road_bike",
+  "style": "endurance",
+  "label": "Road Bike Orbea",
+  "canvas": [
+    1480,
+    970
+  ],
+  "whole": {
+    "red": "/demo-bikes/road_bike/full%20sepeda%20red.webp",
+    "black": "/demo-bikes/road_bike/full%20sepeda%20black.webp",
+    "white": "/demo-bikes/road_bike/full%20sepeda%20white.webp",
+    "gray": "/demo-bikes/road_bike/full%20sepeda%20gray.webp",
+    "silver": "/demo-bikes/road_bike/full%20sepeda%20silver.webp",
+    "blue": "/demo-bikes/road_bike/full%20sepeda%20blue.webp",
+    "olive": "/demo-bikes/road_bike/full%20sepeda%20olive.webp",
+    "cream": "/demo-bikes/road_bike/full%20sepeda%20cream.webp",
+    "yellow": "/demo-bikes/road_bike/full%20sepeda%20yellow.webp",
+    "orange": "/demo-bikes/road_bike/full%20sepeda%20orange.webp",
+    "lime": "/demo-bikes/road_bike/full%20sepeda%20lime.webp",
+    "emerald": "/demo-bikes/road_bike/full%20sepeda%20emerald.webp",
+    "teal": "/demo-bikes/road_bike/full%20sepeda%20teal.webp",
+    "cobalt": "/demo-bikes/road_bike/full%20sepeda%20cobalt.webp",
+    "violet": "/demo-bikes/road_bike/full%20sepeda%20violet.webp",
+    "magenta": "/demo-bikes/road_bike/full%20sepeda%20magenta.webp",
+    "pink": "/demo-bikes/road_bike/full%20sepeda%20pink.webp",
+    "brown": "/demo-bikes/road_bike/full%20sepeda%20brown.webp"
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "label": "Rangka",
+      "group": "structure",
+      "category": "frame",
+      "description": "Rangka menghubungkan bagian kemudi, roda belakang, sadel, dan penggerak. Periksa retak di sambungan pipa, kondisi dropout, dan dudukan komponen sebelum menentukan penggantinya. Warna pada gambar menggambarkan pilihan frame di preview.",
+      "anchor": [
+        485.3203125,
+        312.3984375,
+        355,
+        229
+      ],
+      "exploded": [
+        565,
+        344,
+        355,
+        229
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/frame%20red.webp",
+        "black": "/demo-bikes/road_bike/frame%20black.webp",
+        "white": "/demo-bikes/road_bike/frame%20white.webp",
+        "gray": "/demo-bikes/road_bike/frame%20gray.webp",
+        "silver": "/demo-bikes/road_bike/frame%20silver.webp",
+        "blue": "/demo-bikes/road_bike/frame%20blue.webp",
+        "olive": "/demo-bikes/road_bike/frame%20olive.webp",
+        "cream": "/demo-bikes/road_bike/frame%20cream.webp",
+        "yellow": "/demo-bikes/road_bike/frame%20yellow.webp",
+        "orange": "/demo-bikes/road_bike/frame%20orange.webp",
+        "lime": "/demo-bikes/road_bike/frame%20lime.webp",
+        "emerald": "/demo-bikes/road_bike/frame%20emerald.webp",
+        "teal": "/demo-bikes/road_bike/frame%20teal.webp",
+        "cobalt": "/demo-bikes/road_bike/frame%20cobalt.webp",
+        "violet": "/demo-bikes/road_bike/frame%20violet.webp",
+        "magenta": "/demo-bikes/road_bike/frame%20magenta.webp",
+        "pink": "/demo-bikes/road_bike/frame%20pink.webp",
+        "brown": "/demo-bikes/road_bike/frame%20brown.webp"
+      }
+    },
+    {
+      "id": "road_02",
+      "label": "Fork kaku",
+      "group": "cockpit",
+      "category": "fork",
+      "description": "Fork kaku menyangga roda depan dan ikut berputar saat setang digerakkan. Setelah benturan, periksa kelurusan, dudukan as, steerer, dan posisi kaliper. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        1029.921875,
+        407.8671875,
+        48,
+        156
+      ],
+      "exploded": [
+        960.5,
+        457,
+        48,
+        156
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/fork.webp",
+        "black": "/demo-bikes/road_bike/fork.webp",
+        "white": "/demo-bikes/road_bike/fork.webp",
+        "gray": "/demo-bikes/road_bike/fork.webp",
+        "silver": "/demo-bikes/road_bike/fork.webp",
+        "blue": "/demo-bikes/road_bike/fork.webp",
+        "olive": "/demo-bikes/road_bike/fork.webp",
+        "cream": "/demo-bikes/road_bike/fork.webp",
+        "yellow": "/demo-bikes/road_bike/fork.webp",
+        "orange": "/demo-bikes/road_bike/fork.webp",
+        "lime": "/demo-bikes/road_bike/fork.webp",
+        "emerald": "/demo-bikes/road_bike/fork.webp",
+        "teal": "/demo-bikes/road_bike/fork.webp",
+        "cobalt": "/demo-bikes/road_bike/fork.webp",
+        "violet": "/demo-bikes/road_bike/fork.webp",
+        "magenta": "/demo-bikes/road_bike/fork.webp",
+        "pink": "/demo-bikes/road_bike/fork.webp",
+        "brown": "/demo-bikes/road_bike/fork.webp"
+      }
+    },
+    {
+      "id": "road_03",
+      "label": "Headset",
+      "group": "cockpit",
+      "category": "headset",
+      "description": "Headset memakai bantalan untuk memutar fork di dalam head tube. Jika kemudi terasa oblak atau berlekuk, cek setelan, kondisi bantalan, dan dimensi dudukan. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        937.9921875,
+        209.2734375,
+        22,
+        19
+      ],
+      "exploded": [
+        973.5,
+        368,
+        22,
+        19
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/headset.webp",
+        "black": "/demo-bikes/road_bike/headset.webp",
+        "white": "/demo-bikes/road_bike/headset.webp",
+        "gray": "/demo-bikes/road_bike/headset.webp",
+        "silver": "/demo-bikes/road_bike/headset.webp",
+        "blue": "/demo-bikes/road_bike/headset.webp",
+        "olive": "/demo-bikes/road_bike/headset.webp",
+        "cream": "/demo-bikes/road_bike/headset.webp",
+        "yellow": "/demo-bikes/road_bike/headset.webp",
+        "orange": "/demo-bikes/road_bike/headset.webp",
+        "lime": "/demo-bikes/road_bike/headset.webp",
+        "emerald": "/demo-bikes/road_bike/headset.webp",
+        "teal": "/demo-bikes/road_bike/headset.webp",
+        "cobalt": "/demo-bikes/road_bike/headset.webp",
+        "violet": "/demo-bikes/road_bike/headset.webp",
+        "magenta": "/demo-bikes/road_bike/headset.webp",
+        "pink": "/demo-bikes/road_bike/headset.webp",
+        "brown": "/demo-bikes/road_bike/headset.webp"
+      }
+    },
+    {
+      "id": "road_04",
+      "label": "Stem",
+      "group": "cockpit",
+      "category": "stem",
+      "description": "Stem menjepit setang ke steerer dan menentukan jarak kokpit. Jika setang bergeser, periksa kondisi klem serta kecocokan diameter setang dan steerer. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        950.2109375,
+        176.8203125,
+        60,
+        18
+      ],
+      "exploded": [
+        1047,
+        368,
+        60,
+        18
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/stem.webp",
+        "black": "/demo-bikes/road_bike/stem.webp",
+        "white": "/demo-bikes/road_bike/stem.webp",
+        "gray": "/demo-bikes/road_bike/stem.webp",
+        "silver": "/demo-bikes/road_bike/stem.webp",
+        "blue": "/demo-bikes/road_bike/stem.webp",
+        "olive": "/demo-bikes/road_bike/stem.webp",
+        "cream": "/demo-bikes/road_bike/stem.webp",
+        "yellow": "/demo-bikes/road_bike/stem.webp",
+        "orange": "/demo-bikes/road_bike/stem.webp",
+        "lime": "/demo-bikes/road_bike/stem.webp",
+        "emerald": "/demo-bikes/road_bike/stem.webp",
+        "teal": "/demo-bikes/road_bike/stem.webp",
+        "cobalt": "/demo-bikes/road_bike/stem.webp",
+        "violet": "/demo-bikes/road_bike/stem.webp",
+        "magenta": "/demo-bikes/road_bike/stem.webp",
+        "pink": "/demo-bikes/road_bike/stem.webp",
+        "brown": "/demo-bikes/road_bike/stem.webp"
+      }
+    },
+    {
+      "id": "road_05",
+      "label": "Setang drop + bartape",
+      "group": "cockpit",
+      "category": "drop_bar",
+      "description": "Setang drop dengan bartape menyediakan beberapa posisi genggam untuk Road Bike. Periksa kelurusan setang, cengkeraman bartape, dan diameter tempat stem serta tuas menjepit. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        1032.1015625,
+        177.734375,
+        87,
+        63
+      ],
+      "exploded": [
+        889.5,
+        240.5,
+        87,
+        63
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/drop%20bar.webp",
+        "black": "/demo-bikes/road_bike/drop%20bar.webp",
+        "white": "/demo-bikes/road_bike/drop%20bar.webp",
+        "gray": "/demo-bikes/road_bike/drop%20bar.webp",
+        "silver": "/demo-bikes/road_bike/drop%20bar.webp",
+        "blue": "/demo-bikes/road_bike/drop%20bar.webp",
+        "olive": "/demo-bikes/road_bike/drop%20bar.webp",
+        "cream": "/demo-bikes/road_bike/drop%20bar.webp",
+        "yellow": "/demo-bikes/road_bike/drop%20bar.webp",
+        "orange": "/demo-bikes/road_bike/drop%20bar.webp",
+        "lime": "/demo-bikes/road_bike/drop%20bar.webp",
+        "emerald": "/demo-bikes/road_bike/drop%20bar.webp",
+        "teal": "/demo-bikes/road_bike/drop%20bar.webp",
+        "cobalt": "/demo-bikes/road_bike/drop%20bar.webp",
+        "violet": "/demo-bikes/road_bike/drop%20bar.webp",
+        "magenta": "/demo-bikes/road_bike/drop%20bar.webp",
+        "pink": "/demo-bikes/road_bike/drop%20bar.webp",
+        "brown": "/demo-bikes/road_bike/drop%20bar.webp"
+      }
+    },
+    {
+      "id": "road_06",
+      "label": "Tuas rem & shifter",
+      "group": "cockpit",
+      "category": "brifters",
+      "description": "Tuas terpadu mengoperasikan rem pelek dan memindahkan gigi Road Bike. Jika respons rem atau perpindahan gigi berubah, pisahkan pemeriksaan kabel rem dari pemeriksaan kabel shifter. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        1111.78125,
+        154.8203125,
+        82,
+        62
+      ],
+      "exploded": [
+        1078,
+        240.5,
+        82,
+        62
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/brifters.webp",
+        "black": "/demo-bikes/road_bike/brifters.webp",
+        "white": "/demo-bikes/road_bike/brifters.webp",
+        "gray": "/demo-bikes/road_bike/brifters.webp",
+        "silver": "/demo-bikes/road_bike/brifters.webp",
+        "blue": "/demo-bikes/road_bike/brifters.webp",
+        "olive": "/demo-bikes/road_bike/brifters.webp",
+        "cream": "/demo-bikes/road_bike/brifters.webp",
+        "yellow": "/demo-bikes/road_bike/brifters.webp",
+        "orange": "/demo-bikes/road_bike/brifters.webp",
+        "lime": "/demo-bikes/road_bike/brifters.webp",
+        "emerald": "/demo-bikes/road_bike/brifters.webp",
+        "teal": "/demo-bikes/road_bike/brifters.webp",
+        "cobalt": "/demo-bikes/road_bike/brifters.webp",
+        "violet": "/demo-bikes/road_bike/brifters.webp",
+        "magenta": "/demo-bikes/road_bike/brifters.webp",
+        "pink": "/demo-bikes/road_bike/brifters.webp",
+        "brown": "/demo-bikes/road_bike/brifters.webp"
+      }
+    },
+    {
+      "id": "road_07",
+      "label": "Sadel",
+      "group": "contact",
+      "category": "saddle",
+      "description": "Sadel menopang tubuh dan terpasang pada klem di kepala seatpost. Jika sadel bergerak atau berbunyi, periksa rel, baut klem, serta kompatibilitas rel dengan kepala seatpost. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        424.6796875,
+        125.7578125,
+        119.00000000000001,
+        23.000000000000007
+      ],
+      "exploded": [
+        572,
+        153.72546696912335,
+        119.00000000000001,
+        23.000000000000007
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/saddle.webp",
+        "black": "/demo-bikes/road_bike/saddle.webp",
+        "white": "/demo-bikes/road_bike/saddle.webp",
+        "gray": "/demo-bikes/road_bike/saddle.webp",
+        "silver": "/demo-bikes/road_bike/saddle.webp",
+        "blue": "/demo-bikes/road_bike/saddle.webp",
+        "olive": "/demo-bikes/road_bike/saddle.webp",
+        "cream": "/demo-bikes/road_bike/saddle.webp",
+        "yellow": "/demo-bikes/road_bike/saddle.webp",
+        "orange": "/demo-bikes/road_bike/saddle.webp",
+        "lime": "/demo-bikes/road_bike/saddle.webp",
+        "emerald": "/demo-bikes/road_bike/saddle.webp",
+        "teal": "/demo-bikes/road_bike/saddle.webp",
+        "cobalt": "/demo-bikes/road_bike/saddle.webp",
+        "violet": "/demo-bikes/road_bike/saddle.webp",
+        "magenta": "/demo-bikes/road_bike/saddle.webp",
+        "pink": "/demo-bikes/road_bike/saddle.webp",
+        "brown": "/demo-bikes/road_bike/saddle.webp"
+      }
+    },
+    {
+      "id": "road_08",
+      "label": "Seatpost",
+      "group": "contact",
+      "category": "seatpost",
+      "description": "Seatpost mengatur tinggi sadel dengan masuk ke dalam seat tube. Jika tiang turun sendiri, cek diameter, batas masuk minimum, dan kondisi klem. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        500.0445015822785,
+        192.96875,
+        39.37974683544304,
+        91.50000000000001
+      ],
+      "exploded": [
+        640,
+        240.5,
+        39.37974683544304,
+        91.50000000000001
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/seatpost.webp",
+        "black": "/demo-bikes/road_bike/seatpost.webp",
+        "white": "/demo-bikes/road_bike/seatpost.webp",
+        "gray": "/demo-bikes/road_bike/seatpost.webp",
+        "silver": "/demo-bikes/road_bike/seatpost.webp",
+        "blue": "/demo-bikes/road_bike/seatpost.webp",
+        "olive": "/demo-bikes/road_bike/seatpost.webp",
+        "cream": "/demo-bikes/road_bike/seatpost.webp",
+        "yellow": "/demo-bikes/road_bike/seatpost.webp",
+        "orange": "/demo-bikes/road_bike/seatpost.webp",
+        "lime": "/demo-bikes/road_bike/seatpost.webp",
+        "emerald": "/demo-bikes/road_bike/seatpost.webp",
+        "teal": "/demo-bikes/road_bike/seatpost.webp",
+        "cobalt": "/demo-bikes/road_bike/seatpost.webp",
+        "violet": "/demo-bikes/road_bike/seatpost.webp",
+        "magenta": "/demo-bikes/road_bike/seatpost.webp",
+        "pink": "/demo-bikes/road_bike/seatpost.webp",
+        "brown": "/demo-bikes/road_bike/seatpost.webp"
+      }
+    },
+    {
+      "id": "road_09",
+      "label": "Roda depan",
+      "group": "wheels",
+      "category": "front_wheel",
+      "description": "Rakitan roda depan mencakup pelek, hub, dan struktur penyangganya. Jika roda terasa oleng atau kasar, periksa pelek, bantalan hub, dan pengikat as depan. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        1002.765625,
+        495.6484375,
+        248,
+        251
+      ],
+      "exploded": [
+        1119,
+        370,
+        248,
+        251
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/front%20wheel.webp",
+        "black": "/demo-bikes/road_bike/front%20wheel.webp",
+        "white": "/demo-bikes/road_bike/front%20wheel.webp",
+        "gray": "/demo-bikes/road_bike/front%20wheel.webp",
+        "silver": "/demo-bikes/road_bike/front%20wheel.webp",
+        "blue": "/demo-bikes/road_bike/front%20wheel.webp",
+        "olive": "/demo-bikes/road_bike/front%20wheel.webp",
+        "cream": "/demo-bikes/road_bike/front%20wheel.webp",
+        "yellow": "/demo-bikes/road_bike/front%20wheel.webp",
+        "orange": "/demo-bikes/road_bike/front%20wheel.webp",
+        "lime": "/demo-bikes/road_bike/front%20wheel.webp",
+        "emerald": "/demo-bikes/road_bike/front%20wheel.webp",
+        "teal": "/demo-bikes/road_bike/front%20wheel.webp",
+        "cobalt": "/demo-bikes/road_bike/front%20wheel.webp",
+        "violet": "/demo-bikes/road_bike/front%20wheel.webp",
+        "magenta": "/demo-bikes/road_bike/front%20wheel.webp",
+        "pink": "/demo-bikes/road_bike/front%20wheel.webp",
+        "brown": "/demo-bikes/road_bike/front%20wheel.webp"
+      }
+    },
+    {
+      "id": "road_10",
+      "label": "Roda belakang",
+      "group": "wheels",
+      "category": "rear_wheel",
+      "description": "Rakitan roda belakang membawa gaya dari penggerak melalui hub ke ban. Periksa bantalan, posisi as, dan antarmuka sproket atau kaset sebelum memilih roda pengganti. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        222.296875,
+        496.6484375,
+        248,
+        249
+      ],
+      "exploded": [
+        96,
+        369,
+        248,
+        249
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "black": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "white": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "gray": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "silver": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "blue": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "olive": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "cream": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "yellow": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "orange": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "lime": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "emerald": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "teal": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "cobalt": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "violet": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "magenta": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "pink": "/demo-bikes/road_bike/rear%20wheel.webp",
+        "brown": "/demo-bikes/road_bike/rear%20wheel.webp"
+      }
+    },
+    {
+      "id": "road_11",
+      "label": "Ban depan",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban membentuk bidang kontak dengan jalan dan bertumpu pada pelek. Saat tekanan cepat turun atau ban bergesekan, cek dinding ban, kode ukuran, dan ruang bebas pada rangka serta fork. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        990.765625,
+        484.6484375,
+        272,
+        273
+      ],
+      "exploded": [
+        1107,
+        664.5,
+        272,
+        273
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/tire.webp",
+        "black": "/demo-bikes/road_bike/tire.webp",
+        "white": "/demo-bikes/road_bike/tire.webp",
+        "gray": "/demo-bikes/road_bike/tire.webp",
+        "silver": "/demo-bikes/road_bike/tire.webp",
+        "blue": "/demo-bikes/road_bike/tire.webp",
+        "olive": "/demo-bikes/road_bike/tire.webp",
+        "cream": "/demo-bikes/road_bike/tire.webp",
+        "yellow": "/demo-bikes/road_bike/tire.webp",
+        "orange": "/demo-bikes/road_bike/tire.webp",
+        "lime": "/demo-bikes/road_bike/tire.webp",
+        "emerald": "/demo-bikes/road_bike/tire.webp",
+        "teal": "/demo-bikes/road_bike/tire.webp",
+        "cobalt": "/demo-bikes/road_bike/tire.webp",
+        "violet": "/demo-bikes/road_bike/tire.webp",
+        "magenta": "/demo-bikes/road_bike/tire.webp",
+        "pink": "/demo-bikes/road_bike/tire.webp",
+        "brown": "/demo-bikes/road_bike/tire.webp"
+      }
+    },
+    {
+      "id": "road_12",
+      "label": "Ban belakang",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban membentuk bidang kontak dengan jalan dan bertumpu pada pelek. Saat tekanan cepat turun atau ban bergesekan, cek dinding ban, kode ukuran, dan ruang bebas pada rangka serta fork. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        211.296875,
+        485.1484375,
+        270,
+        272
+      ],
+      "exploded": [
+        85,
+        662,
+        270,
+        272
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/tire.webp",
+        "black": "/demo-bikes/road_bike/tire.webp",
+        "white": "/demo-bikes/road_bike/tire.webp",
+        "gray": "/demo-bikes/road_bike/tire.webp",
+        "silver": "/demo-bikes/road_bike/tire.webp",
+        "blue": "/demo-bikes/road_bike/tire.webp",
+        "olive": "/demo-bikes/road_bike/tire.webp",
+        "cream": "/demo-bikes/road_bike/tire.webp",
+        "yellow": "/demo-bikes/road_bike/tire.webp",
+        "orange": "/demo-bikes/road_bike/tire.webp",
+        "lime": "/demo-bikes/road_bike/tire.webp",
+        "emerald": "/demo-bikes/road_bike/tire.webp",
+        "teal": "/demo-bikes/road_bike/tire.webp",
+        "cobalt": "/demo-bikes/road_bike/tire.webp",
+        "violet": "/demo-bikes/road_bike/tire.webp",
+        "magenta": "/demo-bikes/road_bike/tire.webp",
+        "pink": "/demo-bikes/road_bike/tire.webp",
+        "brown": "/demo-bikes/road_bike/tire.webp"
+      }
+    },
+    {
+      "id": "road_13",
+      "label": "Bottom bracket",
+      "group": "transmission",
+      "category": "bottom_bracket",
+      "description": "Bottom bracket menyangga poros crank agar dapat berputar di rangka. Jika kayuhan kasar atau oblak, periksa bantalan dan kecocokan shell dengan jenis poros crank. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        648.0859375,
+        684.5234375,
+        26,
+        12
+      ],
+      "exploded": [
+        462.99999999999994,
+        387,
+        26,
+        12
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "black": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "white": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "gray": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "silver": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "blue": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "olive": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "cream": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "yellow": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "orange": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "lime": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "emerald": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "teal": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "cobalt": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "violet": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "magenta": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "pink": "/demo-bikes/road_bike/bottom%20bracket.webp",
+        "brown": "/demo-bikes/road_bike/bottom%20bracket.webp"
+      }
+    },
+    {
+      "id": "road_14",
+      "label": "Lengan crank",
+      "group": "transmission",
+      "category": "crank_arms",
+      "description": "Lengan crank mengubah dorongan kaki pada pedal menjadi putaran poros. Jika timbul bunyi saat dibebani, periksa sambungan lengan, ulir pedal, dan antarmuka poros. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        676.625,
+        663.2578125,
+        99,
+        58
+      ],
+      "exploded": [
+        834,
+        633,
+        99,
+        58
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/crank%20arms.webp",
+        "black": "/demo-bikes/road_bike/crank%20arms.webp",
+        "white": "/demo-bikes/road_bike/crank%20arms.webp",
+        "gray": "/demo-bikes/road_bike/crank%20arms.webp",
+        "silver": "/demo-bikes/road_bike/crank%20arms.webp",
+        "blue": "/demo-bikes/road_bike/crank%20arms.webp",
+        "olive": "/demo-bikes/road_bike/crank%20arms.webp",
+        "cream": "/demo-bikes/road_bike/crank%20arms.webp",
+        "yellow": "/demo-bikes/road_bike/crank%20arms.webp",
+        "orange": "/demo-bikes/road_bike/crank%20arms.webp",
+        "lime": "/demo-bikes/road_bike/crank%20arms.webp",
+        "emerald": "/demo-bikes/road_bike/crank%20arms.webp",
+        "teal": "/demo-bikes/road_bike/crank%20arms.webp",
+        "cobalt": "/demo-bikes/road_bike/crank%20arms.webp",
+        "violet": "/demo-bikes/road_bike/crank%20arms.webp",
+        "magenta": "/demo-bikes/road_bike/crank%20arms.webp",
+        "pink": "/demo-bikes/road_bike/crank%20arms.webp",
+        "brown": "/demo-bikes/road_bike/crank%20arms.webp"
+      }
+    },
+    {
+      "id": "road_15",
+      "label": "Chainring ganda",
+      "group": "transmission",
+      "category": "chainrings",
+      "description": "Sepasang chainring depan menyediakan dua pilihan rasio pada Road Bike. Jika rantai melompat atau sulit pindah, periksa profil gigi, keselarasan derailleur depan, dan pola baut ring. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        621.921875,
+        648.7578125,
+        87,
+        87
+      ],
+      "exploded": [
+        696.5,
+        621,
+        87,
+        87
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/chainrings.webp",
+        "black": "/demo-bikes/road_bike/chainrings.webp",
+        "white": "/demo-bikes/road_bike/chainrings.webp",
+        "gray": "/demo-bikes/road_bike/chainrings.webp",
+        "silver": "/demo-bikes/road_bike/chainrings.webp",
+        "blue": "/demo-bikes/road_bike/chainrings.webp",
+        "olive": "/demo-bikes/road_bike/chainrings.webp",
+        "cream": "/demo-bikes/road_bike/chainrings.webp",
+        "yellow": "/demo-bikes/road_bike/chainrings.webp",
+        "orange": "/demo-bikes/road_bike/chainrings.webp",
+        "lime": "/demo-bikes/road_bike/chainrings.webp",
+        "emerald": "/demo-bikes/road_bike/chainrings.webp",
+        "teal": "/demo-bikes/road_bike/chainrings.webp",
+        "cobalt": "/demo-bikes/road_bike/chainrings.webp",
+        "violet": "/demo-bikes/road_bike/chainrings.webp",
+        "magenta": "/demo-bikes/road_bike/chainrings.webp",
+        "pink": "/demo-bikes/road_bike/chainrings.webp",
+        "brown": "/demo-bikes/road_bike/chainrings.webp"
+      }
+    },
+    {
+      "id": "road_16",
+      "label": "Rantai",
+      "group": "transmission",
+      "category": "chain",
+      "description": "Rantai meneruskan putaran dari chainring depan ke gear belakang. Bengkel memeriksa pemanjangan, mata yang kaku, serta lebar dan panjang rantai sebelum mengganti. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        408.9296875,
+        655.953125,
+        206,
+        57
+      ],
+      "exploded": [
+        640,
+        770,
+        206,
+        57
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/chain.webp",
+        "black": "/demo-bikes/road_bike/chain.webp",
+        "white": "/demo-bikes/road_bike/chain.webp",
+        "gray": "/demo-bikes/road_bike/chain.webp",
+        "silver": "/demo-bikes/road_bike/chain.webp",
+        "blue": "/demo-bikes/road_bike/chain.webp",
+        "olive": "/demo-bikes/road_bike/chain.webp",
+        "cream": "/demo-bikes/road_bike/chain.webp",
+        "yellow": "/demo-bikes/road_bike/chain.webp",
+        "orange": "/demo-bikes/road_bike/chain.webp",
+        "lime": "/demo-bikes/road_bike/chain.webp",
+        "emerald": "/demo-bikes/road_bike/chain.webp",
+        "teal": "/demo-bikes/road_bike/chain.webp",
+        "cobalt": "/demo-bikes/road_bike/chain.webp",
+        "violet": "/demo-bikes/road_bike/chain.webp",
+        "magenta": "/demo-bikes/road_bike/chain.webp",
+        "pink": "/demo-bikes/road_bike/chain.webp",
+        "brown": "/demo-bikes/road_bike/chain.webp"
+      }
+    },
+    {
+      "id": "road_17",
+      "label": "Kaset belakang",
+      "group": "transmission",
+      "category": "cassette",
+      "description": "Kaset adalah kumpulan sproket bertingkat yang memberi Road Bike pilihan gigi belakang. Jika terjadi selip pada gigi tertentu, periksa keausan kaset dan rantai serta kecocokan kaset dengan bodi freehub. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        312.859375,
+        591.1796875,
+        53,
+        53
+      ],
+      "exploded": [
+        383.42702756001086,
+        613,
+        53,
+        53
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/cassette.webp",
+        "black": "/demo-bikes/road_bike/cassette.webp",
+        "white": "/demo-bikes/road_bike/cassette.webp",
+        "gray": "/demo-bikes/road_bike/cassette.webp",
+        "silver": "/demo-bikes/road_bike/cassette.webp",
+        "blue": "/demo-bikes/road_bike/cassette.webp",
+        "olive": "/demo-bikes/road_bike/cassette.webp",
+        "cream": "/demo-bikes/road_bike/cassette.webp",
+        "yellow": "/demo-bikes/road_bike/cassette.webp",
+        "orange": "/demo-bikes/road_bike/cassette.webp",
+        "lime": "/demo-bikes/road_bike/cassette.webp",
+        "emerald": "/demo-bikes/road_bike/cassette.webp",
+        "teal": "/demo-bikes/road_bike/cassette.webp",
+        "cobalt": "/demo-bikes/road_bike/cassette.webp",
+        "violet": "/demo-bikes/road_bike/cassette.webp",
+        "magenta": "/demo-bikes/road_bike/cassette.webp",
+        "pink": "/demo-bikes/road_bike/cassette.webp",
+        "brown": "/demo-bikes/road_bike/cassette.webp"
+      }
+    },
+    {
+      "id": "road_18",
+      "label": "Derailleur depan",
+      "group": "transmission",
+      "category": "front_derailleur",
+      "description": "Derailleur depan mengarahkan rantai dari satu chainring ke chainring lainnya. Jika rantai bergesekan dengan sangkar, periksa posisi sangkar, setelan kabel, dan tipe dudukannya. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        596.7265625,
+        578.5,
+        42,
+        35
+      ],
+      "exploded": [
+        459.47972159766323,
+        493.5,
+        42,
+        35
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "black": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "white": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "gray": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "silver": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "blue": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "olive": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "cream": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "yellow": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "orange": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "lime": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "emerald": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "teal": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "cobalt": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "violet": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "magenta": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "pink": "/demo-bikes/road_bike/front%20derailleur.webp",
+        "brown": "/demo-bikes/road_bike/front%20derailleur.webp"
+      }
+    },
+    {
+      "id": "road_19",
+      "label": "Derailleur belakang",
+      "group": "transmission",
+      "category": "rear_derailleur",
+      "description": "Derailleur belakang menggeser rantai di kaset dan menjaga ketegangannya. Jika perpindahan tidak akurat, periksa hanger, pulley, dan kecocokan sangkar dengan rentang kaset. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        305.7890625,
+        668.125,
+        55,
+        50
+      ],
+      "exploded": [
+        488.99999999999994,
+        720,
+        55,
+        50
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "black": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "white": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "gray": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "silver": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "blue": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "olive": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "cream": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "yellow": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "orange": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "lime": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "emerald": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "teal": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "cobalt": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "violet": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "magenta": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "pink": "/demo-bikes/road_bike/rear%20derailleur.webp",
+        "brown": "/demo-bikes/road_bike/rear%20derailleur.webp"
+      }
+    },
+    {
+      "id": "road_20",
+      "label": "Kaliper belakang",
+      "group": "brakes",
+      "category": "rim_caliper",
+      "description": "Kaliper menekan kampas ke bidang rem pada sisi pelek. Jika salah satu kampas menggesek terus, periksa pemusatan kaliper, jangkauan kampas, dan panjang baut pemasangan. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        468.4453125,
+        379.4140625,
+        28,
+        36
+      ],
+      "exploded": [
+        544,
+        615,
+        28,
+        36
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "black": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "white": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "gray": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "silver": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "blue": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "olive": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "cream": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "yellow": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "orange": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "lime": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "emerald": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "teal": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "cobalt": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "violet": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "magenta": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "pink": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "brown": "/demo-bikes/road_bike/rim%20caliper.webp"
+      }
+    },
+    {
+      "id": "road_21",
+      "label": "Kaliper depan",
+      "group": "brakes",
+      "category": "rim_caliper",
+      "description": "Kaliper menekan kampas ke bidang rem pada sisi pelek. Jika salah satu kampas menggesek terus, periksa pemusatan kaliper, jangkauan kampas, dan panjang baut pemasangan. Gambar menampilkan komponen ini dalam profil visual Road Bike.",
+      "anchor": [
+        1036.0859375,
+        348.1953125,
+        27,
+        36
+      ],
+      "exploded": [
+        1243,
+        240.5,
+        27,
+        36
+      ],
+      "images": {
+        "red": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "black": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "white": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "gray": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "silver": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "blue": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "olive": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "cream": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "yellow": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "orange": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "lime": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "emerald": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "teal": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "cobalt": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "violet": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "magenta": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "pink": "/demo-bikes/road_bike/rim%20caliper.webp",
+        "brown": "/demo-bikes/road_bike/rim%20caliper.webp"
+      }
+    }
+  ],
+  "details": []
+}

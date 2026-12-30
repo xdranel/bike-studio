@@ -1,0 +1,907 @@
+{
+  "profile_id": "fixie_state_4130_track_visual_reference",
+  "bike_type": "fixie",
+  "style": "track",
+  "label": "Fixie STATE",
+  "canvas": [
+    1480,
+    970
+  ],
+  "whole": {
+    "red": "/demo-bikes/fixie/full%20sepeda%20red.webp",
+    "black": "/demo-bikes/fixie/full%20sepeda%20black.webp",
+    "white": "/demo-bikes/fixie/full%20sepeda%20white.webp",
+    "gray": "/demo-bikes/fixie/full%20sepeda%20gray.webp",
+    "silver": "/demo-bikes/fixie/full%20sepeda%20silver.webp",
+    "blue": "/demo-bikes/fixie/full%20sepeda%20blue.webp",
+    "olive": "/demo-bikes/fixie/full%20sepeda%20olive.webp",
+    "cream": "/demo-bikes/fixie/full%20sepeda%20cream.webp",
+    "yellow": "/demo-bikes/fixie/full%20sepeda%20yellow.webp",
+    "orange": "/demo-bikes/fixie/full%20sepeda%20orange.webp",
+    "lime": "/demo-bikes/fixie/full%20sepeda%20lime.webp",
+    "emerald": "/demo-bikes/fixie/full%20sepeda%20emerald.webp",
+    "teal": "/demo-bikes/fixie/full%20sepeda%20teal.webp",
+    "cobalt": "/demo-bikes/fixie/full%20sepeda%20cobalt.webp",
+    "violet": "/demo-bikes/fixie/full%20sepeda%20violet.webp",
+    "magenta": "/demo-bikes/fixie/full%20sepeda%20magenta.webp",
+    "pink": "/demo-bikes/fixie/full%20sepeda%20pink.webp",
+    "brown": "/demo-bikes/fixie/full%20sepeda%20brown.webp"
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "label": "Rangka STATE",
+      "group": "structure",
+      "category": "frame",
+      "description": "Rangka menghubungkan bagian kemudi, roda belakang, sadel, dan penggerak. Periksa retak di sambungan pipa, kondisi dropout, dan dudukan komponen sebelum menentukan penggantinya. Warna pada gambar menggambarkan pilihan frame di preview.",
+      "anchor": [
+        487.3203125,
+        308.9921875,
+        351,
+        215
+      ],
+      "exploded": [
+        563,
+        345,
+        351,
+        215
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/frame%20red.webp",
+        "black": "/demo-bikes/fixie/frame%20black.webp",
+        "white": "/demo-bikes/fixie/frame%20white.webp",
+        "gray": "/demo-bikes/fixie/frame%20gray.webp",
+        "silver": "/demo-bikes/fixie/frame%20silver.webp",
+        "blue": "/demo-bikes/fixie/frame%20blue.webp",
+        "olive": "/demo-bikes/fixie/frame%20olive.webp",
+        "cream": "/demo-bikes/fixie/frame%20cream.webp",
+        "yellow": "/demo-bikes/fixie/frame%20yellow.webp",
+        "orange": "/demo-bikes/fixie/frame%20orange.webp",
+        "lime": "/demo-bikes/fixie/frame%20lime.webp",
+        "emerald": "/demo-bikes/fixie/frame%20emerald.webp",
+        "teal": "/demo-bikes/fixie/frame%20teal.webp",
+        "cobalt": "/demo-bikes/fixie/frame%20cobalt.webp",
+        "violet": "/demo-bikes/fixie/frame%20violet.webp",
+        "magenta": "/demo-bikes/fixie/frame%20magenta.webp",
+        "pink": "/demo-bikes/fixie/frame%20pink.webp",
+        "brown": "/demo-bikes/fixie/frame%20brown.webp"
+      }
+    },
+    {
+      "id": "fixie_02",
+      "label": "Fork kaku",
+      "group": "cockpit",
+      "category": "fork",
+      "description": "Fork kaku menyangga roda depan dan ikut berputar saat setang digerakkan. Setelah benturan, periksa kelurusan, dudukan as, steerer, dan posisi kaliper. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        1055.6015625,
+        388.2890625,
+        40,
+        157
+      ],
+      "exploded": [
+        933,
+        464.00000000000006,
+        40,
+        157
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/fork.webp",
+        "black": "/demo-bikes/fixie/fork.webp",
+        "white": "/demo-bikes/fixie/fork.webp",
+        "gray": "/demo-bikes/fixie/fork.webp",
+        "silver": "/demo-bikes/fixie/fork.webp",
+        "blue": "/demo-bikes/fixie/fork.webp",
+        "olive": "/demo-bikes/fixie/fork.webp",
+        "cream": "/demo-bikes/fixie/fork.webp",
+        "yellow": "/demo-bikes/fixie/fork.webp",
+        "orange": "/demo-bikes/fixie/fork.webp",
+        "lime": "/demo-bikes/fixie/fork.webp",
+        "emerald": "/demo-bikes/fixie/fork.webp",
+        "teal": "/demo-bikes/fixie/fork.webp",
+        "cobalt": "/demo-bikes/fixie/fork.webp",
+        "violet": "/demo-bikes/fixie/fork.webp",
+        "magenta": "/demo-bikes/fixie/fork.webp",
+        "pink": "/demo-bikes/fixie/fork.webp",
+        "brown": "/demo-bikes/fixie/fork.webp"
+      }
+    },
+    {
+      "id": "fixie_03",
+      "label": "Headset",
+      "group": "cockpit",
+      "category": "headset",
+      "description": "Headset memakai bantalan untuk memutar fork di dalam head tube. Jika kemudi terasa oblak atau berlekuk, cek setelan, kondisi bantalan, dan dimensi dudukan. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        990.2890625,
+        235.0234375,
+        18,
+        23
+      ],
+      "exploded": [
+        995.9593680688879,
+        356.9908236210589,
+        18,
+        23
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/headset.webp",
+        "black": "/demo-bikes/fixie/headset.webp",
+        "white": "/demo-bikes/fixie/headset.webp",
+        "gray": "/demo-bikes/fixie/headset.webp",
+        "silver": "/demo-bikes/fixie/headset.webp",
+        "blue": "/demo-bikes/fixie/headset.webp",
+        "olive": "/demo-bikes/fixie/headset.webp",
+        "cream": "/demo-bikes/fixie/headset.webp",
+        "yellow": "/demo-bikes/fixie/headset.webp",
+        "orange": "/demo-bikes/fixie/headset.webp",
+        "lime": "/demo-bikes/fixie/headset.webp",
+        "emerald": "/demo-bikes/fixie/headset.webp",
+        "teal": "/demo-bikes/fixie/headset.webp",
+        "cobalt": "/demo-bikes/fixie/headset.webp",
+        "violet": "/demo-bikes/fixie/headset.webp",
+        "magenta": "/demo-bikes/fixie/headset.webp",
+        "pink": "/demo-bikes/fixie/headset.webp",
+        "brown": "/demo-bikes/fixie/headset.webp"
+      }
+    },
+    {
+      "id": "fixie_04",
+      "label": "Stem",
+      "group": "cockpit",
+      "category": "stem",
+      "description": "Stem menjepit setang ke steerer dan menentukan jarak kokpit. Jika setang bergeser, periksa kondisi klem serta kecocokan diameter setang dan steerer. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        997.671875,
+        173.5859375,
+        57,
+        21
+      ],
+      "exploded": [
+        1030,
+        474.5,
+        57,
+        21
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/stem.webp",
+        "black": "/demo-bikes/fixie/stem.webp",
+        "white": "/demo-bikes/fixie/stem.webp",
+        "gray": "/demo-bikes/fixie/stem.webp",
+        "silver": "/demo-bikes/fixie/stem.webp",
+        "blue": "/demo-bikes/fixie/stem.webp",
+        "olive": "/demo-bikes/fixie/stem.webp",
+        "cream": "/demo-bikes/fixie/stem.webp",
+        "yellow": "/demo-bikes/fixie/stem.webp",
+        "orange": "/demo-bikes/fixie/stem.webp",
+        "lime": "/demo-bikes/fixie/stem.webp",
+        "emerald": "/demo-bikes/fixie/stem.webp",
+        "teal": "/demo-bikes/fixie/stem.webp",
+        "cobalt": "/demo-bikes/fixie/stem.webp",
+        "violet": "/demo-bikes/fixie/stem.webp",
+        "magenta": "/demo-bikes/fixie/stem.webp",
+        "pink": "/demo-bikes/fixie/stem.webp",
+        "brown": "/demo-bikes/fixie/stem.webp"
+      }
+    },
+    {
+      "id": "fixie_05",
+      "label": "Setang track drop",
+      "group": "cockpit",
+      "category": "track_drop",
+      "description": "Setang track drop memberi posisi genggam rendah dengan lengkungan kompak. Jika posisinya bergeser atau setang rusak akibat benturan, periksa klem dan diameter area pemasangan tuas. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        1088.9609375,
+        219.0234375,
+        60,
+        55
+      ],
+      "exploded": [
+        923,
+        222,
+        60,
+        55
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/track%20drop.webp",
+        "black": "/demo-bikes/fixie/track%20drop.webp",
+        "white": "/demo-bikes/fixie/track%20drop.webp",
+        "gray": "/demo-bikes/fixie/track%20drop.webp",
+        "silver": "/demo-bikes/fixie/track%20drop.webp",
+        "blue": "/demo-bikes/fixie/track%20drop.webp",
+        "olive": "/demo-bikes/fixie/track%20drop.webp",
+        "cream": "/demo-bikes/fixie/track%20drop.webp",
+        "yellow": "/demo-bikes/fixie/track%20drop.webp",
+        "orange": "/demo-bikes/fixie/track%20drop.webp",
+        "lime": "/demo-bikes/fixie/track%20drop.webp",
+        "emerald": "/demo-bikes/fixie/track%20drop.webp",
+        "teal": "/demo-bikes/fixie/track%20drop.webp",
+        "cobalt": "/demo-bikes/fixie/track%20drop.webp",
+        "violet": "/demo-bikes/fixie/track%20drop.webp",
+        "magenta": "/demo-bikes/fixie/track%20drop.webp",
+        "pink": "/demo-bikes/fixie/track%20drop.webp",
+        "brown": "/demo-bikes/fixie/track%20drop.webp"
+      }
+    },
+    {
+      "id": "fixie_06",
+      "label": "Sadel",
+      "group": "contact",
+      "category": "saddle",
+      "description": "Sadel menopang tubuh dan terpasang pada klem di kepala seatpost. Jika sadel bergerak atau berbunyi, periksa rel, baut klem, serta kompatibilitas rel dengan kepala seatpost. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        418.2109375,
+        97.2421875,
+        125,
+        28
+      ],
+      "exploded": [
+        563,
+        147,
+        125,
+        28
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/saddle.webp",
+        "black": "/demo-bikes/fixie/saddle.webp",
+        "white": "/demo-bikes/fixie/saddle.webp",
+        "gray": "/demo-bikes/fixie/saddle.webp",
+        "silver": "/demo-bikes/fixie/saddle.webp",
+        "blue": "/demo-bikes/fixie/saddle.webp",
+        "olive": "/demo-bikes/fixie/saddle.webp",
+        "cream": "/demo-bikes/fixie/saddle.webp",
+        "yellow": "/demo-bikes/fixie/saddle.webp",
+        "orange": "/demo-bikes/fixie/saddle.webp",
+        "lime": "/demo-bikes/fixie/saddle.webp",
+        "emerald": "/demo-bikes/fixie/saddle.webp",
+        "teal": "/demo-bikes/fixie/saddle.webp",
+        "cobalt": "/demo-bikes/fixie/saddle.webp",
+        "violet": "/demo-bikes/fixie/saddle.webp",
+        "magenta": "/demo-bikes/fixie/saddle.webp",
+        "pink": "/demo-bikes/fixie/saddle.webp",
+        "brown": "/demo-bikes/fixie/saddle.webp"
+      }
+    },
+    {
+      "id": "fixie_07",
+      "label": "Seatpost",
+      "group": "contact",
+      "category": "seatpost",
+      "description": "Seatpost mengatur tinggi sadel dengan masuk ke dalam seat tube. Jika tiang turun sendiri, cek diameter, batas masuk minimum, dan kondisi klem. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        497.3671875,
+        161.7578125,
+        43,
+        62
+      ],
+      "exploded": [
+        623.5,
+        232.5,
+        43,
+        62
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/seatpost.webp",
+        "black": "/demo-bikes/fixie/seatpost.webp",
+        "white": "/demo-bikes/fixie/seatpost.webp",
+        "gray": "/demo-bikes/fixie/seatpost.webp",
+        "silver": "/demo-bikes/fixie/seatpost.webp",
+        "blue": "/demo-bikes/fixie/seatpost.webp",
+        "olive": "/demo-bikes/fixie/seatpost.webp",
+        "cream": "/demo-bikes/fixie/seatpost.webp",
+        "yellow": "/demo-bikes/fixie/seatpost.webp",
+        "orange": "/demo-bikes/fixie/seatpost.webp",
+        "lime": "/demo-bikes/fixie/seatpost.webp",
+        "emerald": "/demo-bikes/fixie/seatpost.webp",
+        "teal": "/demo-bikes/fixie/seatpost.webp",
+        "cobalt": "/demo-bikes/fixie/seatpost.webp",
+        "violet": "/demo-bikes/fixie/seatpost.webp",
+        "magenta": "/demo-bikes/fixie/seatpost.webp",
+        "pink": "/demo-bikes/fixie/seatpost.webp",
+        "brown": "/demo-bikes/fixie/seatpost.webp"
+      }
+    },
+    {
+      "id": "fixie_08",
+      "label": "Roda depan",
+      "group": "wheels",
+      "category": "front_wheel",
+      "description": "Rakitan roda depan mencakup pelek, hub, dan struktur penyangganya. Jika roda terasa oleng atau kasar, periksa pelek, bantalan hub, dan pengikat as depan. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        1005.8671875,
+        497.515625,
+        247,
+        249
+      ],
+      "exploded": [
+        1127,
+        372,
+        247,
+        249
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/front%20wheel.webp",
+        "black": "/demo-bikes/fixie/front%20wheel.webp",
+        "white": "/demo-bikes/fixie/front%20wheel.webp",
+        "gray": "/demo-bikes/fixie/front%20wheel.webp",
+        "silver": "/demo-bikes/fixie/front%20wheel.webp",
+        "blue": "/demo-bikes/fixie/front%20wheel.webp",
+        "olive": "/demo-bikes/fixie/front%20wheel.webp",
+        "cream": "/demo-bikes/fixie/front%20wheel.webp",
+        "yellow": "/demo-bikes/fixie/front%20wheel.webp",
+        "orange": "/demo-bikes/fixie/front%20wheel.webp",
+        "lime": "/demo-bikes/fixie/front%20wheel.webp",
+        "emerald": "/demo-bikes/fixie/front%20wheel.webp",
+        "teal": "/demo-bikes/fixie/front%20wheel.webp",
+        "cobalt": "/demo-bikes/fixie/front%20wheel.webp",
+        "violet": "/demo-bikes/fixie/front%20wheel.webp",
+        "magenta": "/demo-bikes/fixie/front%20wheel.webp",
+        "pink": "/demo-bikes/fixie/front%20wheel.webp",
+        "brown": "/demo-bikes/fixie/front%20wheel.webp"
+      }
+    },
+    {
+      "id": "fixie_09",
+      "label": "Roda belakang",
+      "group": "wheels",
+      "category": "rear_wheel",
+      "description": "Rakitan roda belakang membawa gaya dari penggerak melalui hub ke ban. Periksa bantalan, posisi as, dan antarmuka sproket atau kaset sebelum memilih roda pengganti. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        225.3984375,
+        496.28125,
+        247,
+        248
+      ],
+      "exploded": [
+        101,
+        372,
+        247,
+        248
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/rear%20wheel.webp",
+        "black": "/demo-bikes/fixie/rear%20wheel.webp",
+        "white": "/demo-bikes/fixie/rear%20wheel.webp",
+        "gray": "/demo-bikes/fixie/rear%20wheel.webp",
+        "silver": "/demo-bikes/fixie/rear%20wheel.webp",
+        "blue": "/demo-bikes/fixie/rear%20wheel.webp",
+        "olive": "/demo-bikes/fixie/rear%20wheel.webp",
+        "cream": "/demo-bikes/fixie/rear%20wheel.webp",
+        "yellow": "/demo-bikes/fixie/rear%20wheel.webp",
+        "orange": "/demo-bikes/fixie/rear%20wheel.webp",
+        "lime": "/demo-bikes/fixie/rear%20wheel.webp",
+        "emerald": "/demo-bikes/fixie/rear%20wheel.webp",
+        "teal": "/demo-bikes/fixie/rear%20wheel.webp",
+        "cobalt": "/demo-bikes/fixie/rear%20wheel.webp",
+        "violet": "/demo-bikes/fixie/rear%20wheel.webp",
+        "magenta": "/demo-bikes/fixie/rear%20wheel.webp",
+        "pink": "/demo-bikes/fixie/rear%20wheel.webp",
+        "brown": "/demo-bikes/fixie/rear%20wheel.webp"
+      }
+    },
+    {
+      "id": "fixie_10",
+      "label": "Ban depan",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban membentuk bidang kontak dengan jalan dan bertumpu pada pelek. Saat tekanan cepat turun atau ban bergesekan, cek dinding ban, kode ukuran, dan ruang bebas pada rangka serta fork. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        996.8671875,
+        488.515625,
+        265,
+        267
+      ],
+      "exploded": [
+        1118,
+        662,
+        265,
+        267
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/tire.webp",
+        "black": "/demo-bikes/fixie/tire.webp",
+        "white": "/demo-bikes/fixie/tire.webp",
+        "gray": "/demo-bikes/fixie/tire.webp",
+        "silver": "/demo-bikes/fixie/tire.webp",
+        "blue": "/demo-bikes/fixie/tire.webp",
+        "olive": "/demo-bikes/fixie/tire.webp",
+        "cream": "/demo-bikes/fixie/tire.webp",
+        "yellow": "/demo-bikes/fixie/tire.webp",
+        "orange": "/demo-bikes/fixie/tire.webp",
+        "lime": "/demo-bikes/fixie/tire.webp",
+        "emerald": "/demo-bikes/fixie/tire.webp",
+        "teal": "/demo-bikes/fixie/tire.webp",
+        "cobalt": "/demo-bikes/fixie/tire.webp",
+        "violet": "/demo-bikes/fixie/tire.webp",
+        "magenta": "/demo-bikes/fixie/tire.webp",
+        "pink": "/demo-bikes/fixie/tire.webp",
+        "brown": "/demo-bikes/fixie/tire.webp"
+      }
+    },
+    {
+      "id": "fixie_11",
+      "label": "Ban belakang",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban membentuk bidang kontak dengan jalan dan bertumpu pada pelek. Saat tekanan cepat turun atau ban bergesekan, cek dinding ban, kode ukuran, dan ruang bebas pada rangka serta fork. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        214.8984375,
+        485.78125,
+        268,
+        269
+      ],
+      "exploded": [
+        90,
+        661,
+        268,
+        269
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/tire.webp",
+        "black": "/demo-bikes/fixie/tire.webp",
+        "white": "/demo-bikes/fixie/tire.webp",
+        "gray": "/demo-bikes/fixie/tire.webp",
+        "silver": "/demo-bikes/fixie/tire.webp",
+        "blue": "/demo-bikes/fixie/tire.webp",
+        "olive": "/demo-bikes/fixie/tire.webp",
+        "cream": "/demo-bikes/fixie/tire.webp",
+        "yellow": "/demo-bikes/fixie/tire.webp",
+        "orange": "/demo-bikes/fixie/tire.webp",
+        "lime": "/demo-bikes/fixie/tire.webp",
+        "emerald": "/demo-bikes/fixie/tire.webp",
+        "teal": "/demo-bikes/fixie/tire.webp",
+        "cobalt": "/demo-bikes/fixie/tire.webp",
+        "violet": "/demo-bikes/fixie/tire.webp",
+        "magenta": "/demo-bikes/fixie/tire.webp",
+        "pink": "/demo-bikes/fixie/tire.webp",
+        "brown": "/demo-bikes/fixie/tire.webp"
+      }
+    },
+    {
+      "id": "fixie_12",
+      "label": "Bottom bracket",
+      "group": "transmission",
+      "category": "bottom_bracket",
+      "description": "Bottom bracket menyangga poros crank agar dapat berputar di rangka. Jika kayuhan kasar atau oblak, periksa bantalan dan kecocokan shell dengan jenis poros crank. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        671.265625,
+        677.984375,
+        23,
+        6
+      ],
+      "exploded": [
+        551.5,
+        659,
+        23,
+        6
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "black": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "white": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "gray": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "silver": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "blue": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "olive": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "cream": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "yellow": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "orange": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "lime": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "emerald": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "teal": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "cobalt": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "violet": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "magenta": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "pink": "/demo-bikes/fixie/bottom%20bracket.webp",
+        "brown": "/demo-bikes/fixie/bottom%20bracket.webp"
+      }
+    },
+    {
+      "id": "fixie_13",
+      "label": "Lengan crank",
+      "group": "transmission",
+      "category": "crank_arms",
+      "description": "Lengan crank mengubah dorongan kaki pada pedal menjadi putaran poros. Jika timbul bunyi saat dibebani, periksa sambungan lengan, ulir pedal, dan antarmuka poros. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        698.203125,
+        659.8203125,
+        94,
+        51
+      ],
+      "exploded": [
+        839,
+        688.19418214632,
+        94,
+        51
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/crank%20arms.webp",
+        "black": "/demo-bikes/fixie/crank%20arms.webp",
+        "white": "/demo-bikes/fixie/crank%20arms.webp",
+        "gray": "/demo-bikes/fixie/crank%20arms.webp",
+        "silver": "/demo-bikes/fixie/crank%20arms.webp",
+        "blue": "/demo-bikes/fixie/crank%20arms.webp",
+        "olive": "/demo-bikes/fixie/crank%20arms.webp",
+        "cream": "/demo-bikes/fixie/crank%20arms.webp",
+        "yellow": "/demo-bikes/fixie/crank%20arms.webp",
+        "orange": "/demo-bikes/fixie/crank%20arms.webp",
+        "lime": "/demo-bikes/fixie/crank%20arms.webp",
+        "emerald": "/demo-bikes/fixie/crank%20arms.webp",
+        "teal": "/demo-bikes/fixie/crank%20arms.webp",
+        "cobalt": "/demo-bikes/fixie/crank%20arms.webp",
+        "violet": "/demo-bikes/fixie/crank%20arms.webp",
+        "magenta": "/demo-bikes/fixie/crank%20arms.webp",
+        "pink": "/demo-bikes/fixie/crank%20arms.webp",
+        "brown": "/demo-bikes/fixie/crank%20arms.webp"
+      }
+    },
+    {
+      "id": "fixie_14",
+      "label": "Chainring 46T",
+      "group": "transmission",
+      "category": "chainring",
+      "description": "Chainring tunggal Fixie menarik rantai menuju sproket belakang. Jika rantai sering lepas, periksa gigi, garis rantai, serta kecocokan lebar rantai dan pola baut. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        641.796875,
+        631.34375,
+        75,
+        75
+      ],
+      "exploded": [
+        701,
+        621,
+        75,
+        75
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/chainring.webp",
+        "black": "/demo-bikes/fixie/chainring.webp",
+        "white": "/demo-bikes/fixie/chainring.webp",
+        "gray": "/demo-bikes/fixie/chainring.webp",
+        "silver": "/demo-bikes/fixie/chainring.webp",
+        "blue": "/demo-bikes/fixie/chainring.webp",
+        "olive": "/demo-bikes/fixie/chainring.webp",
+        "cream": "/demo-bikes/fixie/chainring.webp",
+        "yellow": "/demo-bikes/fixie/chainring.webp",
+        "orange": "/demo-bikes/fixie/chainring.webp",
+        "lime": "/demo-bikes/fixie/chainring.webp",
+        "emerald": "/demo-bikes/fixie/chainring.webp",
+        "teal": "/demo-bikes/fixie/chainring.webp",
+        "cobalt": "/demo-bikes/fixie/chainring.webp",
+        "violet": "/demo-bikes/fixie/chainring.webp",
+        "magenta": "/demo-bikes/fixie/chainring.webp",
+        "pink": "/demo-bikes/fixie/chainring.webp",
+        "brown": "/demo-bikes/fixie/chainring.webp"
+      }
+    },
+    {
+      "id": "fixie_15",
+      "label": "Rantai",
+      "group": "transmission",
+      "category": "chain",
+      "description": "Rantai meneruskan putaran dari chainring depan ke gear belakang. Bengkel memeriksa pemanjangan, mata yang kaku, serta lebar dan panjang rantai sebelum mengganti. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        410.9609375,
+        635.8046875,
+        195,
+        47
+      ],
+      "exploded": [
+        603.5,
+        772,
+        195,
+        47
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/chain.webp",
+        "black": "/demo-bikes/fixie/chain.webp",
+        "white": "/demo-bikes/fixie/chain.webp",
+        "gray": "/demo-bikes/fixie/chain.webp",
+        "silver": "/demo-bikes/fixie/chain.webp",
+        "blue": "/demo-bikes/fixie/chain.webp",
+        "olive": "/demo-bikes/fixie/chain.webp",
+        "cream": "/demo-bikes/fixie/chain.webp",
+        "yellow": "/demo-bikes/fixie/chain.webp",
+        "orange": "/demo-bikes/fixie/chain.webp",
+        "lime": "/demo-bikes/fixie/chain.webp",
+        "emerald": "/demo-bikes/fixie/chain.webp",
+        "teal": "/demo-bikes/fixie/chain.webp",
+        "cobalt": "/demo-bikes/fixie/chain.webp",
+        "violet": "/demo-bikes/fixie/chain.webp",
+        "magenta": "/demo-bikes/fixie/chain.webp",
+        "pink": "/demo-bikes/fixie/chain.webp",
+        "brown": "/demo-bikes/fixie/chain.webp"
+      }
+    },
+    {
+      "id": "fixie_16",
+      "label": "Sproket fixed 16T",
+      "group": "transmission",
+      "category": "fixed_cog",
+      "description": "Sproket fixed adalah satu roda gigi belakang yang terkunci ke hub. Periksa profil gigi, jenis ulir, lebar rantai, dan garis rantai sebelum menggantinya. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        333.03125,
+        603.1796875,
+        30,
+        29
+      ],
+      "exploded": [
+        420,
+        591,
+        30,
+        29
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/fixed%20cog.webp",
+        "black": "/demo-bikes/fixie/fixed%20cog.webp",
+        "white": "/demo-bikes/fixie/fixed%20cog.webp",
+        "gray": "/demo-bikes/fixie/fixed%20cog.webp",
+        "silver": "/demo-bikes/fixie/fixed%20cog.webp",
+        "blue": "/demo-bikes/fixie/fixed%20cog.webp",
+        "olive": "/demo-bikes/fixie/fixed%20cog.webp",
+        "cream": "/demo-bikes/fixie/fixed%20cog.webp",
+        "yellow": "/demo-bikes/fixie/fixed%20cog.webp",
+        "orange": "/demo-bikes/fixie/fixed%20cog.webp",
+        "lime": "/demo-bikes/fixie/fixed%20cog.webp",
+        "emerald": "/demo-bikes/fixie/fixed%20cog.webp",
+        "teal": "/demo-bikes/fixie/fixed%20cog.webp",
+        "cobalt": "/demo-bikes/fixie/fixed%20cog.webp",
+        "violet": "/demo-bikes/fixie/fixed%20cog.webp",
+        "magenta": "/demo-bikes/fixie/fixed%20cog.webp",
+        "pink": "/demo-bikes/fixie/fixed%20cog.webp",
+        "brown": "/demo-bikes/fixie/fixed%20cog.webp"
+      }
+    },
+    {
+      "id": "fixie_17",
+      "label": "Lockring",
+      "group": "transmission",
+      "category": "lockring",
+      "description": "Lockring Fixie mengunci sproket pada hub saat gaya kayuhan berbalik. Periksa dudukan dan kondisi ulir lockring bersama sproket serta hub bila terlihat longgar. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        337.6640625,
+        610.1796875,
+        19,
+        15
+      ],
+      "exploded": [
+        434.5,
+        739.19418214632,
+        19,
+        15
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/lockring.webp",
+        "black": "/demo-bikes/fixie/lockring.webp",
+        "white": "/demo-bikes/fixie/lockring.webp",
+        "gray": "/demo-bikes/fixie/lockring.webp",
+        "silver": "/demo-bikes/fixie/lockring.webp",
+        "blue": "/demo-bikes/fixie/lockring.webp",
+        "olive": "/demo-bikes/fixie/lockring.webp",
+        "cream": "/demo-bikes/fixie/lockring.webp",
+        "yellow": "/demo-bikes/fixie/lockring.webp",
+        "orange": "/demo-bikes/fixie/lockring.webp",
+        "lime": "/demo-bikes/fixie/lockring.webp",
+        "emerald": "/demo-bikes/fixie/lockring.webp",
+        "teal": "/demo-bikes/fixie/lockring.webp",
+        "cobalt": "/demo-bikes/fixie/lockring.webp",
+        "violet": "/demo-bikes/fixie/lockring.webp",
+        "magenta": "/demo-bikes/fixie/lockring.webp",
+        "pink": "/demo-bikes/fixie/lockring.webp",
+        "brown": "/demo-bikes/fixie/lockring.webp"
+      }
+    },
+    {
+      "id": "fixie_18",
+      "label": "Tuas rem",
+      "group": "brakes",
+      "category": "brake_lever",
+      "description": "Tuas rem menarik kabel untuk menggerakkan kaliper rem pelek. Jika tuas terasa berat atau terlalu dalam saat ditarik, periksa kabel, kampas, dan kesesuaian tarikan tuas. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        1082.8515625,
+        201.234375,
+        41,
+        16
+      ],
+      "exploded": [
+        1087,
+        195,
+        41,
+        16
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/brake%20lever.webp",
+        "black": "/demo-bikes/fixie/brake%20lever.webp",
+        "white": "/demo-bikes/fixie/brake%20lever.webp",
+        "gray": "/demo-bikes/fixie/brake%20lever.webp",
+        "silver": "/demo-bikes/fixie/brake%20lever.webp",
+        "blue": "/demo-bikes/fixie/brake%20lever.webp",
+        "olive": "/demo-bikes/fixie/brake%20lever.webp",
+        "cream": "/demo-bikes/fixie/brake%20lever.webp",
+        "yellow": "/demo-bikes/fixie/brake%20lever.webp",
+        "orange": "/demo-bikes/fixie/brake%20lever.webp",
+        "lime": "/demo-bikes/fixie/brake%20lever.webp",
+        "emerald": "/demo-bikes/fixie/brake%20lever.webp",
+        "teal": "/demo-bikes/fixie/brake%20lever.webp",
+        "cobalt": "/demo-bikes/fixie/brake%20lever.webp",
+        "violet": "/demo-bikes/fixie/brake%20lever.webp",
+        "magenta": "/demo-bikes/fixie/brake%20lever.webp",
+        "pink": "/demo-bikes/fixie/brake%20lever.webp",
+        "brown": "/demo-bikes/fixie/brake%20lever.webp"
+      }
+    },
+    {
+      "id": "fixie_19",
+      "label": "Kaliper belakang",
+      "group": "brakes",
+      "category": "rim_caliper",
+      "description": "Kaliper menekan kampas ke bidang rem pada sisi pelek. Jika salah satu kampas menggesek terus, periksa pemusatan kaliper, jangkauan kampas, dan panjang baut pemasangan. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        437.7265625,
+        382.4140625,
+        27,
+        30
+      ],
+      "exploded": [
+        463.5,
+        470,
+        27,
+        30
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/rim%20caliper.webp",
+        "black": "/demo-bikes/fixie/rim%20caliper.webp",
+        "white": "/demo-bikes/fixie/rim%20caliper.webp",
+        "gray": "/demo-bikes/fixie/rim%20caliper.webp",
+        "silver": "/demo-bikes/fixie/rim%20caliper.webp",
+        "blue": "/demo-bikes/fixie/rim%20caliper.webp",
+        "olive": "/demo-bikes/fixie/rim%20caliper.webp",
+        "cream": "/demo-bikes/fixie/rim%20caliper.webp",
+        "yellow": "/demo-bikes/fixie/rim%20caliper.webp",
+        "orange": "/demo-bikes/fixie/rim%20caliper.webp",
+        "lime": "/demo-bikes/fixie/rim%20caliper.webp",
+        "emerald": "/demo-bikes/fixie/rim%20caliper.webp",
+        "teal": "/demo-bikes/fixie/rim%20caliper.webp",
+        "cobalt": "/demo-bikes/fixie/rim%20caliper.webp",
+        "violet": "/demo-bikes/fixie/rim%20caliper.webp",
+        "magenta": "/demo-bikes/fixie/rim%20caliper.webp",
+        "pink": "/demo-bikes/fixie/rim%20caliper.webp",
+        "brown": "/demo-bikes/fixie/rim%20caliper.webp"
+      }
+    },
+    {
+      "id": "fixie_20",
+      "label": "Kaliper depan",
+      "group": "brakes",
+      "category": "rim_caliper",
+      "description": "Kaliper menekan kampas ke bidang rem pada sisi pelek. Jika salah satu kampas menggesek terus, periksa pemusatan kaliper, jangkauan kampas, dan panjang baut pemasangan. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        1054.6328125,
+        352.765625,
+        35,
+        39
+      ],
+      "exploded": [
+        1120,
+        299,
+        35,
+        39
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/rim%20caliper.webp",
+        "black": "/demo-bikes/fixie/rim%20caliper.webp",
+        "white": "/demo-bikes/fixie/rim%20caliper.webp",
+        "gray": "/demo-bikes/fixie/rim%20caliper.webp",
+        "silver": "/demo-bikes/fixie/rim%20caliper.webp",
+        "blue": "/demo-bikes/fixie/rim%20caliper.webp",
+        "olive": "/demo-bikes/fixie/rim%20caliper.webp",
+        "cream": "/demo-bikes/fixie/rim%20caliper.webp",
+        "yellow": "/demo-bikes/fixie/rim%20caliper.webp",
+        "orange": "/demo-bikes/fixie/rim%20caliper.webp",
+        "lime": "/demo-bikes/fixie/rim%20caliper.webp",
+        "emerald": "/demo-bikes/fixie/rim%20caliper.webp",
+        "teal": "/demo-bikes/fixie/rim%20caliper.webp",
+        "cobalt": "/demo-bikes/fixie/rim%20caliper.webp",
+        "violet": "/demo-bikes/fixie/rim%20caliper.webp",
+        "magenta": "/demo-bikes/fixie/rim%20caliper.webp",
+        "pink": "/demo-bikes/fixie/rim%20caliper.webp",
+        "brown": "/demo-bikes/fixie/rim%20caliper.webp"
+      }
+    },
+    {
+      "id": "fixie_21",
+      "label": "Pedal platform",
+      "group": "transmission",
+      "category": "pedal",
+      "description": "Pedal platform memberi pijakan kaki pada ujung lengan crank. Jika pedal terasa seret atau oblak, periksa bearing, ulir, serta sisi kiri atau kanan sebelum menggantinya. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        808.2890625,
+        680.0546875,
+        49,
+        14
+      ],
+      "exploded": [
+        859,
+        810,
+        49,
+        14
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/pedal.webp",
+        "black": "/demo-bikes/fixie/pedal.webp",
+        "white": "/demo-bikes/fixie/pedal.webp",
+        "gray": "/demo-bikes/fixie/pedal.webp",
+        "silver": "/demo-bikes/fixie/pedal.webp",
+        "blue": "/demo-bikes/fixie/pedal.webp",
+        "olive": "/demo-bikes/fixie/pedal.webp",
+        "cream": "/demo-bikes/fixie/pedal.webp",
+        "yellow": "/demo-bikes/fixie/pedal.webp",
+        "orange": "/demo-bikes/fixie/pedal.webp",
+        "lime": "/demo-bikes/fixie/pedal.webp",
+        "emerald": "/demo-bikes/fixie/pedal.webp",
+        "teal": "/demo-bikes/fixie/pedal.webp",
+        "cobalt": "/demo-bikes/fixie/pedal.webp",
+        "violet": "/demo-bikes/fixie/pedal.webp",
+        "magenta": "/demo-bikes/fixie/pedal.webp",
+        "pink": "/demo-bikes/fixie/pedal.webp",
+        "brown": "/demo-bikes/fixie/pedal.webp"
+      }
+    },
+    {
+      "id": "fixie_22",
+      "label": "Klem seatpost",
+      "group": "contact",
+      "category": "seat_clamp",
+      "description": "Klem seatpost menjepit bagian atas seat tube agar tiang sadel tetap pada tempatnya. Jika klem tidak mengunci, cek kondisi baut dan cocokkan diameternya dengan bagian luar seat tube. Gambar menampilkan komponen ini dalam profil visual Fixie.",
+      "anchor": [
+        516.671875,
+        251.828125,
+        20,
+        5
+      ],
+      "exploded": [
+        512.5818351277217,
+        356.9908236210589,
+        20,
+        5
+      ],
+      "images": {
+        "red": "/demo-bikes/fixie/seat%20clamp.webp",
+        "black": "/demo-bikes/fixie/seat%20clamp.webp",
+        "white": "/demo-bikes/fixie/seat%20clamp.webp",
+        "gray": "/demo-bikes/fixie/seat%20clamp.webp",
+        "silver": "/demo-bikes/fixie/seat%20clamp.webp",
+        "blue": "/demo-bikes/fixie/seat%20clamp.webp",
+        "olive": "/demo-bikes/fixie/seat%20clamp.webp",
+        "cream": "/demo-bikes/fixie/seat%20clamp.webp",
+        "yellow": "/demo-bikes/fixie/seat%20clamp.webp",
+        "orange": "/demo-bikes/fixie/seat%20clamp.webp",
+        "lime": "/demo-bikes/fixie/seat%20clamp.webp",
+        "emerald": "/demo-bikes/fixie/seat%20clamp.webp",
+        "teal": "/demo-bikes/fixie/seat%20clamp.webp",
+        "cobalt": "/demo-bikes/fixie/seat%20clamp.webp",
+        "violet": "/demo-bikes/fixie/seat%20clamp.webp",
+        "magenta": "/demo-bikes/fixie/seat%20clamp.webp",
+        "pink": "/demo-bikes/fixie/seat%20clamp.webp",
+        "brown": "/demo-bikes/fixie/seat%20clamp.webp"
+      }
+    }
+  ],
+  "details": [
+    {
+      "label": "Mur as roda",
+      "image": "/demo-bikes/fixie/axle%20nut.webp",
+      "description": "Mur as menahan roda Fixie pada dropout fork atau rangka. Jika roda bergeser, periksa kondisi mur, ring, dan kecocokan ulir as. Ujung as depan dan belakang, di luar dropout."
+    },
+    {
+      "label": "Baut dan mur chainring",
+      "image": "/demo-bikes/fixie/chainring%20bolt.webp",
+      "description": "Baut dan mur chainring menjaga ring tetap terpasang pada spider crank. Jika muncul bunyi saat dikayuh, periksa kekencangan dan panjang baut terhadap ketebalan ring serta spider. Sambungan chainring ke spider crank."
+    },
+    {
+      "label": "Kampas rem pelek",
+      "image": "/demo-bikes/fixie/brake%20pad.webp",
+      "description": "Kampas rem pelek menghasilkan gesekan saat kaliper menjepit pelek. Periksa ketebalan kampas, kondisi holder, dan kesesuaian bahan kampas dengan pelek. Sepasang pada masing-masing kaliper, menghadap sisi pelek."
+    }
+  ]
+}

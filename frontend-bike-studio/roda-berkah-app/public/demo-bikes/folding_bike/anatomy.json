@@ -1,0 +1,1047 @@
+{
+  "profile_id": "folding_bike_brompton_c_line_explore_6_reference",
+  "bike_type": "folding_bike",
+  "style": "lipat",
+  "label": "Folding Bike",
+  "canvas": [
+    1480,
+    1000
+  ],
+  "whole": {
+    "red": "/demo-bikes/folding_bike/full%20sepeda%20red.webp",
+    "black": "/demo-bikes/folding_bike/full%20sepeda%20black.webp",
+    "white": "/demo-bikes/folding_bike/full%20sepeda%20white.webp",
+    "gray": "/demo-bikes/folding_bike/full%20sepeda%20gray.webp",
+    "silver": "/demo-bikes/folding_bike/full%20sepeda%20silver.webp",
+    "blue": "/demo-bikes/folding_bike/full%20sepeda%20blue.webp",
+    "olive": "/demo-bikes/folding_bike/full%20sepeda%20olive.webp",
+    "cream": "/demo-bikes/folding_bike/full%20sepeda%20cream.webp",
+    "yellow": "/demo-bikes/folding_bike/full%20sepeda%20yellow.webp",
+    "orange": "/demo-bikes/folding_bike/full%20sepeda%20orange.webp",
+    "lime": "/demo-bikes/folding_bike/full%20sepeda%20lime.webp",
+    "emerald": "/demo-bikes/folding_bike/full%20sepeda%20emerald.webp",
+    "teal": "/demo-bikes/folding_bike/full%20sepeda%20teal.webp",
+    "cobalt": "/demo-bikes/folding_bike/full%20sepeda%20cobalt.webp",
+    "violet": "/demo-bikes/folding_bike/full%20sepeda%20violet.webp",
+    "magenta": "/demo-bikes/folding_bike/full%20sepeda%20magenta.webp",
+    "pink": "/demo-bikes/folding_bike/full%20sepeda%20pink.webp",
+    "brown": "/demo-bikes/folding_bike/full%20sepeda%20brown.webp"
+  },
+  "nodes": [
+    {
+      "id": "frame",
+      "label": "Rangka utama",
+      "group": "structure",
+      "category": "frame",
+      "description": "Pipa utama melengkung menghubungkan sambungan setang, dudukan sadel dan dudukan crank. Engsel di dekat bagian depan pipa memungkinkan roda depan dipindah ke sisi roda belakang. Bengkel memeriksa apakah sambungan lipat menutup rapat, area sekitar engsel bebas retak, dan pengunci bekerja stabil. Bila ada kelonggaran atau bekas benturan, kondisi sambungan diperiksa sebelum rangka dipakai lagi.",
+      "anchor": [
+        544.84375,
+        487.5390625,
+        425,
+        155
+      ],
+      "exploded": [
+        528,
+        398,
+        425,
+        155
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/frame%20red.webp",
+        "black": "/demo-bikes/folding_bike/frame%20black.webp",
+        "white": "/demo-bikes/folding_bike/frame%20white.webp",
+        "gray": "/demo-bikes/folding_bike/frame%20gray.webp",
+        "silver": "/demo-bikes/folding_bike/frame%20silver.webp",
+        "blue": "/demo-bikes/folding_bike/frame%20blue.webp",
+        "olive": "/demo-bikes/folding_bike/frame%20olive.webp",
+        "cream": "/demo-bikes/folding_bike/frame%20cream.webp",
+        "yellow": "/demo-bikes/folding_bike/frame%20yellow.webp",
+        "orange": "/demo-bikes/folding_bike/frame%20orange.webp",
+        "lime": "/demo-bikes/folding_bike/frame%20lime.webp",
+        "emerald": "/demo-bikes/folding_bike/frame%20emerald.webp",
+        "teal": "/demo-bikes/folding_bike/frame%20teal.webp",
+        "cobalt": "/demo-bikes/folding_bike/frame%20cobalt.webp",
+        "violet": "/demo-bikes/folding_bike/frame%20violet.webp",
+        "magenta": "/demo-bikes/folding_bike/frame%20magenta.webp",
+        "pink": "/demo-bikes/folding_bike/frame%20pink.webp",
+        "brown": "/demo-bikes/folding_bike/frame%20brown.webp"
+      }
+    },
+    {
+      "id": "folding_02",
+      "label": "Segitiga belakang",
+      "group": "folding",
+      "category": "rear_triangle",
+      "description": "Rangka belakang baja menyangga roda dan berputar pada pivot di dekat bottom bracket agar roda bisa dilipat ke bawah. Dropout juga menahan rakitan drivetrain 6-speed. Jika roda belakang terasa bergoyang atau pelipatan seret, bengkel memeriksa kelonggaran pada pivot, kondisi bushing, serta pengunci. Dudukan hub juga diperiksa bila roda berubah posisi.",
+      "anchor": [
+        372.03125,
+        579.0546875,
+        174,
+        135
+      ],
+      "exploded": [
+        347,
+        515,
+        174,
+        135
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/rear%20triangle%20red.webp",
+        "black": "/demo-bikes/folding_bike/rear%20triangle%20black.webp",
+        "white": "/demo-bikes/folding_bike/rear%20triangle%20white.webp",
+        "gray": "/demo-bikes/folding_bike/rear%20triangle%20gray.webp",
+        "silver": "/demo-bikes/folding_bike/rear%20triangle%20silver.webp",
+        "blue": "/demo-bikes/folding_bike/rear%20triangle%20blue.webp",
+        "olive": "/demo-bikes/folding_bike/rear%20triangle%20olive.webp",
+        "cream": "/demo-bikes/folding_bike/rear%20triangle%20cream.webp",
+        "yellow": "/demo-bikes/folding_bike/rear%20triangle%20yellow.webp",
+        "orange": "/demo-bikes/folding_bike/rear%20triangle%20orange.webp",
+        "lime": "/demo-bikes/folding_bike/rear%20triangle%20lime.webp",
+        "emerald": "/demo-bikes/folding_bike/rear%20triangle%20emerald.webp",
+        "teal": "/demo-bikes/folding_bike/rear%20triangle%20teal.webp",
+        "cobalt": "/demo-bikes/folding_bike/rear%20triangle%20cobalt.webp",
+        "violet": "/demo-bikes/folding_bike/rear%20triangle%20violet.webp",
+        "magenta": "/demo-bikes/folding_bike/rear%20triangle%20magenta.webp",
+        "pink": "/demo-bikes/folding_bike/rear%20triangle%20pink.webp",
+        "brown": "/demo-bikes/folding_bike/rear%20triangle%20brown.webp"
+      }
+    },
+    {
+      "id": "folding_03",
+      "label": "Fork depan",
+      "group": "cockpit",
+      "category": "fork",
+      "description": "Fork baja tanpa suspensi menghubungkan hub depan dan sistem kemudi. Bagian crown menahan kaliper rem pelek dan area dropout menjadi dudukan pengait lipatan. Setelah benturan, perubahan jarak roda, kemudi yang menarik ke satu sisi, atau bekas retak di area crown menjadi alasan pemeriksaan. Bengkel mencocokkan dudukan rem dan pengait saat memilih fork pengganti.",
+      "anchor": [
+        1035.8671875,
+        578.7578125,
+        76,
+        146
+      ],
+      "exploded": [
+        953,
+        500,
+        76,
+        146
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/fork%20red.webp",
+        "black": "/demo-bikes/folding_bike/fork%20black.webp",
+        "white": "/demo-bikes/folding_bike/fork%20white.webp",
+        "gray": "/demo-bikes/folding_bike/fork%20gray.webp",
+        "silver": "/demo-bikes/folding_bike/fork%20silver.webp",
+        "blue": "/demo-bikes/folding_bike/fork%20blue.webp",
+        "olive": "/demo-bikes/folding_bike/fork%20olive.webp",
+        "cream": "/demo-bikes/folding_bike/fork%20cream.webp",
+        "yellow": "/demo-bikes/folding_bike/fork%20yellow.webp",
+        "orange": "/demo-bikes/folding_bike/fork%20orange.webp",
+        "lime": "/demo-bikes/folding_bike/fork%20lime.webp",
+        "emerald": "/demo-bikes/folding_bike/fork%20emerald.webp",
+        "teal": "/demo-bikes/folding_bike/fork%20teal.webp",
+        "cobalt": "/demo-bikes/folding_bike/fork%20cobalt.webp",
+        "violet": "/demo-bikes/folding_bike/fork%20violet.webp",
+        "magenta": "/demo-bikes/folding_bike/fork%20magenta.webp",
+        "pink": "/demo-bikes/folding_bike/fork%20pink.webp",
+        "brown": "/demo-bikes/folding_bike/fork%20brown.webp"
+      }
+    },
+    {
+      "id": "folding_04",
+      "label": "Tiang setang lipat",
+      "group": "folding",
+      "category": "steering_mast",
+      "description": "Tiang setang yang panjang menghubungkan setang dengan steerer. Engsel di pangkalnya membuat batang dapat direbahkan ke sisi sepeda. Kalau setang terasa longgar atau klem sulit ditutup, bengkel memeriksa engsel, klem, dan jalur kabel di sekitarnya. Tiang pengganti dipilih dengan melihat tinggi, generasi sambungan, dan panjang kabel.",
+      "anchor": [
+        957.9453125,
+        276.359375,
+        48,
+        201
+      ],
+      "exploded": [
+        898,
+        158.5,
+        48,
+        201
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/steering%20mast%20red.webp",
+        "black": "/demo-bikes/folding_bike/steering%20mast%20black.webp",
+        "white": "/demo-bikes/folding_bike/steering%20mast%20white.webp",
+        "gray": "/demo-bikes/folding_bike/steering%20mast%20gray.webp",
+        "silver": "/demo-bikes/folding_bike/steering%20mast%20silver.webp",
+        "blue": "/demo-bikes/folding_bike/steering%20mast%20blue.webp",
+        "olive": "/demo-bikes/folding_bike/steering%20mast%20olive.webp",
+        "cream": "/demo-bikes/folding_bike/steering%20mast%20cream.webp",
+        "yellow": "/demo-bikes/folding_bike/steering%20mast%20yellow.webp",
+        "orange": "/demo-bikes/folding_bike/steering%20mast%20orange.webp",
+        "lime": "/demo-bikes/folding_bike/steering%20mast%20lime.webp",
+        "emerald": "/demo-bikes/folding_bike/steering%20mast%20emerald.webp",
+        "teal": "/demo-bikes/folding_bike/steering%20mast%20teal.webp",
+        "cobalt": "/demo-bikes/folding_bike/steering%20mast%20cobalt.webp",
+        "violet": "/demo-bikes/folding_bike/steering%20mast%20violet.webp",
+        "magenta": "/demo-bikes/folding_bike/steering%20mast%20magenta.webp",
+        "pink": "/demo-bikes/folding_bike/steering%20mast%20pink.webp",
+        "brown": "/demo-bikes/folding_bike/steering%20mast%20brown.webp"
+      }
+    },
+    {
+      "id": "folding_05",
+      "label": "Klem engsel rangka",
+      "group": "folding",
+      "category": "hinge_clamp",
+      "description": "Tuas berulir dan pelat klem menjepit kedua sisi sambungan ketika engsel ditutup. Brompton memakai pengunci di rangka utama dan di pangkal tiang setang. Jika gagang sulit diputar atau sambungannya tetap longgar saat ditutup, bengkel memeriksa ulir, pelat jepit dan kondisi engsel. Pastikan posisi, generasi sambungan dan kit penggantinya cocok sebelum komponen dipasang.",
+      "anchor": [
+        905.609375,
+        519.8515625,
+        33,
+        21
+      ],
+      "exploded": [
+        1126.5,
+        284,
+        33,
+        21
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "black": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "white": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "gray": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "silver": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "blue": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "olive": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "cream": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "yellow": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "orange": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "lime": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "emerald": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "teal": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "cobalt": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "violet": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "magenta": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "pink": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "brown": "/demo-bikes/folding_bike/hinge%20clamp.webp"
+      }
+    },
+    {
+      "id": "folding_06",
+      "label": "Klem engsel setang",
+      "group": "folding",
+      "category": "hinge_clamp",
+      "description": "Tuas berulir dan pelat klem menjepit kedua sisi sambungan ketika engsel ditutup. Brompton memakai pengunci di rangka utama dan di pangkal tiang setang. Jika gagang sulit diputar atau sambungannya tetap longgar saat ditutup, bengkel memeriksa ulir, pelat jepit dan kondisi engsel. Pastikan posisi, generasi sambungan dan kit penggantinya cocok sebelum komponen dipasang.",
+      "anchor": [
+        988.09375,
+        466.8203125,
+        38,
+        23
+      ],
+      "exploded": [
+        1020.5,
+        199.77180386470476,
+        38,
+        23
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "black": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "white": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "gray": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "silver": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "blue": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "olive": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "cream": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "yellow": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "orange": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "lime": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "emerald": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "teal": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "cobalt": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "violet": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "magenta": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "pink": "/demo-bikes/folding_bike/hinge%20clamp.webp",
+        "brown": "/demo-bikes/folding_bike/hinge%20clamp.webp"
+      }
+    },
+    {
+      "id": "folding_07",
+      "label": "Headset",
+      "group": "cockpit",
+      "category": "headset",
+      "description": "Bantalan headset berada di dalam dan di kedua ujung head tube agar fork dapat berputar mengikuti setang. Kemudi yang terasa berlekuk, seret, atau goyang bisa berasal dari setelan atau bantalan yang aus. Bengkel memeriksa bantalan, permukaan penumpunya, dan kecocokan ukuran dengan steerer.",
+      "anchor": [
+        1009.1015625,
+        480.796875,
+        22,
+        28
+      ],
+      "exploded": [
+        1028.5,
+        345.5,
+        22,
+        28
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/headset.webp",
+        "black": "/demo-bikes/folding_bike/headset.webp",
+        "white": "/demo-bikes/folding_bike/headset.webp",
+        "gray": "/demo-bikes/folding_bike/headset.webp",
+        "silver": "/demo-bikes/folding_bike/headset.webp",
+        "blue": "/demo-bikes/folding_bike/headset.webp",
+        "olive": "/demo-bikes/folding_bike/headset.webp",
+        "cream": "/demo-bikes/folding_bike/headset.webp",
+        "yellow": "/demo-bikes/folding_bike/headset.webp",
+        "orange": "/demo-bikes/folding_bike/headset.webp",
+        "lime": "/demo-bikes/folding_bike/headset.webp",
+        "emerald": "/demo-bikes/folding_bike/headset.webp",
+        "teal": "/demo-bikes/folding_bike/headset.webp",
+        "cobalt": "/demo-bikes/folding_bike/headset.webp",
+        "violet": "/demo-bikes/folding_bike/headset.webp",
+        "magenta": "/demo-bikes/folding_bike/headset.webp",
+        "pink": "/demo-bikes/folding_bike/headset.webp",
+        "brown": "/demo-bikes/folding_bike/headset.webp"
+      }
+    },
+    {
+      "id": "folding_08",
+      "label": "Setang Mid dan grip",
+      "group": "cockpit",
+      "category": "handlebar",
+      "description": "Setang berbentuk U memberi ruang dan ketinggian untuk genggaman dan kontrol. Bentuknya paling jelas dari depan, sedangkan tinggi dari sisi sepeda juga dipengaruhi oleh tiang penyangga. Bengkel memeriksa setang bila terlihat bengkok, bergeser dari klem, atau grip berputar saat digenggam. Saat mengganti, cek ukuran klem dan apakah tuas serta shifter masih bisa dipasang dengan ruang cukup.",
+      "anchor": [
+        848.171875,
+        120.29595588235294,
+        244.99999999999997,
+        86.47058823529412
+      ],
+      "exploded": [
+        898,
+        56.33058609187297,
+        244.99999999999997,
+        86.47058823529412
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/handlebar.webp",
+        "black": "/demo-bikes/folding_bike/handlebar.webp",
+        "white": "/demo-bikes/folding_bike/handlebar.webp",
+        "gray": "/demo-bikes/folding_bike/handlebar.webp",
+        "silver": "/demo-bikes/folding_bike/handlebar.webp",
+        "blue": "/demo-bikes/folding_bike/handlebar.webp",
+        "olive": "/demo-bikes/folding_bike/handlebar.webp",
+        "cream": "/demo-bikes/folding_bike/handlebar.webp",
+        "yellow": "/demo-bikes/folding_bike/handlebar.webp",
+        "orange": "/demo-bikes/folding_bike/handlebar.webp",
+        "lime": "/demo-bikes/folding_bike/handlebar.webp",
+        "emerald": "/demo-bikes/folding_bike/handlebar.webp",
+        "teal": "/demo-bikes/folding_bike/handlebar.webp",
+        "cobalt": "/demo-bikes/folding_bike/handlebar.webp",
+        "violet": "/demo-bikes/folding_bike/handlebar.webp",
+        "magenta": "/demo-bikes/folding_bike/handlebar.webp",
+        "pink": "/demo-bikes/folding_bike/handlebar.webp",
+        "brown": "/demo-bikes/folding_bike/handlebar.webp"
+      }
+    },
+    {
+      "id": "folding_09",
+      "label": "Tuas rem",
+      "group": "brakes",
+      "category": "brake_lever",
+      "description": "Tuas di kedua sisi setang menarik kabel rem. Bel yang terintegrasi pada rakitan tertentu menjadi detail visual di sekitar kontrol kanan. Jika tuas makin mendekati grip saat ditarik atau terasa berat, bengkel memeriksa kabel, rumah kabel, dan respons kaliper. Cocokkan dudukan dan tarikan kabel sebelum memilih tuas pengganti.",
+      "anchor": [
+        982.15625,
+        182.8828125,
+        36,
+        22
+      ],
+      "exploded": [
+        1172.5,
+        120.80117432716708,
+        36,
+        22
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "black": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "white": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "gray": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "silver": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "blue": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "olive": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "cream": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "yellow": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "orange": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "lime": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "emerald": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "teal": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "cobalt": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "violet": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "magenta": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "pink": "/demo-bikes/folding_bike/brake%20lever.webp",
+        "brown": "/demo-bikes/folding_bike/brake%20lever.webp"
+      }
+    },
+    {
+      "id": "folding_10",
+      "label": "Shifter 2 dan 3 percepatan",
+      "group": "transmission",
+      "category": "rear_shifter",
+      "description": "Shifter kiri memindah rantai antara dua sproket luar, sedangkan shifter kanan memilih salah satu dari tiga rasio di hub BWR. Kombinasinya menghasilkan enam pilihan gigi. Perpindahan yang tersendat perlu diperiksa pada jalur shifter dua posisi dan jalur shifter tiga posisi secara terpisah. Bengkel mengecek kabel serta posisi pengaturan hub untuk mengetahui asal gangguannya.",
+      "anchor": [
+        966.7306978462509,
+        205.4542991624309,
+        56.44485430749816,
+        21.950776675138176
+      ],
+      "exploded": [
+        1242.0551456925018,
+        199.77180386470476,
+        56.44485430749816,
+        21.950776675138176
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/shifter.webp",
+        "black": "/demo-bikes/folding_bike/shifter.webp",
+        "white": "/demo-bikes/folding_bike/shifter.webp",
+        "gray": "/demo-bikes/folding_bike/shifter.webp",
+        "silver": "/demo-bikes/folding_bike/shifter.webp",
+        "blue": "/demo-bikes/folding_bike/shifter.webp",
+        "olive": "/demo-bikes/folding_bike/shifter.webp",
+        "cream": "/demo-bikes/folding_bike/shifter.webp",
+        "yellow": "/demo-bikes/folding_bike/shifter.webp",
+        "orange": "/demo-bikes/folding_bike/shifter.webp",
+        "lime": "/demo-bikes/folding_bike/shifter.webp",
+        "emerald": "/demo-bikes/folding_bike/shifter.webp",
+        "teal": "/demo-bikes/folding_bike/shifter.webp",
+        "cobalt": "/demo-bikes/folding_bike/shifter.webp",
+        "violet": "/demo-bikes/folding_bike/shifter.webp",
+        "magenta": "/demo-bikes/folding_bike/shifter.webp",
+        "pink": "/demo-bikes/folding_bike/shifter.webp",
+        "brown": "/demo-bikes/folding_bike/shifter.webp"
+      }
+    },
+    {
+      "id": "folding_11",
+      "label": "Sadel",
+      "group": "contact",
+      "category": "saddle",
+      "description": "Sadel menopang pengendara dan dijepit dari rel bagian bawah. Profil acuan memakai sadel Brompton yang memiliki pegangan di bagian bawah untuk membawa sepeda. Jika sadel berbunyi atau miring saat diduduki, bengkel memeriksa rel dan klem pada kepala seatpost. Penyetelan sudut dan tinggi dapat dilakukan sebelum memutuskan perlu penggantian.",
+      "anchor": [
+        433.9375,
+        400.65625,
+        182,
+        53
+      ],
+      "exploded": [
+        404,
+        173.27180386470476,
+        182,
+        53
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/saddle.webp",
+        "black": "/demo-bikes/folding_bike/saddle.webp",
+        "white": "/demo-bikes/folding_bike/saddle.webp",
+        "gray": "/demo-bikes/folding_bike/saddle.webp",
+        "silver": "/demo-bikes/folding_bike/saddle.webp",
+        "blue": "/demo-bikes/folding_bike/saddle.webp",
+        "olive": "/demo-bikes/folding_bike/saddle.webp",
+        "cream": "/demo-bikes/folding_bike/saddle.webp",
+        "yellow": "/demo-bikes/folding_bike/saddle.webp",
+        "orange": "/demo-bikes/folding_bike/saddle.webp",
+        "lime": "/demo-bikes/folding_bike/saddle.webp",
+        "emerald": "/demo-bikes/folding_bike/saddle.webp",
+        "teal": "/demo-bikes/folding_bike/saddle.webp",
+        "cobalt": "/demo-bikes/folding_bike/saddle.webp",
+        "violet": "/demo-bikes/folding_bike/saddle.webp",
+        "magenta": "/demo-bikes/folding_bike/saddle.webp",
+        "pink": "/demo-bikes/folding_bike/saddle.webp",
+        "brown": "/demo-bikes/folding_bike/saddle.webp"
+      }
+    },
+    {
+      "id": "folding_12",
+      "label": "Seatpost",
+      "group": "contact",
+      "category": "seatpost",
+      "description": "Tiang sadel panjang meluncur di dalam rangka agar tinggi sadel dapat diatur. Saat sepeda dilipat, bagian bawah tiang membantu mengunci posisi rangka belakang. Jika sadel turun sendiri atau tiang terasa seret, bengkel memeriksa kebersihan tiang, selongsong, dan klemnya. Panjang serta diameter pengganti juga perlu cocok dengan mekanisme lipat.",
+      "anchor": [
+        487.9657182835821,
+        461.7734375,
+        63.5373134328358,
+        98.99999999999997
+      ],
+      "exploded": [
+        481,
+        284,
+        63.5373134328358,
+        98.99999999999997
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/seatpost.webp",
+        "black": "/demo-bikes/folding_bike/seatpost.webp",
+        "white": "/demo-bikes/folding_bike/seatpost.webp",
+        "gray": "/demo-bikes/folding_bike/seatpost.webp",
+        "silver": "/demo-bikes/folding_bike/seatpost.webp",
+        "blue": "/demo-bikes/folding_bike/seatpost.webp",
+        "olive": "/demo-bikes/folding_bike/seatpost.webp",
+        "cream": "/demo-bikes/folding_bike/seatpost.webp",
+        "yellow": "/demo-bikes/folding_bike/seatpost.webp",
+        "orange": "/demo-bikes/folding_bike/seatpost.webp",
+        "lime": "/demo-bikes/folding_bike/seatpost.webp",
+        "emerald": "/demo-bikes/folding_bike/seatpost.webp",
+        "teal": "/demo-bikes/folding_bike/seatpost.webp",
+        "cobalt": "/demo-bikes/folding_bike/seatpost.webp",
+        "violet": "/demo-bikes/folding_bike/seatpost.webp",
+        "magenta": "/demo-bikes/folding_bike/seatpost.webp",
+        "pink": "/demo-bikes/folding_bike/seatpost.webp",
+        "brown": "/demo-bikes/folding_bike/seatpost.webp"
+      }
+    },
+    {
+      "id": "folding_13",
+      "label": "Roda depan",
+      "group": "wheels",
+      "category": "wheel",
+      "description": "Pelek, jari-jari, nipple dan hub depan membentuk roda depan 28 jari-jari. Pada sepeda acuan, bidang rem berada pada dinding samping pelek. Bila roda oleng atau berputar kasar, bengkel memeriksa pelek, tegangan jari-jari, bantalan hub, dan pengikat poros. Bidang samping pelek juga diperiksa karena menjadi permukaan pengereman.",
+      "anchor": [
+        1013.15625,
+        629.0703125,
+        196,
+        198
+      ],
+      "exploded": [
+        1092.5,
+        448,
+        196,
+        198
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "black": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "white": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "gray": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "silver": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "blue": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "olive": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "cream": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "yellow": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "orange": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "lime": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "emerald": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "teal": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "cobalt": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "violet": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "magenta": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "pink": "/demo-bikes/folding_bike/front%20wheel.webp",
+        "brown": "/demo-bikes/folding_bike/front%20wheel.webp"
+      }
+    },
+    {
+      "id": "folding_14",
+      "label": "Roda belakang",
+      "group": "wheels",
+      "category": "wheel",
+      "description": "Roda belakang membawa hub BWR dan sproket luar. Hub dan penyebaran jari-jarinya menghasilkan siluet berbeda dari roda depan. Jika roda goyang atau rasio hub tidak berpindah dengan lancar, bengkel memeriksa rakitan roda dan setelan hub secara terpisah. Poros, bidang rem pelek, serta antarmuka sproket juga diperiksa sebelum mengganti rakitan.",
+      "anchor": [
+        263.5390625,
+        629.5703125,
+        195,
+        197
+      ],
+      "exploded": [
+        78,
+        432,
+        195,
+        197
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "black": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "white": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "gray": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "silver": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "blue": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "olive": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "cream": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "yellow": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "orange": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "lime": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "emerald": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "teal": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "cobalt": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "violet": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "magenta": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "pink": "/demo-bikes/folding_bike/rear%20wheel.webp",
+        "brown": "/demo-bikes/folding_bike/rear%20wheel.webp"
+      }
+    },
+    {
+      "id": "folding_15",
+      "label": "Ban depan",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban menempel ke pelek dan membentuk bidang kontak dengan jalan. Strip reflektif pada dinding samping menjadi detail visual acuan. Tekanan yang cepat turun bisa berasal dari bagian ban dalam, katup, atau benda tajam di tapak. Bengkel memeriksa ketiganya serta kondisi bead sebelum memilih ban atau ban dalam pengganti.",
+      "anchor": [
+        992.65625,
+        608.0703125,
+        237,
+        240
+      ],
+      "exploded": [
+        1086,
+        685,
+        237,
+        240
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/tire.webp",
+        "black": "/demo-bikes/folding_bike/tire.webp",
+        "white": "/demo-bikes/folding_bike/tire.webp",
+        "gray": "/demo-bikes/folding_bike/tire.webp",
+        "silver": "/demo-bikes/folding_bike/tire.webp",
+        "blue": "/demo-bikes/folding_bike/tire.webp",
+        "olive": "/demo-bikes/folding_bike/tire.webp",
+        "cream": "/demo-bikes/folding_bike/tire.webp",
+        "yellow": "/demo-bikes/folding_bike/tire.webp",
+        "orange": "/demo-bikes/folding_bike/tire.webp",
+        "lime": "/demo-bikes/folding_bike/tire.webp",
+        "emerald": "/demo-bikes/folding_bike/tire.webp",
+        "teal": "/demo-bikes/folding_bike/tire.webp",
+        "cobalt": "/demo-bikes/folding_bike/tire.webp",
+        "violet": "/demo-bikes/folding_bike/tire.webp",
+        "magenta": "/demo-bikes/folding_bike/tire.webp",
+        "pink": "/demo-bikes/folding_bike/tire.webp",
+        "brown": "/demo-bikes/folding_bike/tire.webp"
+      }
+    },
+    {
+      "id": "folding_16",
+      "label": "Ban belakang",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban menempel ke pelek dan membentuk bidang kontak dengan jalan. Strip reflektif pada dinding samping menjadi detail visual acuan. Tekanan yang cepat turun bisa berasal dari bagian ban dalam, katup, atau benda tajam di tapak. Bengkel memeriksa ketiganya serta kondisi bead sebelum memilih ban atau ban dalam pengganti.",
+      "anchor": [
+        245.0390625,
+        610.0703125,
+        232,
+        236
+      ],
+      "exploded": [
+        59,
+        687,
+        232,
+        236
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/tire.webp",
+        "black": "/demo-bikes/folding_bike/tire.webp",
+        "white": "/demo-bikes/folding_bike/tire.webp",
+        "gray": "/demo-bikes/folding_bike/tire.webp",
+        "silver": "/demo-bikes/folding_bike/tire.webp",
+        "blue": "/demo-bikes/folding_bike/tire.webp",
+        "olive": "/demo-bikes/folding_bike/tire.webp",
+        "cream": "/demo-bikes/folding_bike/tire.webp",
+        "yellow": "/demo-bikes/folding_bike/tire.webp",
+        "orange": "/demo-bikes/folding_bike/tire.webp",
+        "lime": "/demo-bikes/folding_bike/tire.webp",
+        "emerald": "/demo-bikes/folding_bike/tire.webp",
+        "teal": "/demo-bikes/folding_bike/tire.webp",
+        "cobalt": "/demo-bikes/folding_bike/tire.webp",
+        "violet": "/demo-bikes/folding_bike/tire.webp",
+        "magenta": "/demo-bikes/folding_bike/tire.webp",
+        "pink": "/demo-bikes/folding_bike/tire.webp",
+        "brown": "/demo-bikes/folding_bike/tire.webp"
+      }
+    },
+    {
+      "id": "folding_17",
+      "label": "Crankset dan chainring",
+      "group": "transmission",
+      "category": "crankset",
+      "description": "Chainring depan 50 gigi menggerakkan rantai. Pelindung luarnya membatasi kontak celana dengan rantai. Bunyi saat mengayuh atau rantai yang sering lepas bisa berkaitan dengan crank, chainring, maupun bantalan di rangka. Bengkel memeriksa kondisi gigi, kekencangan sambungan serta antarmuka poros sebelum memilih pengganti.",
+      "anchor": [
+        549.3984375,
+        635.6484375,
+        154,
+        112
+      ],
+      "exploded": [
+        684,
+        608,
+        154,
+        112
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/crankset.webp",
+        "black": "/demo-bikes/folding_bike/crankset.webp",
+        "white": "/demo-bikes/folding_bike/crankset.webp",
+        "gray": "/demo-bikes/folding_bike/crankset.webp",
+        "silver": "/demo-bikes/folding_bike/crankset.webp",
+        "blue": "/demo-bikes/folding_bike/crankset.webp",
+        "olive": "/demo-bikes/folding_bike/crankset.webp",
+        "cream": "/demo-bikes/folding_bike/crankset.webp",
+        "yellow": "/demo-bikes/folding_bike/crankset.webp",
+        "orange": "/demo-bikes/folding_bike/crankset.webp",
+        "lime": "/demo-bikes/folding_bike/crankset.webp",
+        "emerald": "/demo-bikes/folding_bike/crankset.webp",
+        "teal": "/demo-bikes/folding_bike/crankset.webp",
+        "cobalt": "/demo-bikes/folding_bike/crankset.webp",
+        "violet": "/demo-bikes/folding_bike/crankset.webp",
+        "magenta": "/demo-bikes/folding_bike/crankset.webp",
+        "pink": "/demo-bikes/folding_bike/crankset.webp",
+        "brown": "/demo-bikes/folding_bike/crankset.webp"
+      }
+    },
+    {
+      "id": "folding_18",
+      "label": "Pedal",
+      "group": "transmission",
+      "category": "pedal",
+      "description": "Pedal kiri melipat pada engselnya supaya sepeda lebih ringkas. Pedal kanan tetap dan masuk ke ruang di dekat roda saat sepeda dilipat. Jika pedal kiri sulit dilipat atau terasa oblak saat diinjak, bengkel memeriksa engsel dan porosnya. Untuk mengganti pedal, periksa ulir, sisi pemasangan, dan kebutuhan ruang saat sepeda dilipat.",
+      "anchor": [
+        727.7734375,
+        676.2109375,
+        47,
+        17
+      ],
+      "exploded": [
+        851,
+        591,
+        47,
+        17
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/pedals.webp",
+        "black": "/demo-bikes/folding_bike/pedals.webp",
+        "white": "/demo-bikes/folding_bike/pedals.webp",
+        "gray": "/demo-bikes/folding_bike/pedals.webp",
+        "silver": "/demo-bikes/folding_bike/pedals.webp",
+        "blue": "/demo-bikes/folding_bike/pedals.webp",
+        "olive": "/demo-bikes/folding_bike/pedals.webp",
+        "cream": "/demo-bikes/folding_bike/pedals.webp",
+        "yellow": "/demo-bikes/folding_bike/pedals.webp",
+        "orange": "/demo-bikes/folding_bike/pedals.webp",
+        "lime": "/demo-bikes/folding_bike/pedals.webp",
+        "emerald": "/demo-bikes/folding_bike/pedals.webp",
+        "teal": "/demo-bikes/folding_bike/pedals.webp",
+        "cobalt": "/demo-bikes/folding_bike/pedals.webp",
+        "violet": "/demo-bikes/folding_bike/pedals.webp",
+        "magenta": "/demo-bikes/folding_bike/pedals.webp",
+        "pink": "/demo-bikes/folding_bike/pedals.webp",
+        "brown": "/demo-bikes/folding_bike/pedals.webp"
+      }
+    },
+    {
+      "id": "folding_19",
+      "label": "Rantai",
+      "group": "transmission",
+      "category": "chain",
+      "description": "Rantai meneruskan putaran crank ke sproket belakang. Rantai bergerak melalui pulley tensioner saat posisi lipat berubah. Bengkel mengukur keausan rantai dan memeriksa mata rantai yang kaku bila kayuhan tersendat atau rantai loncat. Panjang pengganti mengikuti konfigurasi roda gigi agar tensioner dan lipatan dapat bekerja dengan benar.",
+      "anchor": [
+        415.296875,
+        680.1953125,
+        195,
+        68
+      ],
+      "exploded": [
+        642.5,
+        778.5,
+        195,
+        68
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/chain.webp",
+        "black": "/demo-bikes/folding_bike/chain.webp",
+        "white": "/demo-bikes/folding_bike/chain.webp",
+        "gray": "/demo-bikes/folding_bike/chain.webp",
+        "silver": "/demo-bikes/folding_bike/chain.webp",
+        "blue": "/demo-bikes/folding_bike/chain.webp",
+        "olive": "/demo-bikes/folding_bike/chain.webp",
+        "cream": "/demo-bikes/folding_bike/chain.webp",
+        "yellow": "/demo-bikes/folding_bike/chain.webp",
+        "orange": "/demo-bikes/folding_bike/chain.webp",
+        "lime": "/demo-bikes/folding_bike/chain.webp",
+        "emerald": "/demo-bikes/folding_bike/chain.webp",
+        "teal": "/demo-bikes/folding_bike/chain.webp",
+        "cobalt": "/demo-bikes/folding_bike/chain.webp",
+        "violet": "/demo-bikes/folding_bike/chain.webp",
+        "magenta": "/demo-bikes/folding_bike/chain.webp",
+        "pink": "/demo-bikes/folding_bike/chain.webp",
+        "brown": "/demo-bikes/folding_bike/chain.webp"
+      }
+    },
+    {
+      "id": "folding_20",
+      "label": "Pasangan sproket belakang",
+      "group": "transmission",
+      "category": "sprocket_set",
+      "description": "Dua sproket luar menyediakan dua pilihan rasio pada setiap rasio internal hub. Ring, spacer, dan klip menjaga jarak serta posisi sproket. Jika rantai sering loncat pada salah satu sproket, bengkel memeriksa profil gigi, kondisi rantai serta pengunci dan spacer. Pasangan pengganti dipilih berdasarkan ukuran sproket dan dudukan hub BWR.",
+      "anchor": [
+        342.8046875,
+        711.5703125,
+        33,
+        33
+      ],
+      "exploded": [
+        401,
+        778.5,
+        33,
+        33
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/sprockets.webp",
+        "black": "/demo-bikes/folding_bike/sprockets.webp",
+        "white": "/demo-bikes/folding_bike/sprockets.webp",
+        "gray": "/demo-bikes/folding_bike/sprockets.webp",
+        "silver": "/demo-bikes/folding_bike/sprockets.webp",
+        "blue": "/demo-bikes/folding_bike/sprockets.webp",
+        "olive": "/demo-bikes/folding_bike/sprockets.webp",
+        "cream": "/demo-bikes/folding_bike/sprockets.webp",
+        "yellow": "/demo-bikes/folding_bike/sprockets.webp",
+        "orange": "/demo-bikes/folding_bike/sprockets.webp",
+        "lime": "/demo-bikes/folding_bike/sprockets.webp",
+        "emerald": "/demo-bikes/folding_bike/sprockets.webp",
+        "teal": "/demo-bikes/folding_bike/sprockets.webp",
+        "cobalt": "/demo-bikes/folding_bike/sprockets.webp",
+        "violet": "/demo-bikes/folding_bike/sprockets.webp",
+        "magenta": "/demo-bikes/folding_bike/sprockets.webp",
+        "pink": "/demo-bikes/folding_bike/sprockets.webp",
+        "brown": "/demo-bikes/folding_bike/sprockets.webp"
+      }
+    },
+    {
+      "id": "folding_21",
+      "label": "Chain pusher",
+      "group": "transmission",
+      "category": "chain_pusher",
+      "description": "Komponen kecil dekat as belakang menggeser jalur rantai antara sproket luar melalui rakitan pulley tensioner. Kontrolnya datang dari shifter dua percepatan. Kalau rantai tidak mau bergeser di antara dua gear luar, bengkel memeriksa jalur kabel, pergerakan pemandu, dan keselarasan tensioner. Jenis pusher dan detail dudukannya perlu dicocokkan dengan generasi komponen.",
+      "anchor": [
+        372.0859375,
+        718.640625,
+        23,
+        31
+      ],
+      "exploded": [
+        406,
+        704.5,
+        23,
+        31
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "black": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "white": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "gray": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "silver": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "blue": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "olive": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "cream": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "yellow": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "orange": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "lime": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "emerald": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "teal": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "cobalt": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "violet": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "magenta": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "pink": "/demo-bikes/folding_bike/chain%20pusher.webp",
+        "brown": "/demo-bikes/folding_bike/chain%20pusher.webp"
+      }
+    },
+    {
+      "id": "folding_22",
+      "label": "Chain tensioner",
+      "group": "transmission",
+      "category": "chain_tensioner",
+      "description": "Lengan dengan pulley menjaga rantai tetap tegang baik saat dikayuh maupun saat roda belakang dilipat. Letaknya di sisi penggerak dekat hub belakang. Jika rantai menggantung, tersangkut saat dilipat, atau pulley berputar kasar, bengkel memeriksa pegas, lengan, dan kedua pulley. Kit tensioner pengganti perlu cocok dengan sistem penggerak dan dudukan hub yang terpasang.",
+      "anchor": [
+        344.2890625,
+        737.7890625,
+        89,
+        43
+      ],
+      "exploded": [
+        512.7686567164179,
+        698.5,
+        89,
+        43
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "black": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "white": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "gray": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "silver": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "blue": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "olive": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "cream": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "yellow": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "orange": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "lime": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "emerald": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "teal": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "cobalt": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "violet": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "magenta": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "pink": "/demo-bikes/folding_bike/chain%20tensioner.webp",
+        "brown": "/demo-bikes/folding_bike/chain%20tensioner.webp"
+      }
+    },
+    {
+      "id": "folding_23",
+      "label": "Kaliper rem belakang",
+      "group": "brakes",
+      "category": "brake_caliper",
+      "description": "Kaliper dual-pivot menekan kampas ke sisi pelek. Kaliper depan terpasang di crown fork, sedangkan yang belakang pada jembatan rangka belakang. Jika kampas menggesek terus atau daya rem berubah, bengkel memeriksa keselarasan kaliper, kondisi kabel, dan jalur gesek pada pelek. Baut dan jangkauan kaliper perlu dicocokkan untuk masing-masing posisi depan atau belakang.",
+      "anchor": [
+        388.9375,
+        579.8984375,
+        50,
+        57
+      ],
+      "exploded": [
+        367.5,
+        425.5,
+        50,
+        57
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "black": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "white": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "gray": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "silver": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "blue": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "olive": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "cream": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "yellow": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "orange": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "lime": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "emerald": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "teal": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "cobalt": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "violet": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "magenta": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "pink": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "brown": "/demo-bikes/folding_bike/rim%20brake.webp"
+      }
+    },
+    {
+      "id": "folding_24",
+      "label": "Kaliper rem depan",
+      "group": "brakes",
+      "category": "brake_caliper",
+      "description": "Kaliper dual-pivot menekan kampas ke sisi pelek. Kaliper depan terpasang di crown fork, sedangkan yang belakang pada jembatan rangka belakang. Jika kampas menggesek terus atau daya rem berubah, bengkel memeriksa keselarasan kaliper, kondisi kabel, dan jalur gesek pada pelek. Baut dan jangkauan kaliper perlu dicocokkan untuk masing-masing posisi depan atau belakang.",
+      "anchor": [
+        1049.265625,
+        579.9296875,
+        44,
+        50
+      ],
+      "exploded": [
+        931,
+        710.5,
+        44,
+        50
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "black": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "white": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "gray": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "silver": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "blue": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "olive": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "cream": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "yellow": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "orange": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "lime": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "emerald": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "teal": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "cobalt": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "violet": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "magenta": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "pink": "/demo-bikes/folding_bike/rim%20brake.webp",
+        "brown": "/demo-bikes/folding_bike/rim%20brake.webp"
+      }
+    },
+    {
+      "id": "folding_25",
+      "label": "Spakbor belakang",
+      "group": "accessories",
+      "category": "mudguard",
+      "description": "Spakbor mengikuti lengkung roda untuk menghalangi cipratan. Pada versi tanpa rak, spakbor belakang juga membawa roller kecil di ujungnya. Spakbor yang menyentuh ban atau berbunyi sering perlu diperiksa pada stay dan dudukannya. Pada konfigurasi tanpa rak, bengkel juga memeriksa jarak roller belakang terhadap ban dan posisi sepeda saat dilipat.",
+      "anchor": [
+        271.1930803571429,
+        575.515625,
+        169.28571428571425,
+        67.49999999999999
+      ],
+      "exploded": [
+        96,
+        320,
+        169.28571428571425,
+        67.49999999999999
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "black": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "white": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "gray": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "silver": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "blue": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "olive": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "cream": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "yellow": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "orange": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "lime": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "emerald": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "teal": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "cobalt": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "violet": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "magenta": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "pink": "/demo-bikes/folding_bike/rear%20mudguard.webp",
+        "brown": "/demo-bikes/folding_bike/rear%20mudguard.webp"
+      }
+    },
+    {
+      "id": "folding_26",
+      "label": "Spakbor depan",
+      "group": "accessories",
+      "category": "mudguard",
+      "description": "Spakbor mengikuti lengkung roda untuk menghalangi cipratan. Pada versi tanpa rak, spakbor belakang juga membawa roller kecil di ujungnya. Jika spakbor menyentuh ban atau flap terlepas, bengkel memeriksa stay dan jarak lengkungnya terhadap ban. Dudukan dan area pengait roda depan juga diperiksa untuk menjaga gerak lipatan.",
+      "anchor": [
+        930.6400495497812,
+        582.3010525836428,
+        147.7042759004375,
+        90.35101983271441
+      ],
+      "exploded": [
+        1204.5,
+        325.5,
+        147.7042759004375,
+        90.35101983271441
+      ],
+      "images": {
+        "red": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "black": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "white": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "gray": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "silver": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "blue": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "olive": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "cream": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "yellow": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "orange": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "lime": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "emerald": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "teal": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "cobalt": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "violet": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "magenta": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "pink": "/demo-bikes/folding_bike/front%20mudguard.webp",
+        "brown": "/demo-bikes/folding_bike/front%20mudguard.webp"
+      }
+    }
+  ],
+  "details": []
+}

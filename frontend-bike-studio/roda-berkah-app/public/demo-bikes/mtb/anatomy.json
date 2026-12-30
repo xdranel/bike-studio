@@ -1,0 +1,990 @@
+{
+  "profile_id": "mtb_trek_marlin_7_gen_3_reference",
+  "bike_type": "mtb",
+  "style": "hardtail",
+  "label": "MTB Trek Marlin",
+  "canvas": [
+    1480,
+    1030
+  ],
+  "whole": {
+    "red": "/demo-bikes/mtb/full%20sepeda%20red.webp",
+    "black": "/demo-bikes/mtb/full%20sepeda%20black.webp",
+    "white": "/demo-bikes/mtb/full%20sepeda%20white.webp",
+    "gray": "/demo-bikes/mtb/full%20sepeda%20gray.webp",
+    "silver": "/demo-bikes/mtb/full%20sepeda%20silver.webp",
+    "blue": "/demo-bikes/mtb/full%20sepeda%20blue.webp",
+    "olive": "/demo-bikes/mtb/full%20sepeda%20olive.webp",
+    "cream": "/demo-bikes/mtb/full%20sepeda%20cream.webp",
+    "yellow": "/demo-bikes/mtb/full%20sepeda%20yellow.webp",
+    "orange": "/demo-bikes/mtb/full%20sepeda%20orange.webp",
+    "lime": "/demo-bikes/mtb/full%20sepeda%20lime.webp",
+    "emerald": "/demo-bikes/mtb/full%20sepeda%20emerald.webp",
+    "teal": "/demo-bikes/mtb/full%20sepeda%20teal.webp",
+    "cobalt": "/demo-bikes/mtb/full%20sepeda%20cobalt.webp",
+    "violet": "/demo-bikes/mtb/full%20sepeda%20violet.webp",
+    "magenta": "/demo-bikes/mtb/full%20sepeda%20magenta.webp",
+    "pink": "/demo-bikes/mtb/full%20sepeda%20pink.webp",
+    "brown": "/demo-bikes/mtb/full%20sepeda%20brown.webp"
+  },
+  "nodes": [
+    {
+      "id": "anatomy_01",
+      "label": "Roda belakang",
+      "group": "wheels",
+      "category": "wheel",
+      "description": "Rakitan pelek, jari-jari, nipple, dan hub menahan beban serta berputar pada poros. Ban dipasang pada pelek. Jika roda oleng atau ada bunyi dari jari-jari, bengkel memeriksa kelurusan pelek, tegangan jari-jari, kelonggaran hub, dan kondisi poros. Penyetelan roda atau servis hub bergantung pada hasil pemeriksaan.",
+      "anchor": [
+        222.84356552538372,
+        550.1681969070571,
+        237,
+        238
+      ],
+      "exploded": [
+        59,
+        337,
+        237,
+        238
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "black": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "white": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "gray": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "silver": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "blue": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "olive": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "cream": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "yellow": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "orange": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "lime": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "emerald": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "teal": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "cobalt": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "violet": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "magenta": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "pink": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "brown": "/demo-bikes/mtb/roda%20berjeruji.webp"
+      }
+    },
+    {
+      "id": "anatomy_02",
+      "label": "Ban belakang",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban memberi traksi dan menjadi bagian yang menyentuh permukaan jalan. Bentuk tapak dan tekanan memengaruhi cara ban merespons medan. Jika terlihat retak, sobek, atau tekanan sering turun, bengkel memeriksa tapak, dinding ban, bead, dan sistem penahan udara. Sumber kebocoran diperiksa sebelum memutuskan tambal atau ganti.",
+      "anchor": [
+        190.84356552538372,
+        519.1681969070571,
+        301,
+        300
+      ],
+      "exploded": [
+        27,
+        642.5,
+        301,
+        300
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/ban.webp",
+        "black": "/demo-bikes/mtb/ban.webp",
+        "white": "/demo-bikes/mtb/ban.webp",
+        "gray": "/demo-bikes/mtb/ban.webp",
+        "silver": "/demo-bikes/mtb/ban.webp",
+        "blue": "/demo-bikes/mtb/ban.webp",
+        "olive": "/demo-bikes/mtb/ban.webp",
+        "cream": "/demo-bikes/mtb/ban.webp",
+        "yellow": "/demo-bikes/mtb/ban.webp",
+        "orange": "/demo-bikes/mtb/ban.webp",
+        "lime": "/demo-bikes/mtb/ban.webp",
+        "emerald": "/demo-bikes/mtb/ban.webp",
+        "teal": "/demo-bikes/mtb/ban.webp",
+        "cobalt": "/demo-bikes/mtb/ban.webp",
+        "violet": "/demo-bikes/mtb/ban.webp",
+        "magenta": "/demo-bikes/mtb/ban.webp",
+        "pink": "/demo-bikes/mtb/ban.webp",
+        "brown": "/demo-bikes/mtb/ban.webp"
+      }
+    },
+    {
+      "id": "anatomy_03",
+      "label": "Sadel",
+      "group": "contact",
+      "category": "saddle",
+      "description": "Sadel menopang pesepeda saat duduk. Rel di bawah sadel menyambungkannya ke kepala seatpost dan menjadi titik penyetelan posisi. Jika sadel bergerak, miring, atau berbunyi, bengkel memeriksa rel, baut klem, dan kepala seatpost. Ketidaknyamanan juga dapat memerlukan penyesuaian posisi duduk.",
+      "anchor": [
+        485.77863046044865,
+        223.62650351385645,
+        109,
+        29
+      ],
+      "exploded": [
+        536.5,
+        159,
+        109,
+        29
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/sadel.webp",
+        "black": "/demo-bikes/mtb/sadel.webp",
+        "white": "/demo-bikes/mtb/sadel.webp",
+        "gray": "/demo-bikes/mtb/sadel.webp",
+        "silver": "/demo-bikes/mtb/sadel.webp",
+        "blue": "/demo-bikes/mtb/sadel.webp",
+        "olive": "/demo-bikes/mtb/sadel.webp",
+        "cream": "/demo-bikes/mtb/sadel.webp",
+        "yellow": "/demo-bikes/mtb/sadel.webp",
+        "orange": "/demo-bikes/mtb/sadel.webp",
+        "lime": "/demo-bikes/mtb/sadel.webp",
+        "emerald": "/demo-bikes/mtb/sadel.webp",
+        "teal": "/demo-bikes/mtb/sadel.webp",
+        "cobalt": "/demo-bikes/mtb/sadel.webp",
+        "violet": "/demo-bikes/mtb/sadel.webp",
+        "magenta": "/demo-bikes/mtb/sadel.webp",
+        "pink": "/demo-bikes/mtb/sadel.webp",
+        "brown": "/demo-bikes/mtb/sadel.webp"
+      }
+    },
+    {
+      "id": "anatomy_04",
+      "label": "Seatpost dropper",
+      "group": "contact",
+      "category": "seatpost",
+      "description": "Seatpost dropper adalah tiang di bawah sadel yang memungkinkan tinggi sadel berubah saat kontrolnya diaktifkan. Sadel bisa diturunkan untuk memberi ruang saat pesepeda menggeser posisi tubuh. Tiang ini bertumpu di dalam pipa rangka di bawah sadel. Jika tiang turun sendiri, tersendat, atau oblak, bengkel memeriksa mekanisme aktuasi, kabel bila digunakan, dan kelonggaran kepala tiang. Jenis servis bergantung pada desain dan ketersediaan suku cadang.",
+      "anchor": [
+        541.3636363636364,
+        296.1734992953559,
+        34,
+        101
+      ],
+      "exploded": [
+        591,
+        237.45760539929114,
+        44,
+        130.7058823529412
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "black": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "white": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "gray": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "silver": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "blue": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "olive": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "cream": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "yellow": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "orange": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "lime": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "emerald": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "teal": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "cobalt": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "violet": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "magenta": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "pink": "/demo-bikes/mtb/seatpost%20dropper.webp",
+        "brown": "/demo-bikes/mtb/seatpost%20dropper.webp"
+      }
+    },
+    {
+      "id": "anatomy_05",
+      "label": "Grip",
+      "group": "cockpit",
+      "category": "grip",
+      "description": "Grip membungkus bagian ujung setang yang digenggam. Permukaannya membantu tangan menahan posisi ketika menggerakkan setang. Jika grip berputar, robek, atau penutup ujung hilang, bengkel memeriksa jenis grip, kondisi penguncinya, dan ruang untuk kontrol. Penggantian dipilih sesuai ukuran dan tipe setang.",
+      "anchor": [
+        955.1009445100354,
+        224.4010618822659,
+        29,
+        7
+      ],
+      "exploded": [
+        1098,
+        416.99999999999994,
+        29,
+        7
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/grip.webp",
+        "black": "/demo-bikes/mtb/grip.webp",
+        "white": "/demo-bikes/mtb/grip.webp",
+        "gray": "/demo-bikes/mtb/grip.webp",
+        "silver": "/demo-bikes/mtb/grip.webp",
+        "blue": "/demo-bikes/mtb/grip.webp",
+        "olive": "/demo-bikes/mtb/grip.webp",
+        "cream": "/demo-bikes/mtb/grip.webp",
+        "yellow": "/demo-bikes/mtb/grip.webp",
+        "orange": "/demo-bikes/mtb/grip.webp",
+        "lime": "/demo-bikes/mtb/grip.webp",
+        "emerald": "/demo-bikes/mtb/grip.webp",
+        "teal": "/demo-bikes/mtb/grip.webp",
+        "cobalt": "/demo-bikes/mtb/grip.webp",
+        "violet": "/demo-bikes/mtb/grip.webp",
+        "magenta": "/demo-bikes/mtb/grip.webp",
+        "pink": "/demo-bikes/mtb/grip.webp",
+        "brown": "/demo-bikes/mtb/grip.webp"
+      }
+    },
+    {
+      "id": "anatomy_06",
+      "label": "Stem",
+      "group": "cockpit",
+      "category": "stem",
+      "description": "Stem menghubungkan setang ke batang fork. Panjang dan sudutnya ikut menentukan jangkauan tangan dari posisi duduk. Jika setang berubah posisi atau ada bunyi dari sambungannya, bengkel memeriksa baut, bidang jepit, dan kondisi kedua komponen. Penggantian membutuhkan diameter jepit yang sesuai di kedua ujung.",
+      "anchor": [
+        974.9037780401417,
+        252.01024894303384,
+        35,
+        21
+      ],
+      "exploded": [
+        1006.4999999999999,
+        423.99999999999994,
+        35,
+        21
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/stem.webp",
+        "black": "/demo-bikes/mtb/stem.webp",
+        "white": "/demo-bikes/mtb/stem.webp",
+        "gray": "/demo-bikes/mtb/stem.webp",
+        "silver": "/demo-bikes/mtb/stem.webp",
+        "blue": "/demo-bikes/mtb/stem.webp",
+        "olive": "/demo-bikes/mtb/stem.webp",
+        "cream": "/demo-bikes/mtb/stem.webp",
+        "yellow": "/demo-bikes/mtb/stem.webp",
+        "orange": "/demo-bikes/mtb/stem.webp",
+        "lime": "/demo-bikes/mtb/stem.webp",
+        "emerald": "/demo-bikes/mtb/stem.webp",
+        "teal": "/demo-bikes/mtb/stem.webp",
+        "cobalt": "/demo-bikes/mtb/stem.webp",
+        "violet": "/demo-bikes/mtb/stem.webp",
+        "magenta": "/demo-bikes/mtb/stem.webp",
+        "pink": "/demo-bikes/mtb/stem.webp",
+        "brown": "/demo-bikes/mtb/stem.webp"
+      }
+    },
+    {
+      "id": "anatomy_07",
+      "label": "Headset",
+      "group": "cockpit",
+      "category": "headset",
+      "description": "Headset berisi bantalan yang memungkinkan fork dan setang berputar di dalam head tube. Rakitan ini harus menahan beban saat sepeda dikendalikan dan direm. Jika kemudi terasa seret, berlekuk, atau oblak, bengkel memeriksa setelan bantalan dan kondisi komponennya. Servis dapat berupa penyetelan atau penggantian bantalan yang sesuai.",
+      "anchor": [
+        998.8394332939787,
+        280.9000014046062,
+        6,
+        23
+      ],
+      "exploded": [
+        981.4999999999999,
+        313.9999999999998,
+        6.00000000000006,
+        23.00000000000023
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/headset.webp",
+        "black": "/demo-bikes/mtb/headset.webp",
+        "white": "/demo-bikes/mtb/headset.webp",
+        "gray": "/demo-bikes/mtb/headset.webp",
+        "silver": "/demo-bikes/mtb/headset.webp",
+        "blue": "/demo-bikes/mtb/headset.webp",
+        "olive": "/demo-bikes/mtb/headset.webp",
+        "cream": "/demo-bikes/mtb/headset.webp",
+        "yellow": "/demo-bikes/mtb/headset.webp",
+        "orange": "/demo-bikes/mtb/headset.webp",
+        "lime": "/demo-bikes/mtb/headset.webp",
+        "emerald": "/demo-bikes/mtb/headset.webp",
+        "teal": "/demo-bikes/mtb/headset.webp",
+        "cobalt": "/demo-bikes/mtb/headset.webp",
+        "violet": "/demo-bikes/mtb/headset.webp",
+        "magenta": "/demo-bikes/mtb/headset.webp",
+        "pink": "/demo-bikes/mtb/headset.webp",
+        "brown": "/demo-bikes/mtb/headset.webp"
+      }
+    },
+    {
+      "id": "anatomy_08",
+      "label": "Setang",
+      "group": "cockpit",
+      "category": "handlebar",
+      "description": "Setang meneruskan gerak tangan ke kemudi dan menjadi tempat grip serta kontrol. Lebar dan bentuknya memengaruhi posisi tangan. Jika setang bengkok, retak, atau bergeser setelah benturan, bengkel memeriksa bentuk setang dan area penjepitannya. Penggantian juga harus menyediakan ruang untuk kontrol yang dipakai.",
+      "anchor": [
+        971.8353010625738,
+        214.84593811305206,
+        49,
+        56
+      ],
+      "exploded": [
+        858.5,
+        188,
+        49,
+        56
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/setang.webp",
+        "black": "/demo-bikes/mtb/setang.webp",
+        "white": "/demo-bikes/mtb/setang.webp",
+        "gray": "/demo-bikes/mtb/setang.webp",
+        "silver": "/demo-bikes/mtb/setang.webp",
+        "blue": "/demo-bikes/mtb/setang.webp",
+        "olive": "/demo-bikes/mtb/setang.webp",
+        "cream": "/demo-bikes/mtb/setang.webp",
+        "yellow": "/demo-bikes/mtb/setang.webp",
+        "orange": "/demo-bikes/mtb/setang.webp",
+        "lime": "/demo-bikes/mtb/setang.webp",
+        "emerald": "/demo-bikes/mtb/setang.webp",
+        "teal": "/demo-bikes/mtb/setang.webp",
+        "cobalt": "/demo-bikes/mtb/setang.webp",
+        "violet": "/demo-bikes/mtb/setang.webp",
+        "magenta": "/demo-bikes/mtb/setang.webp",
+        "pink": "/demo-bikes/mtb/setang.webp",
+        "brown": "/demo-bikes/mtb/setang.webp"
+      }
+    },
+    {
+      "id": "anatomy_09",
+      "label": "Shifter belakang",
+      "group": "transmission",
+      "category": "rear_shifter",
+      "description": "Shifter mengirim perintah perpindahan gigi ke derailleur belakang. Setiap posisi terindeks berkaitan dengan satu sproket pada sistem yang sesuai. Jika perpindahan terlambat atau klik shifter macet, bengkel memeriksa shifter, kabel dan rumah kabel pada sistem mekanis, serta keselarasan derailleur. Penggantian dipilih setelah penyebabnya diketahui.",
+      "anchor": [
+        1009.5696576151122,
+        266.3819803074215,
+        27,
+        19
+      ],
+      "exploded": [
+        1071,
+        522,
+        27,
+        19
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "black": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "white": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "gray": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "silver": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "blue": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "olive": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "cream": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "yellow": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "orange": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "lime": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "emerald": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "teal": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "cobalt": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "violet": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "magenta": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "pink": "/demo-bikes/mtb/shifter%20belakang.webp",
+        "brown": "/demo-bikes/mtb/shifter%20belakang.webp"
+      }
+    },
+    {
+      "id": "anatomy_10",
+      "label": "Tuas rem",
+      "group": "brakes",
+      "category": "brake_lever",
+      "description": "Tuas mengubah gerakan tangan menjadi perintah pengereman. Pada sistem hidraulik, gerakan ini menghasilkan tekanan yang diteruskan ke kaliper. Jika jarak tekan berubah, tuas terasa lembek, atau terlihat kebocoran, bengkel memeriksa tuas, selang, sambungan, dan kaliper. Sistem diperiksa sesuai manual rem sebelum dinyatakan layak digunakan.",
+      "anchor": [
+        998.0655253837072,
+        251.58339380943244,
+        39,
+        25
+      ],
+      "exploded": [
+        1098,
+        297.5,
+        39,
+        25
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/tuas%20rem.webp",
+        "black": "/demo-bikes/mtb/tuas%20rem.webp",
+        "white": "/demo-bikes/mtb/tuas%20rem.webp",
+        "gray": "/demo-bikes/mtb/tuas%20rem.webp",
+        "silver": "/demo-bikes/mtb/tuas%20rem.webp",
+        "blue": "/demo-bikes/mtb/tuas%20rem.webp",
+        "olive": "/demo-bikes/mtb/tuas%20rem.webp",
+        "cream": "/demo-bikes/mtb/tuas%20rem.webp",
+        "yellow": "/demo-bikes/mtb/tuas%20rem.webp",
+        "orange": "/demo-bikes/mtb/tuas%20rem.webp",
+        "lime": "/demo-bikes/mtb/tuas%20rem.webp",
+        "emerald": "/demo-bikes/mtb/tuas%20rem.webp",
+        "teal": "/demo-bikes/mtb/tuas%20rem.webp",
+        "cobalt": "/demo-bikes/mtb/tuas%20rem.webp",
+        "violet": "/demo-bikes/mtb/tuas%20rem.webp",
+        "magenta": "/demo-bikes/mtb/tuas%20rem.webp",
+        "pink": "/demo-bikes/mtb/tuas%20rem.webp",
+        "brown": "/demo-bikes/mtb/tuas%20rem.webp"
+      }
+    },
+    {
+      "id": "frame",
+      "label": "Frame",
+      "group": "structure",
+      "category": "frame",
+      "description": "Frame adalah struktur utama yang menghubungkan kemudi, roda belakang, seatpost, dan drivetrain. Bentuk serta dudukannya menentukan komponen yang bisa dipasang. Setelah benturan, bengkel memeriksa retak, penyok, ketidaksejajaran, dan kondisi dudukan di sekitar head tube, bottom bracket, serta dropout. Jika dicurigai ada kerusakan struktur, penggunaan dihentikan sampai frame dinilai oleh teknisi.",
+      "anchor": [
+        475.51889020070837,
+        380.14028270040217,
+        389,
+        265
+      ],
+      "exploded": [
+        503,
+        322.5,
+        389,
+        265
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/frame%20red.webp",
+        "black": "/demo-bikes/mtb/frame%20black.webp",
+        "white": "/demo-bikes/mtb/frame%20white.webp",
+        "gray": "/demo-bikes/mtb/frame%20gray.webp",
+        "silver": "/demo-bikes/mtb/frame%20silver.webp",
+        "blue": "/demo-bikes/mtb/frame%20blue.webp",
+        "olive": "/demo-bikes/mtb/frame%20olive.webp",
+        "cream": "/demo-bikes/mtb/frame%20cream.webp",
+        "yellow": "/demo-bikes/mtb/frame%20yellow.webp",
+        "orange": "/demo-bikes/mtb/frame%20orange.webp",
+        "lime": "/demo-bikes/mtb/frame%20lime.webp",
+        "emerald": "/demo-bikes/mtb/frame%20emerald.webp",
+        "teal": "/demo-bikes/mtb/frame%20teal.webp",
+        "cobalt": "/demo-bikes/mtb/frame%20cobalt.webp",
+        "violet": "/demo-bikes/mtb/frame%20violet.webp",
+        "magenta": "/demo-bikes/mtb/frame%20magenta.webp",
+        "pink": "/demo-bikes/mtb/frame%20pink.webp",
+        "brown": "/demo-bikes/mtb/frame%20brown.webp"
+      }
+    },
+    {
+      "id": "anatomy_12",
+      "label": "Fork suspensi",
+      "group": "cockpit",
+      "category": "fork",
+      "description": "Fork menahan roda depan dan ikut mengarahkan sepeda. Unit suspensi bergerak untuk meredam benturan dari permukaan. Jika ada kebocoran, goresan di tabung bergerak, kelonggaran, atau gerak tersendat, bengkel memeriksa seal, tabung, dan kelonggaran internal. Jenis servis mengikuti manual model fork.",
+      "anchor": [
+        1034.965761511216,
+        410.9268551336014,
+        80,
+        205
+      ],
+      "exploded": [
+        907.5,
+        419.49999999999994,
+        80,
+        205
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "black": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "white": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "gray": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "silver": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "blue": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "olive": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "cream": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "yellow": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "orange": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "lime": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "emerald": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "teal": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "cobalt": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "violet": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "magenta": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "pink": "/demo-bikes/mtb/fork%20suspensi.webp",
+        "brown": "/demo-bikes/mtb/fork%20suspensi.webp"
+      }
+    },
+    {
+      "id": "anatomy_13",
+      "label": "Roda depan",
+      "group": "wheels",
+      "category": "wheel",
+      "description": "Rakitan pelek, jari-jari, nipple, dan hub menahan beban serta berputar pada poros. Ban dipasang pada pelek. Jika roda oleng atau ada bunyi dari jari-jari, bengkel memeriksa kelurusan pelek, tegangan jari-jari, kelonggaran hub, dan kondisi poros. Penyetelan roda atau servis hub bergantung pada hasil pemeriksaan.",
+      "anchor": [
+        1032.1646989374262,
+        551.1681969070571,
+        235,
+        236
+      ],
+      "exploded": [
+        1164,
+        337,
+        235,
+        236
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "black": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "white": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "gray": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "silver": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "blue": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "olive": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "cream": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "yellow": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "orange": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "lime": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "emerald": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "teal": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "cobalt": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "violet": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "magenta": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "pink": "/demo-bikes/mtb/roda%20berjeruji.webp",
+        "brown": "/demo-bikes/mtb/roda%20berjeruji.webp"
+      }
+    },
+    {
+      "id": "anatomy_14",
+      "label": "Ban depan",
+      "group": "wheels",
+      "category": "tire",
+      "description": "Ban memberi traksi dan menjadi bagian yang menyentuh permukaan jalan. Bentuk tapak dan tekanan memengaruhi cara ban merespons medan. Jika terlihat retak, sobek, atau tekanan sering turun, bengkel memeriksa tapak, dinding ban, bead, dan sistem penahan udara. Sumber kebocoran diperiksa sebelum memutuskan tambal atau ganti.",
+      "anchor": [
+        1000.1646989374262,
+        520.1681969070571,
+        299,
+        298
+      ],
+      "exploded": [
+        1132,
+        625,
+        299,
+        298
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/ban.webp",
+        "black": "/demo-bikes/mtb/ban.webp",
+        "white": "/demo-bikes/mtb/ban.webp",
+        "gray": "/demo-bikes/mtb/ban.webp",
+        "silver": "/demo-bikes/mtb/ban.webp",
+        "blue": "/demo-bikes/mtb/ban.webp",
+        "olive": "/demo-bikes/mtb/ban.webp",
+        "cream": "/demo-bikes/mtb/ban.webp",
+        "yellow": "/demo-bikes/mtb/ban.webp",
+        "orange": "/demo-bikes/mtb/ban.webp",
+        "lime": "/demo-bikes/mtb/ban.webp",
+        "emerald": "/demo-bikes/mtb/ban.webp",
+        "teal": "/demo-bikes/mtb/ban.webp",
+        "cobalt": "/demo-bikes/mtb/ban.webp",
+        "violet": "/demo-bikes/mtb/ban.webp",
+        "magenta": "/demo-bikes/mtb/ban.webp",
+        "pink": "/demo-bikes/mtb/ban.webp",
+        "brown": "/demo-bikes/mtb/ban.webp"
+      }
+    },
+    {
+      "id": "anatomy_15",
+      "label": "Kaset belakang",
+      "group": "transmission",
+      "category": "cassette",
+      "description": "Kaset adalah tumpukan gear bulat di pusat roda belakang. Setiap gear, atau sproket, punya ukuran berbeda, sehingga perpindahan rantai mengubah seberapa ringan atau berat kayuhan. Kaset bertumpu pada bodi freehub, yaitu bagian hub belakang yang menjadi dudukan kaset. Jika rantai loncat pada gigi tertentu, bengkel memeriksa keausan rantai dan sproket, penguncian kaset, serta setelan perpindahan. Kaset pengganti dipilih menurut antarmuka freehub dan kapasitas sistem belakang.",
+      "anchor": [
+        299.698347107438,
+        630.2413417734558,
+        77,
+        81
+      ],
+      "exploded": [
+        400,
+        611,
+        77,
+        81
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/kaset.webp",
+        "black": "/demo-bikes/mtb/kaset.webp",
+        "white": "/demo-bikes/mtb/kaset.webp",
+        "gray": "/demo-bikes/mtb/kaset.webp",
+        "silver": "/demo-bikes/mtb/kaset.webp",
+        "blue": "/demo-bikes/mtb/kaset.webp",
+        "olive": "/demo-bikes/mtb/kaset.webp",
+        "cream": "/demo-bikes/mtb/kaset.webp",
+        "yellow": "/demo-bikes/mtb/kaset.webp",
+        "orange": "/demo-bikes/mtb/kaset.webp",
+        "lime": "/demo-bikes/mtb/kaset.webp",
+        "emerald": "/demo-bikes/mtb/kaset.webp",
+        "teal": "/demo-bikes/mtb/kaset.webp",
+        "cobalt": "/demo-bikes/mtb/kaset.webp",
+        "violet": "/demo-bikes/mtb/kaset.webp",
+        "magenta": "/demo-bikes/mtb/kaset.webp",
+        "pink": "/demo-bikes/mtb/kaset.webp",
+        "brown": "/demo-bikes/mtb/kaset.webp"
+      }
+    },
+    {
+      "id": "anatomy_16",
+      "label": "Bottom bracket",
+      "group": "transmission",
+      "category": "bottom_bracket",
+      "description": "Bottom bracket menempatkan bantalan crank di dalam bagian bawah frame. Bantalan ini membiarkan poros crank berputar saat pedal dikayuh. Jika putaran crank kasar atau ada kelonggaran, bengkel memeriksa bantalan dan sambungan crank. Bunyi kayuhan juga diperiksa pada pedal dan sambungan lain sebelum menetapkan penyebab.",
+      "anchor": [
+        637.6475796930342,
+        709.2162531662163,
+        27,
+        8
+      ],
+      "exploded": [
+        400.5,
+        398.99999999999994,
+        27,
+        8
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "black": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "white": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "gray": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "silver": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "blue": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "olive": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "cream": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "yellow": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "orange": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "lime": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "emerald": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "teal": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "cobalt": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "violet": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "magenta": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "pink": "/demo-bikes/mtb/bottom%20bracket.webp",
+        "brown": "/demo-bikes/mtb/bottom%20bracket.webp"
+      }
+    },
+    {
+      "id": "anatomy_17",
+      "label": "Lengan crank",
+      "group": "transmission",
+      "category": "crank_arm",
+      "description": "Sepasang lengan crank menghubungkan pedal ke poros crank. Lengan di sisi penggerak ikut meneruskan putaran menuju chainring. Jika lengan oblak, ulir pedal rusak, atau ada bunyi saat diberi beban, bengkel memeriksa sambungan poros, kondisi lengan, dan ulirnya. Panjang serta antarmuka crank dicocokkan saat mengganti.",
+      "anchor": [
+        691.9067296340023,
+        681.5088326318105,
+        38,
+        76
+      ],
+      "exploded": [
+        786,
+        568,
+        38,
+        76
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/lengan%20crank.webp",
+        "black": "/demo-bikes/mtb/lengan%20crank.webp",
+        "white": "/demo-bikes/mtb/lengan%20crank.webp",
+        "gray": "/demo-bikes/mtb/lengan%20crank.webp",
+        "silver": "/demo-bikes/mtb/lengan%20crank.webp",
+        "blue": "/demo-bikes/mtb/lengan%20crank.webp",
+        "olive": "/demo-bikes/mtb/lengan%20crank.webp",
+        "cream": "/demo-bikes/mtb/lengan%20crank.webp",
+        "yellow": "/demo-bikes/mtb/lengan%20crank.webp",
+        "orange": "/demo-bikes/mtb/lengan%20crank.webp",
+        "lime": "/demo-bikes/mtb/lengan%20crank.webp",
+        "emerald": "/demo-bikes/mtb/lengan%20crank.webp",
+        "teal": "/demo-bikes/mtb/lengan%20crank.webp",
+        "cobalt": "/demo-bikes/mtb/lengan%20crank.webp",
+        "violet": "/demo-bikes/mtb/lengan%20crank.webp",
+        "magenta": "/demo-bikes/mtb/lengan%20crank.webp",
+        "pink": "/demo-bikes/mtb/lengan%20crank.webp",
+        "brown": "/demo-bikes/mtb/lengan%20crank.webp"
+      }
+    },
+    {
+      "id": "anatomy_18",
+      "label": "Kaliper rem",
+      "group": "brakes",
+      "category": "brake_caliper",
+      "description": "Kaliper menahan kampas dan menekannya ke rotor saat pengereman. Rakitan dipasang pada frame atau fork dekat poros roda. Jika rem bergesekan, daya pengereman berubah, atau ada rembesan, bengkel memeriksa kondisi kampas, pergerakan piston, dan posisi kaliper terhadap rotor. Komponen yang terkontaminasi atau aus ditangani menurut manual rem.",
+      "anchor": [
+        1069.6918536009446,
+        651.1621898746623,
+        42,
+        25
+      ],
+      "exploded": [
+        883,
+        713,
+        42,
+        25
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "black": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "white": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "gray": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "silver": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "blue": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "olive": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "cream": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "yellow": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "orange": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "lime": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "emerald": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "teal": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "cobalt": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "violet": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "magenta": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "pink": "/demo-bikes/mtb/kaliper%20rem.webp",
+        "brown": "/demo-bikes/mtb/kaliper%20rem.webp"
+      }
+    },
+    {
+      "id": "anatomy_19",
+      "label": "Rantai",
+      "group": "transmission",
+      "category": "chain",
+      "description": "Rantai meneruskan putaran gear depan ke gear di roda belakang, sehingga kayuhan memutar roda. Mata rantai perlu bergerak lentur ketika melewati gear dan dua roda kecil pada derailleur. Mata rantai yang macet dapat membuat kayuhan tersendat. Jika rantai berkarat, kaku, atau sering melompat, bengkel memeriksa mata rantai dan mengukur keausan dengan alat yang sesuai. Kaset dan chainring juga diperiksa bila rantai sudah aus atau tetap melompat setelah diservis.",
+      "anchor": [
+        393.82231404958674,
+        704.6611293970025,
+        219,
+        47
+      ],
+      "exploded": [
+        605,
+        745.5,
+        219,
+        47
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/rantai.webp",
+        "black": "/demo-bikes/mtb/rantai.webp",
+        "white": "/demo-bikes/mtb/rantai.webp",
+        "gray": "/demo-bikes/mtb/rantai.webp",
+        "silver": "/demo-bikes/mtb/rantai.webp",
+        "blue": "/demo-bikes/mtb/rantai.webp",
+        "olive": "/demo-bikes/mtb/rantai.webp",
+        "cream": "/demo-bikes/mtb/rantai.webp",
+        "yellow": "/demo-bikes/mtb/rantai.webp",
+        "orange": "/demo-bikes/mtb/rantai.webp",
+        "lime": "/demo-bikes/mtb/rantai.webp",
+        "emerald": "/demo-bikes/mtb/rantai.webp",
+        "teal": "/demo-bikes/mtb/rantai.webp",
+        "cobalt": "/demo-bikes/mtb/rantai.webp",
+        "violet": "/demo-bikes/mtb/rantai.webp",
+        "magenta": "/demo-bikes/mtb/rantai.webp",
+        "pink": "/demo-bikes/mtb/rantai.webp",
+        "brown": "/demo-bikes/mtb/rantai.webp"
+      }
+    },
+    {
+      "id": "anatomy_20",
+      "label": "Chainring",
+      "group": "transmission",
+      "category": "chainring",
+      "description": "Chainring adalah piringan bergigi depan yang menarik rantai saat crank berputar. Ukuran gigi dan posisi chainring memengaruhi rasio dan jalur rantai. Jika rantai mudah lepas atau tersendat, bengkel memeriksa profil gigi, kelurusan, dudukan, serta kondisi rantai. Penggantian dicocokkan dengan standar crank, offset, dan ruang pada frame.",
+      "anchor": [
+        631.6517119244392,
+        689.8625428990135,
+        50,
+        53
+      ],
+      "exploded": [
+        664.5,
+        625,
+        50,
+        53
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/chainring.webp",
+        "black": "/demo-bikes/mtb/chainring.webp",
+        "white": "/demo-bikes/mtb/chainring.webp",
+        "gray": "/demo-bikes/mtb/chainring.webp",
+        "silver": "/demo-bikes/mtb/chainring.webp",
+        "blue": "/demo-bikes/mtb/chainring.webp",
+        "olive": "/demo-bikes/mtb/chainring.webp",
+        "cream": "/demo-bikes/mtb/chainring.webp",
+        "yellow": "/demo-bikes/mtb/chainring.webp",
+        "orange": "/demo-bikes/mtb/chainring.webp",
+        "lime": "/demo-bikes/mtb/chainring.webp",
+        "emerald": "/demo-bikes/mtb/chainring.webp",
+        "teal": "/demo-bikes/mtb/chainring.webp",
+        "cobalt": "/demo-bikes/mtb/chainring.webp",
+        "violet": "/demo-bikes/mtb/chainring.webp",
+        "magenta": "/demo-bikes/mtb/chainring.webp",
+        "pink": "/demo-bikes/mtb/chainring.webp",
+        "brown": "/demo-bikes/mtb/chainring.webp"
+      }
+    },
+    {
+      "id": "anatomy_21",
+      "label": "Rotor rem",
+      "group": "brakes",
+      "category": "brake_rotor",
+      "description": "Rotor adalah cakram pada hub yang dijepit kampas ketika rem digunakan. Cakram berputar bersama roda. Jika terdengar gesekan berkala atau pengereman berdenyut, bengkel memeriksa kelurusan, ketebalan, dudukan, dan kondisi permukaan rotor. Batas ketebalan dan kecocokan kampas ditentukan dari manual atau penandaan produk.",
+      "anchor": [
+        1119.309917355372,
+        637.2413417734558,
+        67,
+        67
+      ],
+      "exploded": [
+        1006.4999999999999,
+        692,
+        67,
+        67
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/rotor%20rem.webp",
+        "black": "/demo-bikes/mtb/rotor%20rem.webp",
+        "white": "/demo-bikes/mtb/rotor%20rem.webp",
+        "gray": "/demo-bikes/mtb/rotor%20rem.webp",
+        "silver": "/demo-bikes/mtb/rotor%20rem.webp",
+        "blue": "/demo-bikes/mtb/rotor%20rem.webp",
+        "olive": "/demo-bikes/mtb/rotor%20rem.webp",
+        "cream": "/demo-bikes/mtb/rotor%20rem.webp",
+        "yellow": "/demo-bikes/mtb/rotor%20rem.webp",
+        "orange": "/demo-bikes/mtb/rotor%20rem.webp",
+        "lime": "/demo-bikes/mtb/rotor%20rem.webp",
+        "emerald": "/demo-bikes/mtb/rotor%20rem.webp",
+        "teal": "/demo-bikes/mtb/rotor%20rem.webp",
+        "cobalt": "/demo-bikes/mtb/rotor%20rem.webp",
+        "violet": "/demo-bikes/mtb/rotor%20rem.webp",
+        "magenta": "/demo-bikes/mtb/rotor%20rem.webp",
+        "pink": "/demo-bikes/mtb/rotor%20rem.webp",
+        "brown": "/demo-bikes/mtb/rotor%20rem.webp"
+      }
+    },
+    {
+      "id": "anatomy_22",
+      "label": "Derailleur belakang",
+      "group": "transmission",
+      "category": "rear_derailleur",
+      "description": "Derailleur mengarahkan rantai ke sproket yang dipilih dan membantu menjaga ketegangan rantai. Letaknya di dekat kaset, terhubung ke frame melalui dudukan derailleur. Jika gigi sulit pindah atau posisi derailleur tampak miring setelah benturan, bengkel memeriksa hanger, kondisi pulley, dan setelan perpindahan. Jika perlu mengganti, kapasitas dan keluarga drivetrain dicocokkan.",
+      "anchor": [
+        314.4846517119244,
+        736.6360407897632,
+        49,
+        68
+      ],
+      "exploded": [
+        503,
+        745.5,
+        49,
+        68
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "black": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "white": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "gray": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "silver": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "blue": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "olive": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "cream": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "yellow": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "orange": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "lime": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "emerald": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "teal": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "cobalt": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "violet": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "magenta": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "pink": "/demo-bikes/mtb/derailleur%20belakang.webp",
+        "brown": "/demo-bikes/mtb/derailleur%20belakang.webp"
+      }
+    },
+    {
+      "id": "anatomy_23",
+      "label": "Pulley derailleur",
+      "group": "transmission",
+      "category": "derailleur_pulley",
+      "description": "Pulley adalah roda kecil pada cage derailleur yang memandu rantai. Pulley bagian atas dan bawah dapat memiliki fungsi dan bentuk yang berbeda. Jika pulley terasa seret, longgar, atau giginya aus, bengkel memeriksa putaran dan kelonggaran pulley. Bila diganti, posisi atas atau bawah dan model derailleur menjadi acuan.",
+      "anchor": [
+        306.89964580873675,
+        795.9646624497268,
+        28,
+        28
+      ],
+      "exploded": [
+        386.5,
+        494,
+        28,
+        28
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "black": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "white": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "gray": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "silver": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "blue": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "olive": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "cream": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "yellow": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "orange": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "lime": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "emerald": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "teal": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "cobalt": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "violet": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "magenta": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "pink": "/demo-bikes/mtb/pulley%20derailleur.webp",
+        "brown": "/demo-bikes/mtb/pulley%20derailleur.webp"
+      }
+    },
+    {
+      "id": "anatomy_24",
+      "label": "Pedal",
+      "group": "transmission",
+      "category": "pedal",
+      "description": "Pedal menjadi tumpuan kaki dan meneruskan tekanan kayuhan ke lengan crank. Bantalan atau bushing memungkinkannya berputar pada poros. Jika pedal berputar kasar, oblak, atau platform rusak, bengkel memeriksa poros, bantalan, dan ulir pada crank. Servis atau penggantian mengikuti tipe pedal dan sisi pemasangannya.",
+      "anchor": [
+        766.8234946871311,
+        732.0268537289953,
+        47,
+        8
+      ],
+      "exploded": [
+        544,
+        647.5,
+        47,
+        8
+      ],
+      "images": {
+        "red": "/demo-bikes/mtb/pedal.webp",
+        "black": "/demo-bikes/mtb/pedal.webp",
+        "white": "/demo-bikes/mtb/pedal.webp",
+        "gray": "/demo-bikes/mtb/pedal.webp",
+        "silver": "/demo-bikes/mtb/pedal.webp",
+        "blue": "/demo-bikes/mtb/pedal.webp",
+        "olive": "/demo-bikes/mtb/pedal.webp",
+        "cream": "/demo-bikes/mtb/pedal.webp",
+        "yellow": "/demo-bikes/mtb/pedal.webp",
+        "orange": "/demo-bikes/mtb/pedal.webp",
+        "lime": "/demo-bikes/mtb/pedal.webp",
+        "emerald": "/demo-bikes/mtb/pedal.webp",
+        "teal": "/demo-bikes/mtb/pedal.webp",
+        "cobalt": "/demo-bikes/mtb/pedal.webp",
+        "violet": "/demo-bikes/mtb/pedal.webp",
+        "magenta": "/demo-bikes/mtb/pedal.webp",
+        "pink": "/demo-bikes/mtb/pedal.webp",
+        "brown": "/demo-bikes/mtb/pedal.webp"
+      }
+    }
+  ],
+  "details": [
+    {
+      "label": "Pelek",
+      "image": "/demo-bikes/mtb/pelek.webp",
+      "description": "Pelek membentuk lingkar luar roda dan menjadi dudukan ban. Tarikan jari-jari menjaga posisinya terhadap hub. Jika terlihat penyok, retakan di lubang jari-jari, atau roda sulit diluruskan, bengkel memeriksa struktur dan kelurusan pelek. Pelek pengganti harus sesuai dengan ban, pola jari-jari, dan rakitan roda."
+    },
+    {
+      "label": "Jari-jari",
+      "image": "/demo-bikes/mtb/jari%20jari.webp",
+      "description": "Jari-jari menghubungkan pelek ke hub dan bekerja menahan tegangan. Arah anyaman dan panjangnya bergantung pada geometri rakitan roda. Jika ada jari-jari putus atau roda mulai oleng, bengkel memeriksa tegangan, nipple, serta kondisi pelek. Panjang dan tipe jari-jari dihitung sesuai hub, pelek, dan pola anyaman."
+    },
+    {
+      "label": "Hub",
+      "image": "/demo-bikes/mtb/hub%20roda.webp",
+      "description": "Hub berada di pusat roda dan memuat bantalan serta poros. Pada roda belakang, antarmuka hub juga berkaitan dengan sistem penggerak. Jika satu sisi roda terasa longgar atau putarannya kasar, bengkel memeriksa bantalan, poros, dan pengikatan roda. Servis atau penggantian disesuaikan dengan konstruksi hub dan standar roda."
+    },
+    {
+      "label": "Bodi freehub belakang",
+      "image": "/demo-bikes/mtb/bodi%20freehub.webp",
+      "description": "Bodi freehub menjadi dudukan kaset pada hub belakang. Mekanisme penguncinya meneruskan tenaga saat mengayuh dan memungkinkan roda berputar saat pesepeda berhenti mengayuh. Jika kayuhan sesekali tidak mencengkeram atau freehub tersendat, bengkel memeriksa mekanisme pengunci, bantalan, dan sambungannya dengan hub. Bodi pengganti harus sesuai dengan desain hub serta antarmuka kaset."
+    }
+  ]
+}
