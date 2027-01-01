@@ -25,6 +25,9 @@ Cara 2: Jika terjadi error permission
 ---
 ## Developing Stage
 
+[Panduan membuat dan mengganti API key Gemini untuk Bike Studio](README-GEMINI.md)
+
+
 sangat di mohon untuk per-member membuat branch untuk dirinya sendiri jangan pernah push di "origin main"!!!!  
 kita ga usah bikin branch per-feature tetapi per backend/frontend jika memang ada perubahan pada 2 folder itu  
 

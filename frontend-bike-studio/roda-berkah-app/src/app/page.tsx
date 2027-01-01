@@ -4,6 +4,8 @@ import SectionNavbar from "./_components/SectionNavbar";
 import './page.css'
 import Image from "next/image";
 import Footer from "./_components/Footer";
+import StudioBikeCarousel from "./_components/StudioBikeCarousel";
+import { instagramUrl, mapsUrl } from "./contact";
 
 export default function Home() {
   const sectionList: string[] = ['About Us', 'Community', 'Price list', 'Location'];
@@ -86,28 +88,17 @@ export default function Home() {
 function Hero() {
 
   return (
-    <div className='w-full relative aspect-1440/780 bg-[linear-gradient(to_bottom,#1B437A_0%,#1B437A_56%,#5382A3_77%,#B3D4D8_90%,#EBF4F2_100%)]'>
-      <div className='absolute z-20 left-[3.472vw] top-[2.5vw]'>
-        <div className='flex flex-row gap-x-[1.944vw] items-center'>
-          <p className='text-[0.833vw] max-sm:text-[1.666vw] font-medium tracking-[0.72px] text-accent-1-text'>Facebook</p>
-          <div className='h-px w-[1.66vw] bg-accent-2-subtle-text/40'></div>
-          <p className='text-[0.833vw] max-sm:text-[1.666vw] font-medium tracking-[0.72px] text-accent-1-text'>Instagram</p>
-          <div className='h-px w-[1.66vw] bg-accent-2-subtle-text/40'></div>
-          <p className='text-[0.833vw] max-sm:text-[1.666vw] font-medium tracking-[0.72px] text-accent-1-text'>Twitter</p>
-          <div className='h-px w-[1.66vw] bg-accent-2-subtle-text/40'></div>
-          <p className='text-[0.833vw] max-sm:text-[1.666vw] font-medium tracking-[0.72px] text-accent-1-text'>Youtube</p>
-        </div>
-      </div>
+    <div className='landing-hero w-full relative aspect-1440/780 bg-[linear-gradient(to_bottom,#1B437A_0%,#1B437A_56%,#5382A3_77%,#B3D4D8_90%,#EBF4F2_100%)]'>
 
       <div className='absolute z-40 bottom-0 flex flex-row w-full justify-center'>
-        <Image src='/assets/sepeda.png' width={500} height={300} className='w-[60.833vw] aspect-876/584' alt=""/>
+        <Image src='/assets/sepeda.png' width={500} height={300} className='landing-hero-bike w-[60.833vw] aspect-876/584' alt=""/>
       </div>
 
       <div className='absolute w-full z-10 top-0 max-sm:hidden'>
         <HeroCyclingPath />
       </div>
 
-      <p className='absolute z-20 w-full text-center font-manrope font-extrabold text-[2.22vw] max-sm:text-[3.33vw] tracking-[-0.95px] text-accent-2-subtle-text/60 top-[calc(15.38%)]'>
+      <p className='landing-hero-tagline absolute z-20 w-full text-center font-manrope font-extrabold text-[2.22vw] tracking-[-0.95px] text-accent-2-subtle-text/60 top-[calc(15.38%)]'>
         Ride Your Way Build Your Bike.
       </p>
 
@@ -444,8 +435,8 @@ const HeroCyclingPath = () => (
 function AboutUs({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   return (
-    <div ref={setRef} className='w-full aspect-1440/920 relative bg-linear-to-b from-[#ECF5F3] to-[#E8F3F1] py-[4.17vw] px-[6.94vw] -z-20'>
-      <div className='absolute w-full top-0 left-0 -z-10 max-sm:hidden'>
+    <div ref={setRef} className='landing-section landing-about w-full aspect-1440/920 relative isolate bg-linear-to-b from-[#ECF5F3] to-[#E8F3F1] py-[4.17vw] px-[6.94vw]'>
+      <div className='pointer-events-none absolute w-full top-0 left-0 -z-10 max-sm:hidden'>
         <AboutCyclingPath />
       </div>
 
@@ -458,11 +449,11 @@ function AboutUs({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
             <p className='text-[2.22vw] max-sm:text-[4.44vw] font-extrabold text-[#446692] tracking-[-0.64px]'>BENGKEL TOKO SEPEDA BIASA</p>
           </div>
 
-          <p className='text-[1.388vw] max-sm:text-[2.776vw] font-manrope font-semibold mb-[3.056vw]'>
+          <p className='landing-about-copy text-[1.388vw] font-manrope font-semibold mb-[3.056vw]'>
             Roda Berkah adalah bengkel dan toko sepeda terpecaya dengan menghadirkan sejuta kisah 
             di setiap perjalanan kamu. Kami memberikan perawatan, kenyamanan sampai kebutuhan 
             sepeda yang kamu butuhkan, kenali lebih dalam layanan kami dalam menjaga sepedamu 
-            untuk siap menemani petualangan hidup. <a href='#' className='underline text-primary-brand'>Learn More</a>
+            untuk siap menemani petualangan hidup. <a href={instagramUrl} target="_blank" rel="noopener noreferrer" className='underline text-primary-brand'>Learn More</a>
           </p>
 
           <div className='self-center flex flex-row w-fit gap-x-3.75'>
@@ -481,7 +472,7 @@ function AboutUs({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
         </div>
         <div className='flex-1 flex justify-center items-center'>
           
-          <div className='w-full max-w-[41.39vw] aspect-square overflow-hidden drop-shadow-[10px_10px_4px_rgba(0,0,0,0.25)] rounded-xl'>
+          <div className='landing-about-photo w-full max-w-[41.39vw] aspect-square overflow-hidden drop-shadow-[10px_10px_4px_rgba(0,0,0,0.25)] rounded-xl'>
             <Image src='/assets/cycling-activity.png' width={600} height={600} className='w-full h-full object-cover object-center' alt=''/>
           </div>
 
@@ -536,12 +527,12 @@ const AboutCyclingPath = () => (
 
 function Community({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
   return (
-    <div ref={setRef} className='w-full aspect-[1440/1316.13] relative pt-[3.611vw] pb-[7.829vw] bg-linear-to-b from-[#E8F3F1] via-[#E8F3F1] via-84% to-[#F4FAF7] -z-20'>
+    <div ref={setRef} className='landing-section landing-community w-full aspect-[1440/1316.13] relative pt-[3.611vw] pb-[7.829vw] bg-linear-to-b from-[#E8F3F1] via-[#E8F3F1] via-84% to-[#F4FAF7] -z-20'>
       <div className='w-full absolute top-0 -z-10 max-sm:hidden'>
         <CommunityCyclingPath />
       </div>
 
-      <div className='w-full flex flex-col items-center mb-[3.611vw]'>
+      <div className='landing-community-heading w-full flex flex-col items-center mb-[3.611vw]'>
         <p className='text-[3.888vw] font-manrope text-primary-brand font-extrabold tracking-[-1.12px] leading-[1.119em]'>
           RABOO RABOO.
         </p>
@@ -554,7 +545,7 @@ function Community({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
         <CommunityCollage />
       </div>
 
-      <div className='flex flex-row items-center'>
+      <div className='landing-community-story flex flex-row items-center'>
         <div className='ml-[12.777vw] mr-[6.666vw]'>
           <p className='text-[2.777vw] font-manrope font-extrabold text-primary-brand tracking-[1.04px] mb-[1.027vw]'>
             SETIAP HARI RABU
@@ -708,7 +699,7 @@ function PriceList({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
   };
 
   return (
-    <div ref={setRef} className='w-full aspect-1440/613 relative py-[3.923vw] max-sm:py-[11.769vw] px-[4.444vw] max-sm:px-[13.332vw] flex flex-col items-end bg-accent-1-text overflow-clip'>
+    <div ref={setRef} className='landing-section landing-prices w-full aspect-1440/613 relative py-[3.923vw] px-[4.444vw] flex flex-col items-end bg-accent-1-text overflow-clip'>
       <div className='w-[73.863vw] absolute mask-[linear-gradient(to_bottom,black_75%,transparent_85%,transparent_100%)] top-[-1.05vw] left-[-6.624px] max-sm:hidden'>
         <PriceListCyclingPath />
       </div>
@@ -737,7 +728,8 @@ function PriceList({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
         <ServicePriceDetails />
       </div>
 
-      <button className='self-center flex flex-col items-center cursor-pointer z-10' onClick={toggleOpenDetails}> {/**The z-index is needed because the container is using overflow-clip */}
+      <button type="button" className='landing-prices-toggle self-center flex flex-col items-center cursor-pointer z-10'
+        aria-expanded={isDetailCollaseOpen} onClick={toggleOpenDetails}>
         <p className='text-[1.666vw] max-sm:text-[calc(1.666vw*3)] font-manrope font-extrabold leading-[1.45em] text-[hsla(215,63%,16%,80%)] mb-[0.763vw]'>
           {isDetailCollaseOpen ? 'Lihat Lebih Sedikit' : 'Lihat Selengkapnya'}
         </p>
@@ -1063,16 +1055,11 @@ function ServicePriceDetails() {
         ))}
       </div>
 
-      <div className={'w-full flex flex-row max-sm:flex-col max-sm:gap-y-[calc(1.666vw*2)] justify-between ' + 
-        'items-end max-sm:items-center pt-[1.666vw] max-sm:pt-[calc(1.666vw*2)] shadow-[inset_0_1px_0_0_#0B1C33]'}>
-        <p className={'w-[46.666vw] max-sm:w-full text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap ' + 
+      <div className='w-full pt-[1.666vw] max-sm:pt-[calc(1.666vw*2)]'>
+        <p className={'landing-price-note w-[46.666vw] max-sm:w-full text-[1.388vw] text-wrap ' +
           'font-manrope font-extrabold text-[#0B1C33] leading-[1.45em]'}>
           Harga bertanda “mulai” mengikuti pekerjaan yang diperlukan. Konfirmasi biaya akhir dan kebutuhan sparepart di workshop.
         </p>
-
-        <a className='block text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap text-center font-manrope font-extrabold text-white bg-primary-brand leading-[1.45em] p-[1.041vw] max-sm:p-[calc(1.041vw*2)] rounded-[0.694vw] max-sm:rounded-[calc(0.694vw*2)]'>
-          Kunjungi workshop
-        </a>
       </div>
     </div>
   );
@@ -1100,7 +1087,8 @@ function BikeComponentServicePriceDetailsCard({cardContent}: {cardContent: BikeC
 
         <p className="card-title">{componentName}</p>
 
-        <button className='dropdown-btn cursor-pointer' onClick={toggleDetails}>
+        <button type="button" className='dropdown-btn cursor-pointer' aria-label={componentName}
+          aria-expanded={detailsAreOpen} onClick={toggleDetails}>
           <DownArrow />
         </button>
       </div>
@@ -1148,7 +1136,7 @@ function DownArrow() {
 function Location({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
 
   return (
-    <div ref={setRef} className='w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center bg-[#F4FAF7] pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
+    <div ref={setRef} className='landing-section landing-location w-full aspect-1440/772 relative flex flex-row max-sm:flex-col justify-between items-center bg-[#F4FAF7] pt-[6.12vw] pb-[8.046vw] pr-[4.374vw] pl-[8.333vw] overflow-clip'>
       <div className='w-full absolute mask-[linear-gradient(to_bottom,transparent_1%,black_8%,black_100%)] top-0 left-[5px] max-sm:hidden'>
         <LocationCyclingPath />
       </div>
@@ -1174,17 +1162,18 @@ function Location({setRef}: {setRef: React.RefObject<HTMLDivElement | null>}) {
           </p>
         </div>
 
-        <p className='hidden max-sm:block text-[calc(1.388vw*2)] text-center text-wrap font-manrope font-bold text-primary-text'>
+        <p className='landing-mobile-address hidden max-sm:block text-center text-wrap font-manrope font-bold text-primary-text'>
           Jl. Darmokali No.53, RT.004/RW.04, Darmo, Kec. Wonokromo, Surabaya, Jawa Timur 60241
         </p>
 
       </div>
 
-      <div className='@container relative w-[56.527vw] max-sm:w-[calc(56.527vw*1.5)] aspect-814/568 bg-[url(/assets/roda-berkah-map.png)] bg-cover px-[3.958vw] py-[1.666vw] rounded-[1.111vw] max-sm:rounded-[calc(1.111vw*3)]'>
+      <a href={mapsUrl} target="_blank" rel="noopener noreferrer" aria-label="Buka lokasi Roda Berkah di Google Maps"
+        className='landing-map @container relative block w-[56.527vw] aspect-814/568 bg-[url(/assets/roda-berkah-map.png)] bg-cover px-[3.958vw] py-[1.666vw] rounded-[1.111vw] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary-brand'>
         <div className='absolute w-[10.728cqw] top-[calc(42.957%)] left-[calc(47.051%)]'>
           <RodaBerkahLocationPin />
         </div>
-      </div>
+      </a>
     </div>
   )
 }
@@ -1241,157 +1230,29 @@ const LocationCyclingPath = () => (
 );
 
 function BikeStudio() {
-
   return (
-    <div className='w-full flex flex-col items-center relative aspect-1440/1262 pb-[7.439vw] max-sm:pb-[calc(7.439vw*2)] bg-linear-to-b from-[#F4FAF7] via-[#F4FAF7] via-78% to-page overflow-clip'>
-
-      <div className='absolute top-[calc(3%)] left-[calc(4.444%)]'>
-        <p className='text-[2.368vw] max-sm:text-[calc(2.368vw*1.5)] font-manrope font-extrabold text-primary-brand'>
-          EVERY DETAIL MATTERS.
-        </p>
-        <p className='text-[2.368vw] max-sm:text-[calc(2.368vw*1.5)] font-manrope font-extrabold text-[#496995] mt-[calc(-10px+0.347vw)]'>
-          KENALI SEPEDAMU.
-        </p>
-      </div>
-      
-      <div className='absolute w-[25.624vw] max-sm:w-[calc(25.624vw*1.5)] top-[calc(4.03%)] right-[calc(6.041%)]'>
-        <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*1.75)] text-wrap font-manrope text-primary-brand'>
-          Kecil bagi mata. Penting bagi perjalanan. Jelajahi bagian sepeda dan pahami perannya, 
-          satu per satu.
+    <section aria-label="Kenali sepedamu" className="landing-studio w-full px-[4.444vw] pt-[4vw] pb-[7.439vw] max-sm:py-[10vw] bg-linear-to-b from-[#F4FAF7] via-[#F4FAF7] via-78% to-page">
+      <div className="flex flex-wrap items-start justify-between gap-4">
+        <div className="text-[2.368vw] max-sm:text-[5vw] font-manrope font-extrabold leading-tight">
+          <p className="text-primary-brand">EVERY DETAIL MATTERS.</p>
+          <p className="text-[#496995]">KENALI SEPEDAMU.</p>
+        </div>
+        <p className="max-w-[26vw] max-sm:max-w-full text-[1.388vw] max-sm:text-[3.5vw] font-manrope text-primary-brand">
+          Kecil bagi mata. Penting bagi perjalanan. Jelajahi bagian sepeda dan pahami perannya, satu per satu.
         </p>
       </div>
 
-      <div className='@container-size w-[83.33vw] max-sm:w-[calc(83.33vw*1.25)] aspect-1200/620 relative mt-[21.045vw] max-sm:mt-[calc(21.045vw*1.25)] mb-[4.166vw] max-sm:mb-[calc(4.166vw*2)]'>
+      <StudioBikeCarousel />
 
-        <Image src='/assets/sepeda.png' width={1200} height={900} className='absolute w-[63.333cqw] aspect-[760/506.66] top-[calc(8.87%)] left-[calc(18.333%)]' alt=''/>
-      
-        <div className='absolute flex flex-col items-center -top-[calc(5.998%)] left-[calc(19.583%)]'>
-          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
-            Sadel
-          </p>
-
-          <div className='relative rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED]'>
-            <Image src='/assets/saddle-crop.png' width={200} height={200} className='w-[10.833cqw] aspect-130/95' alt=""/>
-            <div className='absolute w-[3.02cqw] left-[calc(96.153%)] top-[calc(91.778%)]'>
-              <Arrow_1 />
-            </div>
-          </div>
-        </div>
-      
-        <div className='absolute flex flex-col items-center -top-[calc(3.256%)] right-[calc(7.749%)]'>
-          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
-            Kendali
-          </p>
-
-          <div className='relative rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED]'>
-            <Image src='/assets/handle-crop.png' width={200} height={200} className='w-[12.499cqw] aspect-150/105' alt=""/>
-            <div className='absolute w-[5.692cqw] right-[calc(99.83%)] top-[calc(85.714%)]'>
-              <Arrow_3 />
-            </div>
-          </div>
-        </div>
-
-        <div className='absolute flex flex-col items-center bottom-[calc(4.869%)] left-[calc(6.666%)]'>
-          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
-            Penggerak
-          </p>
-
-          <div className='relative'>
-            <div className='rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED] overflow-clip'>
-              <Image src='/assets/penggerak-crop.png' width={200} height={200} className='w-[12.499cqw] aspect-150/105' alt=""/>
-            </div>
-            <div className='absolute w-[10.967cqw] left-[calc(97.33%)] bottom-[calc(91.428%)]'>
-              <Arrow_2 />
-            </div>
-          </div>
-        </div>
-
-        <div className='absolute flex flex-col items-center bottom-[calc(13.74%)] right-[calc(6.249%)]'>
-          <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] font-manrope font-extrabold text-primary-text'>
-            Roda
-          </p>
-
-          <div className='relative flex flex-row items-center'>
-            <div className='w-[2.648cqw]'>
-              <Arrow_4 />
-            </div>
-            <div className='rounded-[1.666cqw] ring-1 ring-[#003B7E] bg-[#E0EEED] overflow-clip'>
-              <Image src='/assets/wheel-crop.png' width={200} height={200} className='w-[10.833cqw] aspect-130/129' alt=""/>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <div className='w-[53.194vw] max-sm:w-[calc(53.194vw*1.5)] flex flex-col items-center mb-[2.638vw] max-sm:mb-[calc(2.638vw*2)]'>
-        <div className='w-[22.453vw] max-sm:w-[calc(22.453vw*1.5)] h-px bg-primary-brand mb-[0.959vw] max-sm:mb-[calc(0.959vw*2)]'></div>
-        <p className='text-[1.388vw] max-sm:text-[calc(1.388vw*2)] text-wrap text-justify font-manrope font-bold text-primary-brand'>
-          Kenali setiap elemen yang menyatukan tubuhmu dengan jalan—mulai dari posisi dan kendali 
-          sebagai titik kontak, sistem penggerak yang meneruskan tenaga kayuhan dari pedal ke roda, 
-          hingga roda dan ban yang menemani sepanjang perjalananmu.
+      <div className="mx-auto flex max-w-[54vw] max-sm:max-w-full flex-col items-center gap-[2.638vw] max-sm:gap-[5vw]">
+        <p className="text-[1.388vw] max-sm:text-[3.5vw] text-center font-manrope font-bold text-primary-brand">
+          Kenali posisi duduk dan kendali sepeda. Lihat cara sistem penggerak meneruskan tenaga dari pedal ke roda,
+          serta peran roda dan ban sepanjang perjalanan.
         </p>
+        <a className="landing-studio-cta py-[1.145vw] px-[2.638vw] max-sm:py-3 max-sm:px-5 bg-primary-brand text-[1.666vw] max-sm:text-[4vw] font-manrope font-extrabold text-accent-1-text rounded-[1.041vw] max-sm:rounded-xl" href="/customize">
+          Bike Studio
+        </a>
       </div>
-
-      <a className='py-[1.145vw] px-[2.638vw] max-sm:py-[calc(1.145vw*2)] max-sm:px-[calc(2.638vw*2)] bg-primary-brand text-[1.666vw] max-sm:text-[calc(1.666vw*2)] font-manrope font-extrabold text-accent-1-text rounded-[1.041vw] max-sm:rounded-[calc(1.041vw*2)]' href='#'>
-        Bike Studio
-      </a>
-
-    </div>
-  )
+    </section>
+  );
 }
-
-const Arrow_1 = () => (
-  <svg
-    className='w-full aspect-35/21'
-    viewBox="0 0 35 21"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M0.414062 0.910156L0.000259548 1.82052L33.0003 16.8205L33.4141 15.9102L33.8279 14.9998L0.827865 -0.000210226L0.414062 0.910156ZM33.7652 16.8465C34.2823 16.6526 34.5443 16.0762 34.3504 15.559L31.1903 7.13207C30.9964 6.61495 30.4199 6.35294 29.9028 6.54686C29.3857 6.74079 29.1237 7.3172 29.3176 7.83432L32.1266 15.325L24.636 18.1339C24.1189 18.3279 23.8569 18.9043 24.0508 19.4214C24.2447 19.9385 24.8211 20.2005 25.3382 20.0066L33.7652 16.8465Z"
-      fill="#003B7E"
-    />
-  </svg>
-);
-
-const Arrow_3 = () => (
-  <svg
-    className='w-full aspect-67/28'
-    viewBox="0 0 67 28"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M66 0.951172L65.6926 -0.000398636L0.692569 20.9996L0.999999 21.9512L1.30743 22.9027L66.3074 1.90274L66 0.951172ZM0.109751 21.4957C-0.141803 21.9874 0.052851 22.5899 0.544523 22.8414L8.55676 26.9407C9.04843 27.1923 9.65093 26.9976 9.90248 26.5059C10.154 26.0143 9.95938 25.4118 9.46771 25.1602L2.34572 21.5164L5.98953 14.3944C6.24108 13.9027 6.04643 13.3002 5.55476 13.0487C5.06309 12.7971 4.46059 12.9918 4.20903 13.4835L0.109751 21.4957Z"
-      fill="#003B7E"
-    />
-  </svg>
-);
-
-const Arrow_2 = () => (
-  <svg
-    className='w-full aspect-117/69'
-    viewBox="0 0 117 69"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M0.486328 67.4668L0.972616 68.3406L115.973 4.3406L115.486 3.4668L115 2.593L4.02033e-05 66.593L0.486328 67.4668ZM116.448 3.74081C116.599 3.20967 116.291 2.65641 115.76 2.50507L107.105 0.0389693C106.574 -0.112362 106.02 0.195537 105.869 0.726685C105.718 1.25783 106.026 1.81109 106.557 1.96242L114.251 4.15452L112.058 11.8483C111.907 12.3795 112.215 12.9327 112.746 13.0841C113.277 13.2354 113.831 12.9275 113.982 12.3963L116.448 3.74081Z"
-      fill="#003B7E"
-    />
-  </svg>
-);
-
-const Arrow_4 = () => (
-  <svg
-    className='w-full aspect-33/15'
-    viewBox="0 0 33 15"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M32 12.8057L32.2203 11.8302L1.22026 4.83022L1 5.80566L0.77974 6.78111L31.7797 13.7811L32 12.8057ZM0.466009 4.96018C-0.000942676 5.25509 -0.140404 5.87271 0.154514 6.33966L4.96045 13.9491C5.25537 14.416 5.87298 14.5555 6.33993 14.2606C6.80688 13.9656 6.94634 13.348 6.65143 12.8811L2.37948 6.11716L9.14339 1.84522C9.61034 1.5503 9.74981 0.932685 9.45489 0.465734C9.15997 -0.00121624 8.54236 -0.140678 8.07541 0.154239L0.466009 4.96018Z"
-      fill="#003B7E"
-    />
-  </svg>
-);

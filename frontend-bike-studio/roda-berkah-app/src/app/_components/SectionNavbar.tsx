@@ -1,50 +1,42 @@
 import Image from "next/image";
-import '../globals.css';
-import React from "react";
+import Link from "next/link";
+import {useRef,useState,type RefObject} from "react";
 
-interface SectionListWithRef {
-  sectionName: string,
-  sectionRef: React.RefObject<HTMLDivElement | null>
-}
+type Section = {
+  sectionName: string;
+  sectionRef: RefObject<HTMLDivElement | null>;
+};
 
-function SectionNavbar({currentSection, sectionListWithRef}: {currentSection: string | null, sectionListWithRef: SectionListWithRef[]}) {
+export default function SectionNavbar({currentSection,sectionListWithRef}:{
+  currentSection:string|null;
+  sectionListWithRef:Section[];
+}){
+  const [menuOpen,setMenuOpen]=useState(false);
+  const menuButton=useRef<HTMLButtonElement>(null);
 
-  return (
-    <div className='w-full aspect-1440/100 sticky top-0 px-[6.944vw] py-[2.292vw] flex flex-row justify-between items-center bg-page z-50'>
-      <Image src='/assets/roda-berkah-logo.png' width={500} height={300} className='w-[13.88vw] max-sm:w-[20.82vw] aspect-auto object-cover' alt="" />
-
-      <div className='flex flex-row justify-end items-center'>
-        <div className='flex flex-row mr-[2.77vw] gap-x-[2.5vw] items-end'>
-          {sectionListWithRef.map(({sectionName, sectionRef}, index) => (
-            <SectionNav key={index} sectionName={sectionName} currentSection={currentSection} sectionRef={sectionRef}/>
-          ))}
-        </div>
-
-        <a className='flex justify-center items-center w-[10.833vw] max-sm:w-[16.249vw] aspect-156/59 bg-primary-brand rounded-[1.388vw] font-medium text-[1.388vw] max-sm:text-[2.082vw] text-accent-1-text' href='#'>
-          Bike Studio
-        </a>
-      </div>
+  return <header className="site-bar landing-nav" onKeyDown={event=>{
+    if(event.key==="Escape"&&menuOpen){
+      setMenuOpen(false);
+      menuButton.current?.focus();
+    }
+  }}>
+    <Image src="/assets/roda-berkah-logo.png" width={4096} height={700}
+      sizes="(max-width: 639px) 116px, 178px" className="site-bar-logo" alt="Roda Berkah"/>
+    <div className="landing-nav-actions">
+      <button type="button" className="landing-nav-menu" ref={menuButton} aria-expanded={menuOpen}
+        aria-controls="landing-nav-sections" onClick={()=>setMenuOpen(open=>!open)}>Menu</button>
+      <nav id="landing-nav-sections" aria-label="Bagian landing page"
+        className={"landing-nav-sections"+(menuOpen?" is-open":"")}>
+        {sectionListWithRef.map(({sectionName,sectionRef})=>
+          <button key={sectionName} type="button" aria-current={currentSection===sectionName?"location":undefined}
+            onClick={()=>{
+              setMenuOpen(false);
+              const behavior=window.matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth";
+              sectionRef.current?.scrollIntoView({behavior});
+            }}>{sectionName}</button>
+        )}
+      </nav>
+      <Link className="landing-nav-studio" href="/customize">Bike Studio</Link>
     </div>
-  )
+  </header>;
 }
-
-function SectionNav({currentSection, sectionName, sectionRef}: {currentSection: string | null, sectionName: string, sectionRef: React.RefObject<HTMLDivElement | null>}){
-
-  return (
-    <button className='flex flex-col items-center cursor-pointer' onClick={() => sectionRef.current?.scrollIntoView({ behavior: "smooth" })}>
-      <p className={'block text-[1.388vw] max-sm:text-[2.082vw] font-medium ' +
-                    (currentSection === sectionName ? 'text-accent-2-text' : 'text-primary-text')
-      }>
-        {sectionName}
-      </p>
-
-      {currentSection === sectionName ? (
-        <div className='mt-[0.694vw] h-[0.138vw] w-[2.77vw] bg-primary-text'></div>
-      ) : (
-        <></>
-      )}
-    </button>
-  )
-}
-
-export default SectionNavbar

@@ -16,6 +16,29 @@
 
 :root {
   @apply font-inter;
+  --site-bar-height: clamp(52px, 5vw, 64px);
+  --site-bar-gutter: clamp(20px, 5vw, 96px);
+}
+
+.site-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: var(--site-bar-height);
+  padding-inline: var(--site-bar-gutter);
+  background: #f4faf7;
+  border-bottom: 1px solid #d7e5e6;
+}
+
+.site-bar-logo {
+  display: block;
+  width: clamp(116px, 15vw, 178px);
+  height: auto;
+}
+
+@media (width < 640px) {
+  :root { --site-bar-height: 56px; --site-bar-gutter: 16px; }
 }
 
 body {

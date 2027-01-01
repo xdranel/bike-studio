@@ -3,6 +3,9 @@ name: bike-studio
 services:
   web:
     build: ./frontend-bike-studio/roda-berkah-app
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
     depends_on:
       api:
         condition: service_healthy

@@ -1,0 +1,412 @@
+{
+  "mtb": {
+    "label": "MTB Trek Marlin",
+    "style": "hardtail",
+    "profileId": "mtb_trek_marlin_7_gen_3_reference",
+    "defaultColor": "red",
+    "colors": {
+      "red": {
+        "label": "Merah",
+        "hex": "#BB2537"
+      },
+      "black": {
+        "label": "Hitam",
+        "hex": "#293641"
+      },
+      "white": {
+        "label": "Putih",
+        "hex": "#F2F2EF"
+      },
+      "gray": {
+        "label": "Abu grafit",
+        "hex": "#555B63"
+      },
+      "silver": {
+        "label": "Perak",
+        "hex": "#AAB2BB"
+      },
+      "blue": {
+        "label": "Biru",
+        "hex": "#177DA8"
+      },
+      "olive": {
+        "label": "Hijau zaitun",
+        "hex": "#748568"
+      },
+      "cream": {
+        "label": "Krem",
+        "hex": "#E5D3AD"
+      },
+      "yellow": {
+        "label": "Kuning",
+        "hex": "#E7B92D"
+      },
+      "orange": {
+        "label": "Oranye",
+        "hex": "#E77932"
+      },
+      "lime": {
+        "label": "Hijau limau",
+        "hex": "#91B93A"
+      },
+      "emerald": {
+        "label": "Hijau zamrud",
+        "hex": "#197A4E"
+      },
+      "teal": {
+        "label": "Toska",
+        "hex": "#149F9B"
+      },
+      "cobalt": {
+        "label": "Biru kobalt",
+        "hex": "#3458C9"
+      },
+      "violet": {
+        "label": "Ungu violet",
+        "hex": "#7846B5"
+      },
+      "magenta": {
+        "label": "Magenta",
+        "hex": "#AD377F"
+      },
+      "pink": {
+        "label": "Merah muda",
+        "hex": "#D76891"
+      },
+      "brown": {
+        "label": "Cokelat",
+        "hex": "#784B36"
+      }
+    },
+    "anatomyUrl": "/demo-bikes/mtb/anatomy.json",
+    "previewUrl": "/demo-bikes/mtb/full%20sepeda%20red.webp"
+  },
+  "folding_bike": {
+    "label": "Folding Bike",
+    "style": "lipat",
+    "profileId": "folding_bike_brompton_c_line_explore_6_reference",
+    "defaultColor": "brown",
+    "colors": {
+      "red": {
+        "label": "Merah",
+        "hex": "#BB2537"
+      },
+      "black": {
+        "label": "Hitam",
+        "hex": "#293641"
+      },
+      "white": {
+        "label": "Putih",
+        "hex": "#F2F2EF"
+      },
+      "gray": {
+        "label": "Abu grafit",
+        "hex": "#555B63"
+      },
+      "silver": {
+        "label": "Perak",
+        "hex": "#AAB2BB"
+      },
+      "blue": {
+        "label": "Biru",
+        "hex": "#177DA8"
+      },
+      "olive": {
+        "label": "Hijau zaitun",
+        "hex": "#748568"
+      },
+      "cream": {
+        "label": "Krem",
+        "hex": "#E5D3AD"
+      },
+      "yellow": {
+        "label": "Kuning",
+        "hex": "#E7B92D"
+      },
+      "orange": {
+        "label": "Oranye",
+        "hex": "#E77932"
+      },
+      "lime": {
+        "label": "Hijau limau",
+        "hex": "#91B93A"
+      },
+      "emerald": {
+        "label": "Hijau zamrud",
+        "hex": "#197A4E"
+      },
+      "teal": {
+        "label": "Toska",
+        "hex": "#149F9B"
+      },
+      "cobalt": {
+        "label": "Biru kobalt",
+        "hex": "#3458C9"
+      },
+      "violet": {
+        "label": "Ungu violet",
+        "hex": "#7846B5"
+      },
+      "magenta": {
+        "label": "Magenta",
+        "hex": "#AD377F"
+      },
+      "pink": {
+        "label": "Merah muda",
+        "hex": "#D76891"
+      },
+      "brown": {
+        "label": "Cokelat",
+        "hex": "#784B36"
+      }
+    },
+    "anatomyUrl": "/demo-bikes/folding_bike/anatomy.json",
+    "previewUrl": "/demo-bikes/folding_bike/full%20sepeda%20brown.webp"
+  },
+  "road_bike": {
+    "label": "Road Bike Orbea",
+    "style": "endurance",
+    "profileId": "road_bike_orbea_avant_h30_2020_k103_reference",
+    "defaultColor": "blue",
+    "colors": {
+      "red": {
+        "label": "Merah",
+        "hex": "#BB2537"
+      },
+      "black": {
+        "label": "Hitam",
+        "hex": "#293641"
+      },
+      "white": {
+        "label": "Putih",
+        "hex": "#F2F2EF"
+      },
+      "gray": {
+        "label": "Abu grafit",
+        "hex": "#555B63"
+      },
+      "silver": {
+        "label": "Perak",
+        "hex": "#AAB2BB"
+      },
+      "blue": {
+        "label": "Biru",
+        "hex": "#177DA8"
+      },
+      "olive": {
+        "label": "Hijau zaitun",
+        "hex": "#748568"
+      },
+      "cream": {
+        "label": "Krem",
+        "hex": "#E5D3AD"
+      },
+      "yellow": {
+        "label": "Kuning",
+        "hex": "#E7B92D"
+      },
+      "orange": {
+        "label": "Oranye",
+        "hex": "#E77932"
+      },
+      "lime": {
+        "label": "Hijau limau",
+        "hex": "#91B93A"
+      },
+      "emerald": {
+        "label": "Hijau zamrud",
+        "hex": "#197A4E"
+      },
+      "teal": {
+        "label": "Toska",
+        "hex": "#149F9B"
+      },
+      "cobalt": {
+        "label": "Biru kobalt",
+        "hex": "#3458C9"
+      },
+      "violet": {
+        "label": "Ungu violet",
+        "hex": "#7846B5"
+      },
+      "magenta": {
+        "label": "Magenta",
+        "hex": "#AD377F"
+      },
+      "pink": {
+        "label": "Merah muda",
+        "hex": "#D76891"
+      },
+      "brown": {
+        "label": "Cokelat",
+        "hex": "#784B36"
+      }
+    },
+    "anatomyUrl": "/demo-bikes/road_bike/anatomy.json",
+    "previewUrl": "/demo-bikes/road_bike/full%20sepeda%20blue.webp"
+  },
+  "fixie": {
+    "label": "Fixie STATE",
+    "style": "track",
+    "profileId": "fixie_state_4130_track_visual_reference",
+    "defaultColor": "black",
+    "colors": {
+      "red": {
+        "label": "Merah",
+        "hex": "#BB2537"
+      },
+      "black": {
+        "label": "Hitam",
+        "hex": "#293641"
+      },
+      "white": {
+        "label": "Putih",
+        "hex": "#F2F2EF"
+      },
+      "gray": {
+        "label": "Abu grafit",
+        "hex": "#555B63"
+      },
+      "silver": {
+        "label": "Perak",
+        "hex": "#AAB2BB"
+      },
+      "blue": {
+        "label": "Biru",
+        "hex": "#177DA8"
+      },
+      "olive": {
+        "label": "Hijau zaitun",
+        "hex": "#748568"
+      },
+      "cream": {
+        "label": "Krem",
+        "hex": "#E5D3AD"
+      },
+      "yellow": {
+        "label": "Kuning",
+        "hex": "#E7B92D"
+      },
+      "orange": {
+        "label": "Oranye",
+        "hex": "#E77932"
+      },
+      "lime": {
+        "label": "Hijau limau",
+        "hex": "#91B93A"
+      },
+      "emerald": {
+        "label": "Hijau zamrud",
+        "hex": "#197A4E"
+      },
+      "teal": {
+        "label": "Toska",
+        "hex": "#149F9B"
+      },
+      "cobalt": {
+        "label": "Biru kobalt",
+        "hex": "#3458C9"
+      },
+      "violet": {
+        "label": "Ungu violet",
+        "hex": "#7846B5"
+      },
+      "magenta": {
+        "label": "Magenta",
+        "hex": "#AD377F"
+      },
+      "pink": {
+        "label": "Merah muda",
+        "hex": "#D76891"
+      },
+      "brown": {
+        "label": "Cokelat",
+        "hex": "#784B36"
+      }
+    },
+    "anatomyUrl": "/demo-bikes/fixie/anatomy.json",
+    "previewUrl": "/demo-bikes/fixie/full%20sepeda%20black.webp"
+  },
+  "classic_26": {
+    "label": "26 Classic",
+    "style": "cruiser step-through",
+    "profileId": "classic_26_huffy_nel_lusso_reference",
+    "defaultColor": "yellow",
+    "colors": {
+      "red": {
+        "label": "Merah",
+        "hex": "#BB2537"
+      },
+      "black": {
+        "label": "Hitam",
+        "hex": "#293641"
+      },
+      "mint": {
+        "label": "Hijau mint",
+        "hex": "#73AFA0"
+      },
+      "gray": {
+        "label": "Abu grafit",
+        "hex": "#555B63"
+      },
+      "silver": {
+        "label": "Perak",
+        "hex": "#AAB2BB"
+      },
+      "blue": {
+        "label": "Biru",
+        "hex": "#177DA8"
+      },
+      "olive": {
+        "label": "Hijau zaitun",
+        "hex": "#748568"
+      },
+      "cream": {
+        "label": "Krem",
+        "hex": "#E5D3AD"
+      },
+      "yellow": {
+        "label": "Kuning",
+        "hex": "#E7B92D"
+      },
+      "orange": {
+        "label": "Oranye",
+        "hex": "#E77932"
+      },
+      "lime": {
+        "label": "Hijau limau",
+        "hex": "#91B93A"
+      },
+      "emerald": {
+        "label": "Hijau zamrud",
+        "hex": "#197A4E"
+      },
+      "teal": {
+        "label": "Toska",
+        "hex": "#149F9B"
+      },
+      "cobalt": {
+        "label": "Biru kobalt",
+        "hex": "#3458C9"
+      },
+      "violet": {
+        "label": "Ungu violet",
+        "hex": "#7846B5"
+      },
+      "magenta": {
+        "label": "Magenta",
+        "hex": "#AD377F"
+      },
+      "pink": {
+        "label": "Merah muda",
+        "hex": "#D76891"
+      },
+      "brown": {
+        "label": "Cokelat",
+        "hex": "#784B36"
+      }
+    },
+    "anatomyUrl": "/demo-bikes/classic_26/anatomy.json",
+    "previewUrl": "/demo-bikes/classic_26/full%20sepeda%20yellow.webp"
+  }
+}

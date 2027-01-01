@@ -1,5 +1,107 @@
 @reference './globals.css';
 
+.landing-nav { position: sticky; top: 0; z-index: 50; }
+.landing-section { scroll-margin-top: var(--site-bar-height); }
+.landing-nav-actions, .landing-nav-sections { display: flex; align-items: center; }
+.landing-nav-actions { gap: clamp(12px, 2vw, 28px); }
+.landing-nav-sections { gap: clamp(10px, 1.65vw, 24px); }
+
+.landing-nav-sections button, .landing-nav-menu {
+  min-height: 44px;
+  color: #17232b;
+  font-size: 13px;
+  font-weight: 550;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.landing-nav-sections button[aria-current], .landing-nav-sections button:hover {
+  color: #1b437a;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.landing-nav-menu { display: none; }
+.landing-nav-studio {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 9px;
+  background: #1b437a;
+  color: #f4faf7;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.landing-nav-studio:hover { background: #143461; }
+.landing-nav :is(button, a):focus-visible { outline: 2px solid #1b437a; outline-offset: 3px; }
+
+@media (width < 640px) {
+  .landing-nav-actions { gap: 8px; }
+  .landing-nav-menu { display: inline-flex; align-items: center; padding-inline: 7px; }
+  .landing-nav-studio { min-height: 44px; }
+  .landing-nav-sections {
+    position: absolute;
+    top: 100%;
+    inset-inline: var(--site-bar-gutter);
+    display: none;
+    padding: 4px 12px;
+    border: 1px solid #d7e5e6;
+    border-radius: 0 0 10px 10px;
+    background: #f4faf7;
+    box-shadow: 0 8px 18px #17232b16;
+  }
+  .landing-nav-sections.is-open { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; }
+  .landing-nav-sections button { text-align: left; padding-inline: 8px; font-size: 14px; }
+  .landing-section { aspect-ratio: auto; }
+  .landing-hero { aspect-ratio: 4 / 3; }
+  .landing-hero .landing-hero-bike { width: 88%; }
+  .landing-hero .landing-hero-tagline {
+    top: 9%; color: #d8eeed; font-size: clamp(14px, 4vw, 22px); letter-spacing: -.025em;
+  }
+  .landing-about { isolation: isolate; z-index: 0; padding: 34px 20px; }
+  .landing-about .landing-about-copy { font-size: 16px; line-height: 1.55; margin: 6px 0 18px; }
+  .landing-about-copy a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 750; }
+  .landing-about .landing-about-photo { max-width: min(80%, 360px); }
+
+  .landing-community { isolation: isolate; z-index: 0; padding: 34px 0; }
+  .landing-community-heading p:first-child { font-size: clamp(22px, 6vw, 34px); }
+  .landing-community-heading p + p { font-size: clamp(17px, 4.4vw, 24px); }
+  .landing-community .landing-community-story {
+    flex-direction: column; align-items: flex-start; gap: 12px; padding: 12px 20px 0;
+  }
+  .landing-community-story > div { width: 100%; margin: 0; }
+  .landing-community-story > div:first-child p { font-size: 18px; }
+  .landing-community-story > div:last-child p { font-size: 15px; line-height: 1.55; margin-bottom: 8px; }
+
+  .landing-prices { padding: 34px 20px; }
+  .landing-prices > p { align-self: flex-start; font-size: 24px; }
+  .landing-prices .price-list-container { gap: 14px; }
+  .landing-prices .price-card :is(.card-subtitle,.card-description) { font-size: 14px; line-height: 1.5; }
+  .landing-prices .price-card .card-title { font-size: 20px; margin-top: 0; }
+  .landing-prices .price-card .card-price { font-size: 20px; }
+  .landing-prices .landing-prices-toggle { min-height: 44px; padding: 8px 14px; }
+  .landing-prices .landing-prices-toggle p { font-size: 16px; }
+  .landing-prices .landing-prices-toggle svg { max-width: 18px; margin-inline: auto; }
+  .landing-prices .service-price-details-container .card-title { font-size: 19px; }
+  .landing-prices .service-price-details-container .service-number { font-size: 13px; }
+  .landing-prices .service-price-details-container .dropdown-btn {
+    display: grid; place-items: center; min-width: 44px; min-height: 44px;
+  }
+  .landing-prices .dropdown-btn svg { max-width: 24px; }
+  .landing-prices .service-price-details-container :is(.component-description,.price-detail-container p,.service-notes) {
+    font-size: 14px; line-height: 1.45;
+  }
+  .landing-prices .landing-price-note { font-size: 14px; }
+
+  .landing-location { padding: 34px 20px; text-align: center; }
+  .landing-location .landing-mobile-address { font-size: 15px; line-height: 1.5; }
+  .landing-location .landing-map { width: 100%; max-width: 480px; border-radius: 14px; }
+  .landing-studio .landing-studio-cta { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
 .price-list-container {
   @apply w-full flex flex-row flex-wrap justify-center;
 
@@ -180,4 +282,68 @@
       }
     }
   }
+}
+/* Bike Studio */
+.studio-bike-carousel {
+  margin: clamp(16px, 3vw, 48px) auto;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  width: 100%;
+  color: var(--color-primary-brand, #1b437a);
+  text-align: center;
+}
+
+.studio-bike-slides {
+  grid-area: 1 / 2;
+  position: relative;
+  width: min(100%, 62vw);
+  justify-self: center;
+  aspect-ratio: 16 / 10;
+  touch-action: pan-y pinch-zoom;
+}
+
+.studio-bike-slides img {
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 300ms ease;
+  pointer-events: none;
+}
+
+.studio-bike-slides img[data-active="true"] { opacity: 1; }
+
+.studio-bike-name {
+  grid-area: 2 / 1 / 3 / -1;
+  margin: 12px 0 0;
+  font-size: clamp(16px, 1.6vw, 26px);
+  font-weight: 800;
+}
+
+.studio-bike-arrow {
+  display: grid;
+  place-items: center;
+  width: clamp(48px, 3.7vw, 60px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--color-primary-brand);
+  color: #fff;
+  cursor: pointer;
+}
+
+.studio-bike-arrow svg { width: 25px; height: 25px; }
+.studio-bike-prev { grid-area: 1 / 1; }
+.studio-bike-next { grid-area: 1 / 3; }
+.studio-bike-arrow:hover { background: #143461; }
+
+.studio-bike-carousel button:focus-visible {
+  outline: 2px solid var(--color-primary-brand);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .studio-bike-slides { width: 100%; aspect-ratio: 4 / 3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .studio-bike-slides img { transition: none; }
 }
